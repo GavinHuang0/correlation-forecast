@@ -5,6 +5,26 @@ reviews, and artifact pointers. Forecast selection status is defined only by
 the [`active model registry`](../models/active/registry.json); directories not
 listed there are not implicitly active.
 
+## Direct spread-return forecasts
+
+The [intraday and overnight A/B study](spread_return/v3/README.md) keeps
+five-session stock holdings and compares fixed, daily and session-specific
+ETF hedges. Separate forecasts with a fixed hedge earned +3.98% for A and
++3.84% for B annualized after costs. The planned session-specific hedge
+failed to improve reliably on either prior portfolio. Much of the profit
+came in the first half of 2026.
+
+The [continuous five-session A/B study](spread_return/v2/README.md) compares
+holding the original picks overnight, directly ranking stocks within sectors,
+and trading only when expected gains exceed costs. The main screened portfolios
+returned +2.35% for A and −0.71% for B annualized. Neither result was
+reliable across periods.
+
+The [five-session A/B/C experiment](spread_return/v1/README.md) tests whether
+correlation forecasts and news improve predictions of ETF-hedged returns.
+The models did not beat a zero forecast on pooled squared error. All three
+portfolios lost money at 2 basis points per side.
+
 ## Active forecast evidence
 
 | Experiment | Role | Status |

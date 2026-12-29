@@ -1,0 +1,2 @@
+# Keep the result hashes stable on Windows checkouts.
+*.csv text eol=lf

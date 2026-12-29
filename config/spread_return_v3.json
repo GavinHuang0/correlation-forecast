@@ -1,0 +1,35 @@
+{
+  "experiment": "spread_return_v3",
+  "status": "Retrospective development. Locked before examining any new strategy P&L. V1 and v2 results already inspected.",
+  "question": "Does forecasting day and overnight contributions separately and updating sector ETF hedges raise net returns for A and B relative to the screened v2 books?",
+  "source": {
+    "v2_manifest": "experiments/spread_return/v2/manifest.json",
+    "v2_manifest_sha256": "2aef462749910f00e32553df0ceec6b9ff9617618a02431a27efa9e2e20ab83b",
+    "v2_protocol": "config/spread_return_v2.json",
+    "source_root": "outputs/spread_return/v2"
+  },
+  "studies": "Same v2 primary, long_ab and nonlinear dates, models, training, validation, loss, hyperparameters, costs, stress grid, capital and paired inference. Retain all calendar days including wind-down and flat periods.",
+  "hedges": {
+    "common": "Buy or sell each stock at open t and leave its adjusted share quantity unchanged to close t+4. No entry-night gap. Five daytime and four overnight marks. ETF holdings can change only at opens and closes. Compute log-return beta as rolling 252-session covariance/variance with 126 minimum paired observations, clipped to [0,3]. Use data ending on the previous session for both trades today.",
+    "fixed": "Hold v2 entry RTH beta in fixed ETF shares.",
+    "daily": "Update the ETF hedge each open using close-to-close beta and keep through that night.",
+    "session": "Use a separate open-to-close beta each open and close-to-next-open beta each close, except liquidation at the fifth close.",
+    "timing": "Entry trades fixed dollars at opening prices. On later opens set ETF shares from lagged beta and prior-close stock/ETF price ratio. At each night reset use lagged gap beta and current opening price ratio. Net ETF share changes within each symbol at the same auction, keep open and close distinct. Charge realized notional including all rebalances and calendar-day borrow on the net short carried overnight."
+  },
+  "predictors": {
+    "common": "Use v2 A market and spread history or B adding the saved out-of-sample regular-session coupling forecast, change and divergence interaction as encoded in v2. Add the same five lagged features to each new model. Training-only median fills for missing early gaps.",
+    "extra": ["gap_lag1","gap_5","gap_vol21","gap_beta","daily_beta"]
+  },
+  "ranking": "Pre-open. Train separate v2 pairwise rankers on the signed intraday and overnight gross contributions of each hedged stock. No refit after validation. Fit a nonnegative through-origin slope from top-minus-bottom rank score to that component's realized spread difference on the preceding validation half-year. Sum slope-weighted scores within each stock and select one pair per sector by this combined score. Also fit a single total-return target with identical enriched inputs. Skip ties and zero slopes as in v2.",
+  "variants": {
+    "base_fixed": "Exact archived v2 cost-screened selection, sizing and hedge. Must reconcile to v2 daily results. Swap just the ETF path in base_daily and base_session.",
+    "joint_fixed": "Single combined target, enriched inputs and fixed hedge. Controls for added predictors.",
+    "split_fixed": "Separate contributions trained on fixed hedge labels. In split_daily and split_session change the ETF path only, keeping exactly the same trades and stock allocations.",
+    "refit_daily": "Split targets calculated with daily hedge paths. Retrain, reselect, resize and screen for that hedge.",
+    "refit_session": "Primary candidate. Split targets calculated with session-specific paths. Retrain, reselect, resize and screen for that hedge.",
+    "controls": "On primary dates include frozen all-pairs and v1 replay selections from v2 under all three hedge rules. Keep them secondary."
+  },
+  "screening": "At entry h is short minus long daytime beta, g is short minus long gap beta. Use g=h for fixed and daily. Require score gap > side cost * (4 + 2*abs(h) + 8*abs(g-h)) + annual borrow * elapsed calendar days / 365 * (1 + max(-g,0)). Estimate with entry information only. V2 stock sizes and gross cap before screening, using the entry hedge. Fixed picks keep their original weights across swaps. No new leverage or reinvestment.",
+  "decision": "For each model require positive lower paired 95% bound on refit_session minus base_fixed net annualized arithmetic return, with improvement in at least three of five primary half-years. Test absolute profit versus zero separately. Report nominal intervals, secondary controls, turnover and risk, no selecting winners on results. 5000 paired whole-date blocks within half-years, 10 sessions primary, 20 sensitivity as in v2.",
+  "limitations": "Fixed universe, nonuniform early coverage, prior selection, ideal adjusted opening and closing fills, linear cost and flat borrow scenarios. No untouched period or trading recommendation."
+}

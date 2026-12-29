@@ -1,0 +1,44 @@
+{
+  "protocol_sha256": "ac549a95504cdb93ef7110fa46fbd7a50fd03ed9e5fcf9e853a8525025e4806c",
+  "prices": {
+    "source": {
+      "calendar": "941056352b9ef21db689ea91787e6903f2ebb65017301ddfa1f518c6887c42e0",
+      "universe": "05c0ed6b3cdab421f103f6846f1bb9706c33007e8c23799fd6e28bb2c6a85d46",
+      "bars": "b6033bd30cfbab5fd9b36a60545535b1b76230b402eb07df0d844639ab7cd8a7",
+      "aggregation": "2e115ecdbdc2ef47727f27314fa9d44ae3d95c24f88cc05c023672e39d7574ef",
+      "intervals": "5a5bf3e349f449793acaa820c6d4e3700fbc87142bdd499603739a7c13184632"
+    },
+    "sha256": "c69c5609ec7db882c78503ab80be339a841831e6fb2f626769e6d026e7a88bce"
+  },
+  "versions": {
+    "python": "3.12.13",
+    "pandas": "3.0.5",
+    "numpy": "2.5.1",
+    "sklearn": "1.9.0",
+    "xgboost": "3.3.0"
+  },
+  "sha256": {
+    "scripts/spread_return_data.py": "9024c0b13c68fa02de40a667a91e0bcf447399a406863c952d8226a73bfd452e",
+    "scripts/spread_return_experiment.py": "fc6521ef97032e7fab5a682c0ea75d9ae24000b6638484472ee85fb0ddef30b4",
+    "scripts/spread_return_inference.py": "f4cece83bf15630a2a970ab63da672480100510b0926932ea559c7163119afb9",
+    "scripts/spread_return_portfolio.py": "99c1ba0d40cbd17129c6489fb96b4eadccf0a211cc5b17ffc27761e916b421c9",
+    "experiments/spread_return/v1/comparisons.csv": "fd3343fdbee4f06d73ad0e638ce4eb85aee765d40f54396152a25429944bf223",
+    "experiments/spread_return/v1/portfolio_metrics.csv": "0c16d3949f86f61878ea38021d2eb9f43123315545a12f902d075e972f261455",
+    "experiments/spread_return/v1/prediction_metrics.csv": "41256dc433c3985f29382a4ed34e1f66c16337e44d56a055fa4a956562b8e0e6",
+    "experiments/spread_return/v1/summary.json": "248bf091edbc3d25b6d4fd8bf7ae1365474a193d63d3f9aa058d9a9b9da04c92",
+    "outputs/spread_return/v1/daily_assets.parquet": "c69c5609ec7db882c78503ab80be339a841831e6fb2f626769e6d026e7a88bce",
+    "outputs/spread_return/v1/long_ab/daily_positions.parquet": "29f3f29501caa404f215f5569a41b04abda923923f322f43f3edd8739525e359",
+    "outputs/spread_return/v1/long_ab/daily_returns.parquet": "7cdd4c1c4b1818b6d980a8a8412f235f9c11f29cd7a01420533b42a24a23ead8",
+    "outputs/spread_return/v1/long_ab/fits.json": "b34670ac3934c87c5321e200854632fb6cc72115ece49c079de45d6a61764769",
+    "outputs/spread_return/v1/long_ab/predictions.parquet": "a028856b2e74f72405879703b2bd0df7e9e337c5af21eb7618bc4dc2e72c79a9",
+    "outputs/spread_return/v1/nonlinear/daily_positions.parquet": "fe75c5b49507cfde4ff292da78a27092c833aef6c8a739429adb65b71a7f4393",
+    "outputs/spread_return/v1/nonlinear/daily_returns.parquet": "0afc55c57d70c15128c6a0eaab294ff6944bbd8dcf7a7b0ffaa28ee622c2de84",
+    "outputs/spread_return/v1/nonlinear/fits.json": "2d5f359868809944a46364ef7fc77db847c974888f77e087effa1dd69d2dff91",
+    "outputs/spread_return/v1/nonlinear/predictions.parquet": "0e530804888ff77c5666f9bb1a8579e120268b45f632f69031c48b557e920f7f",
+    "outputs/spread_return/v1/panel.parquet": "dbe1f06d479e684d164c1d1998080c11bf3ec9585c7714788866212ee53d77fd",
+    "outputs/spread_return/v1/primary/daily_positions.parquet": "5e7ab37dd8c2b3648a93f188c87871cc0cd0fa958cfdde59246b93dd87af5c6a",
+    "outputs/spread_return/v1/primary/daily_returns.parquet": "2305b7089bd6964136b5addaa64192028f20b42459d7a5f0c6d0323e062a6866",
+    "outputs/spread_return/v1/primary/fits.json": "3cc40307df410030b25b7f1f29e7763c68973e5bf1738c1a9f01e363172e1d43",
+    "outputs/spread_return/v1/primary/predictions.parquet": "38571acc30aef30a78abbffa6b34c2d8854768e8c26d5b3d49c238d1005b833e"
+  }
+}

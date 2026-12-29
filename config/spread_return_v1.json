@@ -1,0 +1,65 @@
+{
+  "experiment": "spread_return_v1",
+  "status": "Retrospective development. Design fixed before running these return models. Prior correlation and convergence results known.",
+  "question": "Does B improve five-session spread MSE over A? Does C improve it over B?",
+  "inputs": {
+    "quant_protocol": "config/quant_training_protocol_v2.json",
+    "spread_protocol": "config/stock_etf_spread_backtest_quant_v2.json",
+    "quant_panel": "data/features/quant/training_v2/modeling_panel.parquet",
+    "news_panel": "data/features/q_plus_d/massive_v4/modeling_panel_q_d2_soft_route.parquet",
+    "forecasts": "outputs/quant_training/v2/rung_03/t2_etf/predictions.parquet"
+  },
+  "sha256": {
+    "quant_protocol": "fa0ab9ca6992f480d7e8c000644cc95c12cfabbc1c4d98bed90e381e5ec39014",
+    "spread_protocol": "5795943491e5c580185a9f466012bc84a39dde489376525bf6beab5f463cc488",
+    "quant_panel": "e1fa58f54633a5fdff65ccd16a27f738b3b79451b35cf9cd66f4d0aeb898dc11",
+    "news_panel": "5b8d4cfa77cfe8d3fe7892d6c30f9def7017b99a2735cf15907fdd195eff3136",
+    "forecasts": "63ac53ed6fe6d27f3193bfbfedd31b99088d73e19db9553e07fdaa790c3804bc"
+  },
+  "target": "Sum of five official open-to-close stock simple returns minus pre-open beta times the corresponding ETF sum. Unit stock notional reset each session. No overnight exposure. Use prior 252 sessions of paired RTH log returns, minimum 126, beta clipped to [0,3].",
+  "forecast_cutoff": "09:00 America/New_York",
+  "features": {
+    "A_market": [
+      "history_etf_stock_rth_log_return_lag1", "history_etf_benchmark_rth_log_return_lag1",
+      "lagged_realized_volatility", "sector_lagged_realized_volatility",
+      "lagged_relative_daily_volume_20d", "sector_lagged_relative_daily_volume_20d",
+      "lagged_sector_return_dispersion", "vix_lag1", "vix_change_lag1",
+      "treasury_10y_change_lag2", "scheduled_macro_event_count"
+    ],
+    "A_spread": [
+      "rolling_beta", "trailing_stock_log_return", "trailing_benchmark_log_return",
+      "return_divergence", "persistence_correlation", "divergence_x_persistence"
+    ],
+    "B_added": ["predicted_correlation_change", "divergence_x_change"],
+    "B_encoding": "Saved T2 ETF ensemble forecast minus trailing five-session correlation. A already contains the trailing level. This encodes both level and change without duplicating a linear column. Trees also get the forecast level explicitly.",
+    "C_added": "The six canonical v4 Coupling6 columns and their products with return_divergence. No filling dates before coverage or innovation warm-up.",
+    "forecast_model": "elastic_xgboost_ensemble"
+  },
+  "studies": {
+    "primary": {"start": "2023-02-02", "first_test": 9, "last_test": 13, "models": ["A","B","C"], "estimator": "ridge"},
+    "nonlinear": {"start": "2023-02-02", "first_test": 9, "last_test": 13, "models": ["A","B","C"], "estimator": "xgboost"},
+    "long_ab": {"start": "2020-01-01", "first_test": 4, "last_test": 13, "models": ["A","B"], "estimator": "ridge"}
+  },
+  "splits": "Quant v2 half-years, all available earlier folds for development. Exclude labels crossing each block end. Ridge tunes on immediately preceding half-year and refits including validation. Fixed trees fit on all previous folds. No test-period selection.",
+  "ridge": {
+    "objective": "MSE plus lambda times squared coefficients after training-only standardization, unpenalized intercept. Select minimum validation MSE, ties favor more shrinkage.",
+    "lambdas": [100, 10, 1, 0.1, 0.01]
+  },
+  "xgboost": {
+    "n_estimators": 40, "max_depth": 2, "learning_rate": 0.05,
+    "min_child_weight": 100, "reg_lambda": 10, "random_state": 1729,
+    "n_jobs": 2, "tree_method": "hist", "objective": "reg:squarederror"
+  },
+  "inference": {
+    "primary": "Pooled 1 - MSE(B)/MSE(A) on primary. Require a positive 95% lower bound and improvement in at least 3/5 folds for evidence of incremental prediction. Check absolute improvement versus constant zero separately.",
+    "secondary": "C vs B, C vs A, each arm vs zero, MAE, sign accuracy, mean within-sector/date Spearman rank correlation, portfolio returns, nonlinear and long-history robustness. Exploratory marginal intervals.",
+    "method": "Paired non-circular moving blocks of whole dates sampled within each fold. Percentile intervals. Use the same draws across arms.",
+    "block_sessions": [10, 20], "resamples": 5000, "seed": 1729
+  },
+  "portfolio": {
+    "rule": "Within sector each day buy the highest forecast and short the lowest, 10% each, alphabetical ties, skip sectors with fewer than two names or no score variation. Offset net beta by sector ETF. Scale down combined gross above 100% only. Five overlapping sleeves at 20% each. No overnight returns. Net before charging costs on both sides.",
+    "cost_bps_per_side": [0,1,2,5], "primary_cost_bps": 2, "annualization": 252,
+    "diagnostics": "Arithmetic return, Sharpe (zero cash), drawdown, exposure, turnover, paired net-return differences and absolute net intervals. No impact or borrow beyond assumed costs."
+  },
+  "limitations": "Fixed universe, selected upstream models, pre-inspected dates, retrospective news and unbalanced pre-2023 history. No untouched test. No search over thresholds, holding periods or cost assumptions."
+}

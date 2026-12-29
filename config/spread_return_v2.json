@@ -1,0 +1,52 @@
+{
+  "experiment": "spread_return_v2",
+  "status": "Retrospective development. Locked before computing continuous labels or strategy returns. Prior intraday results known.",
+  "question": "Do cost-screened continuous five-session holdings produce positive annualized net returns? Does B add value to A?",
+  "source": {
+    "v1_manifest": "experiments/spread_return/v1/manifest.json",
+    "v1_manifest_sha256": "0756c758d3f733d3327b2b947750839892d5d88f11c50e66438faea721ed5a0a",
+    "v1_config": "config/spread_return_v1.json",
+    "v1_panel": "outputs/spread_return/v1/panel.parquet",
+    "quant_config": "config/quant_training_protocol_v2.json"
+  },
+  "decision": "09:00 ET. Use the exact v1 A and B pre-open feature sets. Exclude old labels, realized future correlations and news. Preserve prior-session 252-day intraday hedge beta across all strategies for comparability.",
+  "label": "Adjusted close of session t+4 divided by adjusted open of t minus one for stock, less entry beta times the corresponding ETF return. Recompute targets on official sessions. No overnight before t or after t+4. Do not add dividends separately.",
+  "studies": {
+    "primary": {"start":"2023-02-02", "first_test":9, "last_test":13, "estimator":"pairwise_logit"},
+    "long_ab": {"start":"2020-01-01", "first_test":4, "last_test":13, "estimator":"pairwise_logit"},
+    "nonlinear": {"start":"2023-02-02", "first_test":9, "last_test":13, "estimator":"pairwise_tree"}
+  },
+  "splits": "Expanding training up to two half-years before test. Immediately preceding half-year for independent score-to-return calibration. No refit after calibration. All five sessions contained within label fold. Preserve every available complete six-stock sector/date.",
+  "ranking": {
+    "linear": "Subtract each sector-date mean, drop features with training SD below 1e-10 and scale by training SD. All 15 within-sector pairs in both orientations. Logistic loss on spread ordering with no intercept, L2 penalty lambda/2 on the sum of squared coefficients plus mean loss.",
+    "lambda": 0.1,
+    "tree": {"objective":"rank:pairwise", "n_estimators":40, "max_depth":2, "learning_rate":0.05, "min_child_weight":100, "reg_lambda":10, "random_state":1729, "n_jobs":2, "tree_method":"hist"},
+    "tree_inputs": "Uncentered A or B, with explicit forecast level for B as in v1 nonlinear. One query per date and sector, relevance 0 to 5 for the six ascending realized hedged spreads.",
+    "diagnostics": "Mean sector-date Spearman (zero for constant score), pair accuracy (ties half), mean realized top-minus-bottom, selection frequency and selected realized edge."
+  },
+  "screen": {
+    "calibration": "On preceding held-out half-year regress top-minus-bottom realized hedged spread on predicted score gap through origin with nonnegative slope, separately per model. Do not reverse an unfavorable ranking. Skip all tied scores. Break partial ties alphabetically.",
+    "cost": "For stock weights +1 and -1 and ETF weight h = beta_short - beta_long, require expected gross difference > 2 * cost_side * (2 + abs(h)) + borrow_rate * calendar_days / 365 * (1 + max(-h,0)). Use only information available at order time.",
+    "cost_bps_per_side": 2,
+    "borrow_rate": 0.01,
+    "stress": "Keep accepted trades fixed under alternative execution charges."
+  },
+  "portfolio": {
+    "entry_per_stock": 0.02,
+    "max_sleeve_gross": 0.2,
+    "rule": "Each day buy the highest and short the lowest stock per sector and offset net beta using the sector ETF. Scale all candidate weights down together to the sleeve cap BEFORE screening. Leave skipped allocations in cash. Constant reference capital. Fixed adjusted shares from entry open to fifth close. No overnight flattening or intermediary rebalancing. Overlapping sleeves. No return on cash or financing spread beyond modeled short borrow.",
+    "actual_cost": "Trade cost on entry and exit notionals separately. Annual calendar-day borrow on net overnight short market value including ETFs at close. Mark positions open and close. Include all cash days.",
+    "cost_grid_bps": [0,1,2,5],
+    "borrow_grid": [0,0.01,0.03],
+    "annualization": 252
+  },
+  "controls": "In each study compare screened vs all ranked pairs. Also in primary replay v1 intraday ridge A and B picks under continuous execution, comparing with their saved intraday books. No resizing to equalize exposure.",
+  "inference": {
+    "primary": "Screened primary A and B annualized arithmetic net vs cash, and paired B minus A. Report point profitability separately. Require positive lower 95% bound and at least three positive primary blocks for support. Treat all results as exploratory.",
+    "method": "Paired moving-block percentile intervals of complete dates within each outer fold, no wrapping. Include inactive days. 10 sessions primary and 20 sensitivity. Also check rank IC and raw vs screened differences. No model selection from outcomes.",
+    "block_sessions": [10,20],
+    "resamples": 5000,
+    "seed": 1729
+  },
+  "caveats": "Historical adjusted prices, assumed fills and borrow availability, static stock set, upstream model selection on inspected dates. Earlier v1 eligibility is unbalanced. B forecasts regular-session correlation, while this return includes overnights. No fresh confirmation period."
+}
