@@ -1,0 +1,31 @@
+{
+  "experiment": "spread_return_v6",
+  "status": "Retrospective development. Locked before evaluating these new portfolios. Prior v5 results and top-three selection known.",
+  "source": {
+    "manifest": "experiments/spread_return/v5/manifest.json",
+    "manifest_sha256": "e42846442d312818ee1a7110766fe36a5d0e0303cf41f6d516600e270806d351",
+    "top3_manifest": "experiments/spread_return/v5/exploratory_top3/manifest.json",
+    "top3_manifest_sha256": "87142c1e5e4a63b2cd47e6b07befebb6891c37d7a73e044e9e0f266592fb50eb"
+  },
+  "design": "For each v5 study and each A/B model, freeze v4 latest-calibration stock pairs, v5 expected net return per gross dollar and all eligibility. Rank pre-open within date and model, ties by sector name. Enter the top three or all available if fewer. Repeat v5 equal gross budgets, fixed ETF and stock shares, 5 sessions and 4 nights, actual symbol costs, borrow, idle days and v2 stress grid. Match entry exposures. Reproduce v5 unadjusted and all-sector portfolios and 1000 uniform controls. No tuning.",
+  "risk": {
+    "vol_days": 63,
+    "pair_windows": 126,
+    "min_vol": 32,
+    "min_pair": 63,
+    "description": "Use completed prices through the prior official close. sector_vol = sample standard deviation of trailing 63 sector ETF simple daily close-to-close returns. hedge_burden = (2+abs(short beta - long beta))/2, a penalty beyond existing gross sizing and trading costs. downside = root mean squared negative part of the last 126 overlapping historical five-session fixed-share returns of the current long, short and ETF hedge per gross dollar, first open to fifth close including gaps. Use current known beta in each historical scenario. Pair volatility is diagnostic. Fewer than minimum valid observations or zero risk gets neutral adjustment."
+  },
+  "ranking": {
+    "variants": [
+      "net",
+      "vol",
+      "hedge",
+      "downside",
+      "combined"
+    ],
+    "description": "Scale each risk metric by its positive median for that model and entry date. Combined risk is the equal-weight geometric mean of the three ratios. Use expected net per gross dollar alone for net. Divide nonnegative expected net by each relative risk, multiply negative expected net by it so raising risk cannot improve a negative score. Fixed number of seats, no skipping. Retain cost-only fallback periods and report calibrated blocks separately."
+  },
+  "controls": "Same date sets, sector counts and gross amounts across all top-three portfolios. Use the v5 seed and paths for random three. Separately permute selected sets within each eligible sector universe and fold for the combined rule using seed plus one to preserve frequencies. Measure changed slots, realized exposure, costs, drawdown, volatility, downside deviation, Sharpe, selected risk levels, sector contributions and exclusions.",
+  "decision": "Primary candidate is the combined adjustment vs unadjusted top three within each model. Compare net and Sharpe with paired 95% intervals via 5000 resamples of whole dates in ten-day blocks within folds and twenty-day sensitivity. Support for an improvement in risk-adjusted performance requires a positive lower bound on the Sharpe difference and positive net. Inspect absolute profitability separately. A promising candidate needs positive main and longer net including through 2025, and improved main Sharpe without higher drawdown magnitude vs unadjusted. Other adjustments and B vs A are diagnostics. Conditional, nominal intervals only. If unstable, diagnose and lock a distinct follow-up before computing it.",
+  "limitations": "Repeated historical dates, partly selected universe, nonuniform earlier coverage. Ideal adjusted fills, no market impact, assumed borrow. No untouched confirmation."
+}

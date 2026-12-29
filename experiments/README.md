@@ -7,6 +7,11 @@ listed there are not implicitly active.
 
 ## Direct spread-return forecasts
 
+The [risk-adjusted sector ranking study](spread_return/v6/README.md)
+found that the combined risk adjustment reduced returns and Sharpe ratios
+for both models. B earned +4.10% with a hedge-size penalty in the main
+test, but its advantage disappeared on longer history.
+
 The [sector selection study](spread_return/v5/README.md) holds the daily
 entry budget constant. Trading the two highest-ranked sectors earned less
 than trading all five and increased risk for both models. The three-sector
