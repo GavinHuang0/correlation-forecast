@@ -7,6 +7,12 @@ listed there are not implicitly active.
 
 ## Direct spread-return forecasts
 
+The [sector selection study](spread_return/v5/README.md) holds the daily
+entry budget constant. Trading the two highest-ranked sectors earned less
+than trading all five and increased risk for both models. The three-sector
+alternative earned +3.60% for A and +3.76% for B annualized after costs,
+with uncertain advantages over all sectors and random three-sector choices.
+
 The [matched-exposure forecast comparison](spread_return/v4/README.md)
 tests intraday, overnight and combined signals with fixed five-session
 holdings. The stabilized combination earned +0.69% for A and +1.31% for B

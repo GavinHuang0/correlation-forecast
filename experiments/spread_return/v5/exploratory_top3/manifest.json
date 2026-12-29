@@ -1,0 +1,10 @@
+{
+  "status": "Exploratory top-three diagnostics added after seeing the main result.",
+  "sha256": {
+    "experiments/spread_return/v5/exploratory_top3/comparisons.csv": "ede6f3fb17ac78a585b0dad45e8564a2d77ca3b8e051cb422c26b2e9fddac229",
+    "experiments/spread_return/v5/exploratory_top3/controls.csv": "e30e45f99da0cafb760969249c0406b6825f2661157246205bfc9a10a558054d",
+    "experiments/spread_return/v5/exploratory_top3/overview.csv": "aa91242996b324029585692ef0ced691d5ad34cf16d9e4b304e8d1fb273451c3",
+    "experiments/spread_return/v5/manifest.json": "e42846442d312818ee1a7110766fe36a5d0e0303cf41f6d516600e270806d351",
+    "scripts/audit_sector_selection.py": "cc09fb303bc7f088dc9f63f7c971f926fc1fe37bc95a3df045aed9e31e695944"
+  }
+}

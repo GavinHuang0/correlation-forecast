@@ -1,0 +1,24 @@
+{
+  "experiment": "spread_return_v5",
+  "status": "Retrospective development. Design locked before calculating v5 strategy returns. The v1 through v4 results were previously examined.",
+  "source": {
+    "manifest": "experiments/spread_return/v4/manifest.json",
+    "manifest_sha256": "a78ff4a995e588123edaab3a97c809c4d4b62f20c79a1df0fef6b04c88bdef51"
+  },
+  "universe": "Hold v4 recent stock pairs and fixed ETF shares for all five sessions, four nights. Keep the prior primary 2024 H1-2026 H1 linear, longer 2021 H2-2026 H1 linear and tree studies intact. No new predictor fitting or parameter selection. Use exactly the same per-date eligible sectors and v4 total gross entry budget, 2% per available sector.",
+  "ranking": "Before the open, take the v4 recent highest and lowest stock within each sector. Forecast gross pair return as their difference in v3 fixed day-plus-night dollar scores from the immediately preceding validation half-year, not the normalized ranks. If both calibration slopes are zero, use the v4 equal mix for stock picks, zero expected gross and rank only on costs. Mark these folds and report results excluding them. Subtract 2 times side cost times (2 + abs(h)) and annual borrow times elapsed calendar days / 365 times (1 + max(-h,0)), where h is short beta minus long beta. Divide by (2 + abs(h)) to compare expected net per gross dollar. Rank descending, alphabetical tie-break. Use only entry information.",
+  "allocations": {
+    "primary_k": 2,
+    "other_k_primary_only": [1,3],
+    "rule": "all replays v4 recent exactly. topK splits the same gross budget equally over the highest K sectors, or all if fewer, even for negative scores. Each stock takes its sector budget / (2 + abs(h)). No subsequent resizing. cash keeps only strictly positive estimated net opportunities among the top two without reallocating unused slots. random_cash matches that date's count and sizes. Charge actual net symbol trades at each auction and calendar-day short borrow, with v2 base costs and stress grid. Count idle days.",
+    "concentration": "Match ex ante dollar budget, number of sectors and equal sector weights in each selected vs random cohort. Report realized post-netting gross, peak individual positions, volatility, drawdown, sector selection frequencies and contributions excluding each sector. Observed risk is not forced equal."
+  },
+  "controls": {
+    "paths": 1000,
+    "seed": 52025,
+    "uniform": "Sample K distinct eligible sectors uniformly at each date, sharing the random ordering across models and K. Use the actual model stock picks. Simulate each portfolio separately including overlapping cohorts, trading costs and borrow. Compare to the daily mean of priced paths and report distribution of full-period annualized net and share beaten. Randomized controls are diagnostics.",
+    "shuffled2": "Seed plus one. Permute entire selected top-two sets over dates within each half-year and identical eligible sector set. This preserves selection frequency and sector co-occurrence. Use the receiving date's stock pairs. This conditional diagnostic uses ex post frequencies and is not a tradable strategy."
+  },
+  "decision": "For each model require top two to beat all sectors and uniform random two on net annualized arithmetic return, each with a positive lower paired 95% bound and improvement in at least three of five primary half-years. Evaluate absolute profit and B minus A separately. Compare to shuffled two for timing evidence. Use v2 5000 paired whole-date moving-block resamples within folds, 10 sessions primary, 20 sensitivity. Results before 2026, single and triple selection, cash, sector exclusions, longer and tree samples are secondary. No selection of K based on results.",
+  "limitations": "Nominal intervals, frozen predictions on previously inspected periods, overlapping longer study with uneven early coverage, fixed universe, assumed fills and flat borrow. No untouched test period."
+}
