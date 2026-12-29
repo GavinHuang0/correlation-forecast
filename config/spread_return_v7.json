@@ -1,0 +1,23 @@
+{
+  "experiment": "spread_return_v7",
+  "status": "Exploratory follow-up locked after seeing v6, before v7 returns. Does risk sizing work better than risk ranking?",
+  "source": {
+    "manifest": "experiments/spread_return/v6/manifest.json",
+    "manifest_sha256": "5d124e126559e95342ac065e571f474498cc73ee515fd918526cbdd2970823ac"
+  },
+  "design": "Exactly the same v6 unadjusted expected-net top three trades, dates, prior known beta, five-session fixed shares, transaction and borrow charges, three studies, and total daily gross allocation. Change only the division of the entry budget between these trades. Compare equal allocation (net) against inverse five-session volatility of each hedged pair (primary) and inverse downside (sensitivity), as measured in v6. Retain the all-sector benchmark.",
+  "sizing": {
+    "max_share": 0.5,
+    "metrics": {
+      "inverse_vol": "pair_vol",
+      "inverse_downside": "downside"
+    },
+    "rule": "Allocate pro rata to inverse risk among selected sectors, capping at half of the day's gross allocation per sector, redistributing the balance in proportion to remaining inverse risks. Equal shares if fewer than three eligible, or if any selected metric is missing or nonpositive. Do not change sector, stock, or hedge decisions."
+  },
+  "control": {
+    "paths": 1000,
+    "seed": 72026,
+    "description": "For each date permute the inverse-volatility gross budgets among the same selected pairs, preserving exposure, picks, and exact entry concentration. Reprice each path. random3 in v7 means the daily average of these weight permutations."
+  },
+  "decision": "Compare inverse volatility with equal weights on paired Sharpe and net return using v6 intervals. Positive lower bound on Sharpe improvement and positive main net for support. Check drawdown, downside deviation, the longer pre-2026 period and costs. Require positive main and longer returns through 2025 and over full periods before treating the result as promising. No fitted parameters or new data."
+}

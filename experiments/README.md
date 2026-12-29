@@ -7,6 +7,10 @@ listed there are not implicitly active.
 
 ## Direct spread-return forecasts
 
+The [risk sizing follow-up](spread_return/v7/README.md) kept the same
+three sector trades. Inverse volatility reduced main-sample volatility
+and drawdowns, with lower net returns and no clear Sharpe improvement.
+
 The [risk-adjusted sector ranking study](spread_return/v6/README.md)
 found that the combined risk adjustment reduced returns and Sharpe ratios
 for both models. B earned +4.10% with a hedge-size penalty in the main
