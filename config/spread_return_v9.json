@@ -1,0 +1,28 @@
+{
+  "experiment": "spread_return_v9",
+  "status": "Retrospective development. Locked before computing v9 simple and random portfolio results. A/B top-three and all-sector outcomes have been inspected in prior experiments.",
+  "source": {
+    "manifest": "experiments/spread_return/v6/manifest.json",
+    "manifest_sha256": "5d124e126559e95342ac065e571f474498cc73ee515fd918526cbdd2970823ac"
+  },
+  "studies": "Reuse v6 regular net ranking and equal allocations. Freeze the v5 latest-calibrated pairs and sector ranks in each primary, long_ab and nonlinear study. The linear primary study runs Jan 2024 through June 2026. No new model fitting or parameter search.",
+  "schedules": [
+    "A_sectors",
+    "B_sectors",
+    "all"
+  ],
+  "matching": "On each schedule hold dates, sectors, gross budget per sector and total gross identical for all pickers. A_sectors and B_sectors freeze that model's unadjusted expected-net top three, independent of the tested picker. all is the reference without sector selection. Allocate 2% of reference capital per available sector, split equally across the scheduled sectors. Keep the prior eligibility and zero-slope fallback. Within each sector one long and one distinct short among six, equal stock dollars, ETF hedge h = beta_short - beta_long. Stock leg size = assigned gross / (2 + abs(h)). Hold all shares fixed from first open to fifth close. Report realized gross and risk after netting.",
+  "signals": {
+    "main": 5,
+    "additional": 20,
+    "rule": "Before the open, take the stock simple return from the first open of the prior five complete sessions to yesterday's close less the analogous ETF return times the stock's current lagged beta. Momentum buys the maximum and shorts the minimum. Reversal does the opposite. Alphabetical tie handling. Secondary sensitivity uses the prior 20 sessions and the project's existing beta-adjusted five-session intraday log divergence (positive divergence = long for reversal). No choice of lookback based on results."
+  },
+  "random": {
+    "paths": 1000,
+    "seed": 92026,
+    "description": "Draw one of 30 distinct ordered pairs uniformly per eligible sector-date per path. Pair draws by universe key across schedules within each study. Recompute each pair's hedge and size, net overlaps and charge actual trading and borrow costs separately on every path. Compare returns to daily mean of costed paths and report dispersion of path outcomes separately."
+  },
+  "accounting": "Retain v2 auction netting, 2 bp per side, 1% annual calendar-day borrow on net overnight shorts, zero cash yield, fixed reference capital, idle days, side-cost stress grid and 252 times mean daily P&L. Keep model and benchmark trades fixed in stresses. Check both native v6 portfolios exactly, matched budgets, and reversal vs momentum antisymmetry before costs.",
+  "decision": "Primary comparisons for A on A_sectors and B on B_sectors against each of reversal, momentum, random. Require a positive lower 95% bound on each paired annualized net difference and improvement in at least three of five half-years vs each to support incremental stock-picking value. Separately assess absolute returns, B minus A within each common schedule, the other model's sectors and all-sector comparisons. Use 5000 paired moving-block draws of complete dates within each half-year, 10 sessions primary and 20 sensitivity. Nominal intervals condition on forecasts. Also report returns through 2025, prior longer sample, nonlinear study, sector attribution, stock choice overlap and alternative signals.",
+  "limitations": "Model-selected schedules make these conditional tests of stock selection. Uneven early eligibility, fixed universe, price and borrowing assumptions, past model selection and reuse of these dates preclude a fresh out-of-sample claim."
+}

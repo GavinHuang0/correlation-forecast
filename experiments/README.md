@@ -7,6 +7,12 @@ listed there are not implicitly active.
 
 ## Direct spread-return forecasts
 
+The [stock selection study](spread_return/v9/README.md) held dates, sectors
+and entry budgets fixed. A and B beat random picks, mean reversion and
+momentum on average. Neither established a reliable lead over mean
+reversion. B's correlation inputs produced no clear gain over A on
+common sectors.
+
 The [training-history check](spread_return/v8/README.md) compared expanding
 and rolling two-year fits on the same dates. Rolling training lost money
 over July 2021–June 2026. Expanding training depended on the final half-year

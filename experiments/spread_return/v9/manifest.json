@@ -1,0 +1,43 @@
+{
+  "protocol_sha256": "c1fdb277e351f565fe76eb3781c6e29d37379d6a7fdf94fe0571f5a4095be52f",
+  "versions": {
+    "python": "3.12.13",
+    "numpy": "2.5.1",
+    "pandas": "3.0.5"
+  },
+  "sha256": {
+    "experiments/spread_return/v9/comparisons.csv": "dd4a5e84fb7bffd79f9722d74c184cbce38caf9976f85045d120a37398237ff2",
+    "experiments/spread_return/v9/overlap.csv": "2acd7541bf19868906de3eb8e989303474823c18502aa194c30694eb73ca1549",
+    "experiments/spread_return/v9/overview.csv": "84cbcb9bbe265b24af7b8dd6c85a65777150ef6db93b1128fe952681230828fe",
+    "experiments/spread_return/v9/persistence.csv": "d850d674b8387011f2ec534a0fdb5c7feb9f8a2485c6756ca1c44f90875e1bde",
+    "experiments/spread_return/v9/portfolio.csv": "b8b8603597cc8f2a6f8c2d9383b57cc521583d50f7655bd49878071b5ea48129",
+    "experiments/spread_return/v9/random.csv": "3848d00aadd49a3c704ded71c6de03c8d160255ba8748432cecfc112be4eb130",
+    "experiments/spread_return/v9/sectors.csv": "3b6c498dd9fe130e45593e7cc821ccb4f914154e388b9be8f3c27c2e019cf5f5",
+    "experiments/spread_return/v9/summary.json": "bfd6e892e4bacae616a72e7b3862ee748e2432194d1f3fa538f6613b7ea7c519",
+    "outputs/spread_return/v9/long_ab/A_sectors_daily.parquet": "30847d3a04b757f1557ef3c6a554ff4cc848f000b748e686db0508479d09f28f",
+    "outputs/spread_return/v9/long_ab/A_sectors_orders.parquet": "04c6279e48f575e831b8bc43d941d956dfe3e0403438ce71a25f1e61da74b209",
+    "outputs/spread_return/v9/long_ab/all_daily.parquet": "b2bd88283b143c02ebf08bab38b53be26b5204a242153f7eb0ef97e651a10079",
+    "outputs/spread_return/v9/long_ab/all_orders.parquet": "668783102169a1c0906e118e3bf7db6561774b298d74f897890310f614ffa438",
+    "outputs/spread_return/v9/long_ab/B_sectors_daily.parquet": "fa312947c6a8e353383c3c542e719ae41a04fc5f238d568c205f8798c7d0de56",
+    "outputs/spread_return/v9/long_ab/B_sectors_orders.parquet": "d2c30988324681b3b1c6434c7917eab3bd30451e93df8de53351749dce3cfb04",
+    "outputs/spread_return/v9/long_ab/signals.parquet": "e82b7366939fca96c6384c2a4434aa8feb8bc1d12a535301dfd360077fc08541",
+    "outputs/spread_return/v9/nonlinear/A_sectors_daily.parquet": "44736bfc0af37fdbaaf039e0314f879d6a8bf2e009cc381952f01373ee8ba261",
+    "outputs/spread_return/v9/nonlinear/A_sectors_orders.parquet": "5eb4d55758822b640d0e0b1d5f849dab0b045a1b21881eb7d630885e5a1781e4",
+    "outputs/spread_return/v9/nonlinear/all_daily.parquet": "5549da5493533bb3947e7d5c613faca5aeec86ce8b2e7b080ab05444386ed9e2",
+    "outputs/spread_return/v9/nonlinear/all_orders.parquet": "9bc372925756f4089aafd9d7b558993005af03ded63c04f32188c8fb96121528",
+    "outputs/spread_return/v9/nonlinear/B_sectors_daily.parquet": "0870595b8835be111b92a69f0afc6b6bcc1b28753e8d67998767cc6c55c500d1",
+    "outputs/spread_return/v9/nonlinear/B_sectors_orders.parquet": "a8e41b2810581a9cd9c41b15a42b262cd04be05a2086a425e6f6e18db9531725",
+    "outputs/spread_return/v9/nonlinear/signals.parquet": "f75492c70d1e939019209935f4072f2282a31f3d8565fd3f45037463a9c89bbd",
+    "outputs/spread_return/v9/primary/A_sectors_daily.parquet": "65c89d6ae3f01e571ae86252c9a1a8ca7c59095491d9aa644392497131f172c3",
+    "outputs/spread_return/v9/primary/A_sectors_orders.parquet": "58aa07c063ebc69cad5909509ed1d6e97a33179fd7ecba251aa069e9d758903c",
+    "outputs/spread_return/v9/primary/all_daily.parquet": "9cff2df03e41516cd07ffc1d25ed57ed7c324d3732648ab0917dd9fa6079c450",
+    "outputs/spread_return/v9/primary/all_orders.parquet": "80dbcd2685fd8d3cece2b269be168071e2de2aef98a4a168256ac0a4666d04a1",
+    "outputs/spread_return/v9/primary/B_sectors_daily.parquet": "c89d759f1ec6dc9ec4e2677829e79937455a45306f8751ae31772778abbaba8e",
+    "outputs/spread_return/v9/primary/B_sectors_orders.parquet": "175af8decd2ecebdc64891a3ebfc691173d5a46055db8f974ee9e329c03dc182",
+    "outputs/spread_return/v9/primary/signals.parquet": "f75492c70d1e939019209935f4072f2282a31f3d8565fd3f45037463a9c89bbd",
+    "scripts/stock_benchmark_experiment.py": "2a4f967bbb0af4cb2c79b95bafb7a23ec0702f792cdc46bd1f76f1569b0fe593",
+    "scripts/stock_benchmark_inference.py": "17aa40696414585c81a9030a1e858e68a6081fbe11e908fa929c594a4fc3985b",
+    "scripts/stock_benchmark_random.py": "309d7246709a129ef0dd10bfba6b31fabb9ba6b81e0a02083cd73f3b47fcfaa5",
+    "scripts/stock_benchmark_rules.py": "5b50278bdac7f25054ccb3d3d8e85370109b69216206c526aed1606575dcfe83"
+  }
+}
