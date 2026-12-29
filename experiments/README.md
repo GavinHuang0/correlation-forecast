@@ -7,6 +7,12 @@ listed there are not implicitly active.
 
 ## Direct spread-return forecasts
 
+The [matched-exposure forecast comparison](spread_return/v4/README.md)
+tests intraday, overnight and combined signals with fixed five-session
+holdings. The stabilized combination earned +0.69% for A and +1.31% for B
+annualized after costs, but lost money on the longer history. Using only
+the latest half-year to set weights performed better in both linear tests.
+
 The [intraday and overnight A/B study](spread_return/v3/README.md) keeps
 five-session stock holdings and compares fixed, daily and session-specific
 ETF hedges. Separate forecasts with a fixed hedge earned +3.98% for A and

@@ -1,0 +1,25 @@
+{
+  "experiment": "spread_return_v4",
+  "status": "Retrospective development. Locked before computing v4 strategy returns. Earlier v1-v3 findings known.",
+  "source": {
+    "manifest": "experiments/spread_return/v3/manifest.json",
+    "manifest_sha256": "70552fd0fc69df660c0a87ce537b540bb058d08244ee5c268bfee0b5f7a6798d"
+  },
+  "design": "Use the v3 fixed panel, saved raw split predictions and screened reference, A and B features, complete six-stock sector dates, fold boundaries, pre-open information, five-session stock and ETF holdings, and execution costs. Retain primary (linear), long_ab (longer training and test), nonlinear (tree) studies. No search or parameter tuning.",
+  "calibration": {
+    "windows": 4,
+    "shrink_to_equal": 0.5,
+    "validation": "For each model and study independently, reconstruct each prior validation half-year using only earlier training data, same as v3. Add one vintage at each test, including its immediately preceding validation block. Start each study with one validation block. Keep up to four most recent, no duplicate half-years or rescoring old periods with newer fits. Assert v3 test score reproduction.",
+    "scale": "For each component estimate r = RMS of raw top-bottom validation score gaps and b = mean(gap times realized component edge) / r. Divide current raw test scores by current validation r. Use zero contribution for zero validation scale.",
+    "blend": "Average signed b across vintages with equal block weights. Floor each pooled estimate at zero. Normalize across the two components, using equal weights when both are zero. Shrink the day share halfway toward 0.5. Night share is its complement. Use direction alone for single-component ranks, which are invariant to positive rescaling.",
+    "controls": "recent uses only the latest validation estimates with no shrinkage, equivalent to v3 ranking when either estimate is positive. If both vanish use equal weights. equal uses 50/50 standardized scores. screened is the archived v3 split_fixed portfolio with its original endogenous exposure and cash rule, a separate non-matched benchmark."
+  },
+  "portfolio": {
+    "gross_per_sector": 0.02,
+    "matched": ["day", "night", "combined", "recent", "equal"],
+    "rule": "Every model and matched variant ranks all eligible stocks within date and sector and trades one top vs bottom pair. No model-specific cash filter. Skip a sector-date for all if any ranking is entirely tied. Partial ties broken alphabetically. Equal initial long and short stock dollars = sector budget / (2 + abs(short beta - long beta)). ETF dollars = stock dollars times (short beta - long beta). No resizing or reallocations after entry. Fixed shares from entry open through fifth close. Five day returns and four gaps count for every ranking.",
+    "checks": "Match ex ante gross for each sector-date across variants and models including the ETF. Report post-netting realized mean gross, return per mean gross as descriptive efficiency only, and annual contributions excluding each sector without replacement. Use the v2 stress grid and calendar including idle days. Report results through 2025 separately as a concentration diagnostic."
+  },
+  "decision": "For each model require the stable combined strategy to beat BOTH individual forecasts on main annualized net with positive lower paired 95% bounds and at least 3/5 improved half-years for each comparison. Also test each vs zero, day vs night, B vs A, combined vs recent and equal. Use 5000 paired within-fold moving block draws of whole dates, 10 sessions primary and 20 sensitivity. Nominal intervals conditional on fits. Track mean absolute change in day weights across folds. Retain all studies. No selection on results.",
+  "limitations": "Common entry gross does not force identical realized gross or risk. Mandatory trades isolate ranking but may be uneconomic. Fixed universe, nonuniform early coverage, prior research on these dates, assumed fills and borrow. No uninspected confirmation period."
+}
