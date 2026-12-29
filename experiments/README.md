@@ -7,6 +7,11 @@ listed there are not implicitly active.
 
 ## Direct spread-return forecasts
 
+The [training-history check](spread_return/v8/README.md) compared expanding
+and rolling two-year fits on the same dates. Rolling training lost money
+over July 2021–June 2026. Expanding training depended on the final half-year
+for its positive net return.
+
 The [risk sizing follow-up](spread_return/v7/README.md) kept the same
 three sector trades. Inverse volatility reduced main-sample volatility
 and drawdowns, with lower net returns and no clear Sharpe improvement.

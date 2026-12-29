@@ -1,0 +1,18 @@
+{
+  "experiment": "spread_return_v8",
+  "status": "Exploratory diagnostic, locked after v6 and v7. Final check on training-history sensitivity. No search over windows.",
+  "source": {
+    "manifest": "experiments/spread_return/v6/manifest.json",
+    "manifest_sha256": "5d124e126559e95342ac065e571f474498cc73ee515fd918526cbdd2970823ac"
+  },
+  "design": "Test the contribution of older stock ranking data. Use the long_ab linear study only. For each model compare expanding v5 unadjusted top three and all eligible sectors against a fixed trailing maximum of four training half-years and the identical single preceding validation half-year. No refitting of upstream correlation forecasts. Retain pairwise loss, features, pre-open timing, hedge, calibration, fallback, ranking by expected net per gross dollar, equal entries, costs, execution calendar and sector coverage. Select one pair per eligible sector in each variant. Date-matched existing shorter-history training from Feb 2023 included in the common 2024-26 period only as context.",
+  "train_half_years": 4,
+  "periods": {
+    "prior": "2021 H2 through 2023 H2",
+    "common": "2024 H1 through 2026 H1",
+    "before_2026": "2021 H2 through 2025 H2",
+    "full": "2021 H2 through 2026 H1",
+    "common_before_2026": "2024 H1 through 2025 H2"
+  },
+  "decision": "Examine rolling minus expanding top-three net and Sharpe using paired 10 and 20 session blocks. Check return concentration before 2026, half-year stability, comparison to all-sector controls and paired B minus A. When training covers at most four eligible blocks expect identical predictions and trades. Treat early overlap and all intervals as diagnostics only. No subsequent tuning on previously examined dates."
+}

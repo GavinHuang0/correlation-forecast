@@ -1,0 +1,19 @@
+{
+  "protocol_sha256": "4c9704cc1be878d8cf5286f3efe9e59bc11a8c98b2dfa9501ff403448c1abd97",
+  "versions": {
+    "python": "3.12.13",
+    "numpy": "2.5.1",
+    "pandas": "3.0.5"
+  },
+  "sha256": {
+    "experiments/spread_return/v8/comparisons.csv": "db6d9e414c1ed0061e63a34e764eb29161bda6b93ab788296e4a848602d3bd93",
+    "experiments/spread_return/v8/overview.csv": "600efd5648ec9c1a6a16a1e1e233ba5dc8223af44c7a608932eb5ad3133ba1ab",
+    "experiments/spread_return/v8/portfolio.csv": "b908d9c393397de9f511b827cd94718f8451c1992831dcc9d804388a4dae5923",
+    "experiments/spread_return/v8/summary.json": "49defe1650ebb1c750e3be1f8ab950355d1c29f1eed7a0b75d171bc2e194979c",
+    "experiments/spread_return/v8/training.csv": "44f07c68904014917a8df7e07fb114b298a0530ffc193cad19cdb77578876d11",
+    "outputs/spread_return/v8/component_scores.parquet": "88056bae368089a8e3f8cee610361b309ec49eddaab9132f5714d53aacd77e26",
+    "outputs/spread_return/v8/daily_returns.parquet": "ad09a844487be6197c04f0cc565e2138e86792e8a9bf48ac4dfb803990123e28",
+    "outputs/spread_return/v8/pairs.parquet": "ad5fd111b2225291377cdc1c857b73cfbe93ced0e486af575d21c3f5e2dc4866",
+    "scripts/sector_history_experiment.py": "ca4a4b172472c96f526664526ebb5929aa8330e95edfcd73932a3a726722dd31"
+  }
+}
