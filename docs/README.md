@@ -8,6 +8,7 @@
 | [`methodology.md`](methodology.md) | Targets, features, folds, estimators, semantic construction, and statistical tests |
 | [`results.md`](results.md) | Detailed long-Q and Q+L results, promotion decision, negative findings, and interpretation |
 | [`reproducibility.md`](reproducibility.md) | Protocols, commands, artifacts, hashes, and verification workflow |
+| [`trading_checkpoint.md`](trading_checkpoint.md) | Paused A/B/hybrid strategies, saved fits, independent test and covariance research plan |
 | [`../models/active/README.md`](../models/active/README.md) | Human-readable active model card |
 | [`../models/active/registry.json`](../models/active/registry.json) | Machine-readable model routing and exact selected metrics |
 | [`../models/archive/README.md`](../models/archive/README.md) | Archive policy and nonselected model groups |

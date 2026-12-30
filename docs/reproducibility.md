@@ -66,7 +66,10 @@ review, and metrics are tracked under
 
 ## Verification
 
-Run the repository tests from the project root:
+Run the repository tests from the project root. On Windows, make
+`psutil` available to the full suite so the news writer lock test uses
+the Windows process check. The December trading checkpoint passed all
+644 tests with `psutil` 7.2.2.
 
 ```powershell
 .\.venv-training\Scripts\python.exe -m unittest discover -s tests -p 'test_*.py'
@@ -88,6 +91,35 @@ equal the stored target-level winners and that the RRES-C6 T2 ETF statistics
 equal the stored paired-comparison result.
 
 Publication-time verification on 2026-08-01 passed **461/461 tests**.
+
+## Trading archive
+
+Start with the [December 2026 checkpoint](trading_checkpoint.md#restore-and-verify).
+The text model state restores the original fitted models for scoring. The
+private inputs below are needed for reproducing historical results or refitting.
+
+| Task | Original inputs to preserve |
+|---|---|
+| Refit the frozen T2 ETF ensemble and four spread regressions | `data/features/quant/training_v2/modeling_panel.parquet` and `outputs/spread_return/v3/fixed_panel.parquet`, bound by the [v10 fit](../experiments/spread_return/v10/summary.json) |
+| Check the archived 75-stock signals | `outputs/spread_return/v12/replay/` and the v10/v12 metadata referenced in its `inputs.json` |
+| Reproduce all v12 replay comparisons | The original `data/experiment10/` and `data/experiment12/` snapshots, training panels, v10 outputs, v11 source cache and [v12 runner](../experiments/spread_return/v12/README.md#reproduction) |
+
+The local backup `artifacts/trading/v12-local.zip` holds 1,069 files with
+repository-relative paths, including both refit panels, the original
+out-of-sample prediction inputs, v10/v12 market snapshots and trading outputs.
+It is Git-ignored and stays on the original machine. Its SHA-256 is
+`0f6c7557192b0829d051746b8234ad417d8362c37c9035c00997f593087f5be4`.
+Check it with `Get-FileHash -Algorithm SHA256 artifacts/trading/v12-local.zip`.
+For recovery, extract into a **separate clean checkout of the checkpoint**
+and run the read-only verification there. Use separate paths for revised
+panels and forecasts. The original experiment commands write to versioned
+result paths and can overwrite a historical run.
+
+At the pause all 529 references in the 13 spread manifests (v1–v12,
+including v5's exploratory follow-up) matched their SHA-256 hashes, as did
+the 18 input and output references for the two stock/ETF convergence studies.
+The [recorded environment](../models/trading/v12/checkpoint.json) uses
+Python 3.12.13 for the trading checkpoint.
 
 ## Public/private boundary
 

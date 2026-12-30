@@ -7,6 +7,11 @@ listed there are not implicitly active.
 
 ## Direct spread-return forecasts
 
+**Paused December 30, 2026.** The [trading checkpoint](../docs/trading_checkpoint.md)
+explains how to recover A, B and H, reuse the rankings with revised T2 ETF
+forecasts and keep the 2027 test independent. The next research focus is
+correlation forecasting.
+
 [Experiment 12](spread_return/v12/README.md) compares A, B and the hybrid
 using A's sectors with B's stocks. The 75-stock replay of the previously
 studied dates returned +0.18%, +0.33% and +1.76% after costs. All three

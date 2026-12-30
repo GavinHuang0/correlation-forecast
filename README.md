@@ -256,6 +256,11 @@ RMSE values therefore should not be compared directly. See the
 
 ### Downstream economic experiments
 
+**Trading research is paused while we revise the correlation forecasts.**
+The [December 2026 checkpoint](docs/trading_checkpoint.md) preserves the
+fitted A/B models, hybrid rule, pending holdout and proposed tests of
+covariance forecasts for hedging, spread risk, selection and sizing.
+
 The [five-session strategy studies](experiments/README.md#direct-spread-return-forecasts)
 compare sector-hedged long/short portfolios with matched stock and sector
 benchmarks. In [Experiment 12](experiments/spread_return/v12/README.md),
@@ -271,13 +276,14 @@ results measure correlation accuracy, not a demonstrated profitable strategy.
 
 ## Get started
 
-The public clone includes source code, protocols, tests, model cards, and
-compact results. Downloaded market/news data, generated panels and predictions,
-model weights, and credentials are kept outside Git. You can inspect the
-research and verify the selected results without those large artifacts.
+The repository includes source code, protocols, tests, model cards, compact
+results and the [trading baseline in JSON](models/trading/v12/checkpoint.json).
+Downloaded market/news data, generated panels and predictions, binary model
+files and credentials stay outside Git.
 
-**Python 3.13 is the verified local environment.** Start with the CPU-capable
-quantitative dependencies:
+The original forecasting workflow uses Python 3.13. The
+[trading checkpoint](docs/reproducibility.md#trading-archive) was verified on
+Python 3.12.13. Both use the CPU-capable quantitative dependencies.
 
 ```shell
 git clone https://github.com/GavinHuang0/correlation-forecast.git
@@ -340,12 +346,15 @@ experiment paths remain stable so the evidence can be traced across versions.
 
 ## Next improvements
 
-- **Prospective confirmation:** evaluate on an untouched period after
-  June 2026 with versioned news, effective-dated universe membership, and
-  balanced coverage.
-- **Stronger semantics:** add direction, surprise, materiality, and novelty;
-  complete C6-specific stale-news, wrong-stock, permutation, and quality controls.
-- **Reusable inference:** serialize complete fitted preprocessing and model
-  state alongside the existing configuration and artifact manifests.
-- **Economic application:** test direct spread-return targets, lower-turnover
-  execution, and position caps under a new preregistered protocol.
+- **Correlation forecasts** come first. Compare revisions against the
+  [current routes](models/active/README.md) on matched chronological folds.
+  Keep the frozen trading holdout out of model development.
+- **Prospective confirmation** needs fresh dates, versioned news,
+  effective-dated universe membership and balanced coverage.
+- **News features** can add direction, surprise, materiality and novelty.
+  Complete C6-specific stale-news, wrong-stock, permutation and quality controls.
+- **Reusable inference** for the other forecasting routes requires saving
+  their fitted preprocessing and model state alongside the existing manifests.
+- **Trading follow-up** stays on hold. Preserve the [independent test](docs/trading_checkpoint.md#pending-independent-test)
+  and evaluate [forecast-based risk and hedging](docs/trading_checkpoint.md#after-revising-the-correlation-forecasts)
+  in separate studies.
