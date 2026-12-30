@@ -1,0 +1,57 @@
+{
+  "experiment": "spread_return_v12",
+  "frozen_on": "2026-12-30",
+  "question": "On new dates and fifteen eligible stocks per sector, does the hybrid improve on both A and B and does any strategy beat every matched benchmark?",
+  "status": "Prospective test locked before its dates and before inspecting the wider replay. The separate Aug-Dec 2026 replay overlaps v10 and v11. Never pool these samples or use the replay to promote a model.",
+  "locks": {
+    "experiments/spread_return/v11/manifest.json": "6621eff63076e85003dc91b5c14b34cbd785f9f36abbaf33b9a3a244eb5b4589",
+    "config/spread_return_v10.json": "53fff68936b4a49b88a9596e1e00a1a19bae9c25bcb391651125070180d78e7b",
+    "config/spread_return_v11.json": "807db88420df10dc8b7428b40af2ec37961c88de6216c8ad85e5bcd01e99408a",
+    "config/price_universe.json": "05c0ed6b3cdab421f103f6846f1bb9706c33007e8c23799fd6e28bb2c6a85d46"
+  },
+  "calendar_sha256": "1c222d78bb5fb5de2b5d6f8383af828d768ac155c2f00d3bd370988a774a464c",
+  "replay": {
+    "role": "Wider-universe diagnostic only. Score the same 103 sessions as v10. Also repeat on the first four filed names per sector absent from both the training list and v10, retaining the broader context features. Use July only for historical signals.",
+    "roster": "config/spread_return_v12_membership.csv",
+    "roster_sha256_lf": "94c686db78e6ad658bd983a2988edf203ea5cced92c4819ad6ee9f2e664b6cbf",
+    "as_of": "2026-03-31",
+    "warmup": "2026-07-01",
+    "start": "2026-08-03",
+    "end": "2026-12-28",
+    "sessions": 103,
+    "entries": 99,
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1100663/000207169126012504/xslFormNPORT-P_X01/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1064641/000119312526256847/d128483dncsrs.htm"
+    ]
+  },
+  "signal": {
+    "entry": "2026-12-29",
+    "exit": "2027-01-05",
+    "role": "One new completed session at design time. Record a retrospective pre-open allocation only. No P&L or partial returns. Never treat this late-December entry as a fresh test of profitability."
+  },
+  "forward": {
+    "role": "Sole confirmatory evaluation. Use first 20 official sessions from Jan 4 to Feb 1 for the sector shadow portfolios. Start flat on Feb 2. Enter through Jun 24. Score only after Jun 30 has fully elapsed in New York.",
+    "roster": "config/spread_return_v12_forward_membership.csv",
+    "roster_sha256_lf": "986e4ef7c3f6cb21ca8f49812fc7556af56b709ec77e399488fb568bd880401e",
+    "as_of": "2026-09-30",
+    "warmup": "2027-01-04",
+    "start": "2027-02-02",
+    "end": "2027-06-30",
+    "sessions": 103,
+    "entries": 99,
+    "ineligible": ["SKHY"],
+    "eligibility": "Freeze the 15 largest disclosed equity holdings per ETF with a US listing spanning at least 500 sessions by Dec 28, 2026. SKHY listed in July 2026, so take the next eligible holding TSM. No substitutions using subsequent coverage, prices or survival.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1100663/000207169126029080/xslFormNPORT-P_X01/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1064641/000119312526486045/d148413dncsr.htm",
+      "https://news.skhynix.com/en/skhynix-lists-adrs-on-nasdaq/"
+    ]
+  },
+  "training": "Reproduce the exact v10 fits on original names and panel hashes. Spread targets end Dec 2025, calibration and correlation ensemble labels end June 2026. No tuning or updating coefficients between cohorts. Extend only the forecast date boundary. Use v10 09:00 ET pre-open features and fixed beta estimates. Stop on incomplete required coverage and report the fault. Do not drop a stock or shorten a test.",
+  "execution": "A and B select their own three sectors by expected net return. H selects A's sectors and uses B's stock pair and B's ETF hedge in each. Allocate 10% new gross per day equally to three including hedges. Open to fifth close, fixed shares and four nights. Net within auctions, 2 bp per side, 1% annual calendar borrow, cash earns zero, 5 bp fixed-trade stress. Report additive net on fixed capital over the full period.",
+  "stock_controls": "Hold schedule fixed and replace pairs using v10 random ordered pairs (1000, seed 102026), five-session beta-adjusted momentum and reversal. Secondary stock identity permutations.",
+  "sector_controls": "Hold pairs and hedges fixed and select three using v11 independent random orders (1000, seed 112026), 20-session prior shadow net profit, ETF momentum and reversal. H uses B's all-sector shadow profits. Secondary five-session rules, all five, and shuffling actual subsets (1000, seed 112027). Report fixed-weight contributions excluding Energy plus Semiconductors, and Health Care plus Semiconductors.",
+  "inference": "Use 5000 paired non-circular moving block draws of complete dates (seed 1729, length 10, sensitivity 20). Report nominal 95% intervals for cumulative net and paired differences, including H minus A, H minus B and B minus A. Path ranks are conditional on the observed price path.",
+  "decision": "Require positive net and strictly positive lower 95% bounds versus all seven primary controls for each arm. Separately require both H minus A and H minus B lower bounds positive for hybrid superiority. Require both conditions for hybrid promotion on the forward cohort. No interim scoring."
+}

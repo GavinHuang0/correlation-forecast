@@ -254,7 +254,14 @@ T2 ETF model above is an ensemble evaluated on a longer sample. Their pooled
 RMSE values therefore should not be compared directly. See the
 [RRES-C6 model card](experiments/quant_deterministic_news/v4/training/models/rres_coupling6_en/RESULTS.md).
 
-### Downstream economic experiment
+### Downstream economic experiments
+
+The [five-session strategy studies](experiments/README.md#direct-spread-return-forecasts)
+compare sector-hedged long/short portfolios with matched stock and sector
+benchmarks. In [Experiment 12](experiments/spread_return/v12/README.md),
+the hybrid using A's sectors and B's stocks earned +1.76% after costs on
+75 stocks over previously studied dates. None of the portfolios passed all
+seven benchmark comparisons. The separate 2027 forward test is pending.
 
 A separate [stock/ETF convergence study](experiments/stock_etf_spread/v2/README.md)
 tests the selected quant ensemble as a trading gate. The full-history

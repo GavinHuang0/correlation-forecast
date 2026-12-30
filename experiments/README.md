@@ -7,6 +7,12 @@ listed there are not implicitly active.
 
 ## Direct spread-return forecasts
 
+[Experiment 12](spread_return/v12/README.md) compares A, B and the hybrid
+using A's sectors with B's stocks. The 75-stock replay of the previously
+studied dates returned +0.18%, +0.33% and +1.76% after costs. All three
+lost money on the 20 unfamiliar additions. The independent test is frozen
+for February 2 through June 30, 2027, with January signal history.
+
 The [sector ranking benchmarks](spread_return/v11/README.md) held each
 model's stock pairs and entry budgets fixed. A and B beat random sector
 selection and shuffled timing in the 50-stock sample. Their advantages over

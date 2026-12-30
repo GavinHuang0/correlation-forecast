@@ -1,0 +1,495 @@
+{
+  "protocol_sha256": "9fe9e57dfcbbc852d835d578ed6416dcb0a9d914c2fbe3046749b8729a50e0e5",
+  "sample": "replay",
+  "evaluation": {
+    "role": "Wider-universe diagnostic only. Score the same 103 sessions as v10. Also repeat on the first four filed names per sector absent from both the training list and v10, retaining the broader context features. Use July only for historical signals.",
+    "roster": "config/spread_return_v12_membership.csv",
+    "roster_sha256_lf": "94c686db78e6ad658bd983a2988edf203ea5cced92c4819ad6ee9f2e664b6cbf",
+    "as_of": "2026-03-31",
+    "warmup": "2026-07-01",
+    "start": "2026-08-03",
+    "end": "2026-12-28",
+    "sessions": 103,
+    "entries": 99,
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1100663/000207169126012504/xslFormNPORT-P_X01/primary_doc.xml",
+      "https://www.sec.gov/Archives/edgar/data/1064641/000119312526256847/d128483dncsrs.htm"
+    ]
+  },
+  "checks": {
+    "signal": {
+      "forecast_date": "2026-12-29",
+      "end_date": "2027-01-05",
+      "asof_session": "2026-12-28",
+      "scored": false,
+      "status": "unscored",
+      "replay_rows": 9075,
+      "replay_dates": 121,
+      "reconciled_fields": [
+        "day_beta",
+        "gap_beta",
+        "daily_beta",
+        "gap_lag1",
+        "gap_5",
+        "gap_vol21",
+        "predicted_correlation"
+      ],
+      "signal_rows": 75,
+      "missing_required_rows": 0,
+      "selections": 9
+    },
+    "original50": {
+      "stock": {
+        "A_sectors": {
+          "entries": 297,
+          "max_random_replay_error": 1.6653345369377348e-16,
+          "max_permutation_A_replay_error": 2.220446049250313e-16,
+          "max_permutation_B_replay_error": 2.220446049250313e-16
+        },
+        "all": {
+          "entries": 495,
+          "max_random_replay_error": 1.6653345369377348e-16,
+          "max_permutation_A_replay_error": 1.6653345369377348e-16,
+          "max_permutation_B_replay_error": 2.220446049250313e-16
+        },
+        "B_sectors": {
+          "entries": 297,
+          "max_random_replay_error": 2.220446049250313e-16,
+          "max_permutation_A_replay_error": 2.220446049250313e-16,
+          "max_permutation_B_replay_error": 2.220446049250313e-16
+        }
+      },
+      "sector": {
+        "A": {
+          "max_original_daily_error": 0.0,
+          "max_batch_error": 2.220446049250313e-16,
+          "warmup_sessions": 22,
+          "evaluation_sessions": 103,
+          "entry_dates": 99
+        },
+        "B": {
+          "max_original_daily_error": 0.0,
+          "max_batch_error": 3.3306690738754696e-16,
+          "warmup_sessions": 22,
+          "evaluation_sessions": 103,
+          "entry_dates": 99
+        },
+        "H": {
+          "max_original_daily_error": 0.0,
+          "max_batch_error": 3.3306690738754696e-16,
+          "warmup_sessions": 22,
+          "evaluation_sessions": 103,
+          "entry_dates": 99
+        }
+      },
+      "supported": {
+        "A": false,
+        "B": false,
+        "H": false
+      },
+      "hybrid_superior": false
+    },
+    "expanded75": {
+      "stock": {
+        "A_sectors": {
+          "entries": 297,
+          "max_random_replay_error": 1.6653345369377348e-16,
+          "max_permutation_A_replay_error": 1.6653345369377348e-16,
+          "max_permutation_B_replay_error": 1.6653345369377348e-16
+        },
+        "all": {
+          "entries": 495,
+          "max_random_replay_error": 2.220446049250313e-16,
+          "max_permutation_A_replay_error": 2.220446049250313e-16,
+          "max_permutation_B_replay_error": 2.220446049250313e-16
+        },
+        "B_sectors": {
+          "entries": 297,
+          "max_random_replay_error": 1.6653345369377348e-16,
+          "max_permutation_A_replay_error": 2.220446049250313e-16,
+          "max_permutation_B_replay_error": 1.6653345369377348e-16
+        }
+      },
+      "sector": {
+        "A": {
+          "max_original_daily_error": 0.0,
+          "max_batch_error": 2.220446049250313e-16,
+          "warmup_sessions": 22,
+          "evaluation_sessions": 103,
+          "entry_dates": 99
+        },
+        "B": {
+          "max_original_daily_error": 0.0,
+          "max_batch_error": 2.220446049250313e-16,
+          "warmup_sessions": 22,
+          "evaluation_sessions": 103,
+          "entry_dates": 99
+        },
+        "H": {
+          "max_original_daily_error": 0.0,
+          "max_batch_error": 2.220446049250313e-16,
+          "warmup_sessions": 22,
+          "evaluation_sessions": 103,
+          "entry_dates": 99
+        }
+      },
+      "supported": {
+        "A": false,
+        "B": false,
+        "H": false
+      },
+      "hybrid_superior": false
+    },
+    "new20": {
+      "stock": {
+        "A_sectors": {
+          "entries": 297,
+          "max_random_replay_error": 1.1102230246251565e-16,
+          "max_permutation_A_replay_error": 2.220446049250313e-16,
+          "max_permutation_B_replay_error": 2.220446049250313e-16
+        },
+        "all": {
+          "entries": 495,
+          "max_random_replay_error": 1.1102230246251565e-16,
+          "max_permutation_A_replay_error": 2.220446049250313e-16,
+          "max_permutation_B_replay_error": 2.220446049250313e-16
+        },
+        "B_sectors": {
+          "entries": 297,
+          "max_random_replay_error": 1.6653345369377348e-16,
+          "max_permutation_A_replay_error": 2.220446049250313e-16,
+          "max_permutation_B_replay_error": 1.6653345369377348e-16
+        }
+      },
+      "sector": {
+        "A": {
+          "max_original_daily_error": 0.0,
+          "max_batch_error": 3.3306690738754696e-16,
+          "warmup_sessions": 22,
+          "evaluation_sessions": 103,
+          "entry_dates": 99
+        },
+        "B": {
+          "max_original_daily_error": 0.0,
+          "max_batch_error": 2.220446049250313e-16,
+          "warmup_sessions": 22,
+          "evaluation_sessions": 103,
+          "entry_dates": 99
+        },
+        "H": {
+          "max_original_daily_error": 0.0,
+          "max_batch_error": 2.220446049250313e-16,
+          "warmup_sessions": 22,
+          "evaluation_sessions": 103,
+          "entry_dates": 99
+        }
+      },
+      "supported": {
+        "A": false,
+        "B": false,
+        "H": false
+      },
+      "hybrid_superior": false
+    }
+  },
+  "confirmatory": false,
+  "frozen_v10_fit_reproduced": true,
+  "promotion": null,
+  "inputs": {
+    "input_sha256": {
+      "data/experiment10/bars/calendar/2024-01-01_2026-12-28.json": "cc599c9ef7d02a13979c9a258a78dcb95aea066daed405d0c4b054903e389be1",
+      "data/experiment12/latest/bars/calendar/2026-12-29_2026-12-29.json": "a18f93c98485a97875f39bddac2f83a80051bb59b7984a4bcef58ef1c03f0f29",
+      "data/experiment12/universe.json": "992f4cfbe3e45ec30791e0d456d1ff309f4267d8edbc0cab4d0a705c6baedc2a",
+      "config/stock_etf_spread_backtest_quant_v2.json": "5795943491e5c580185a9f466012bc84a39dde489376525bf6beab5f463cc488",
+      "data/experiment12/latest/official/fred_market_series.csv": "7f23a850995df3c8f7d363cd043ebb9ad734cb0771230b317e0914b37ecb0bc7",
+      "data/experiment12/latest/official/macro_release_calendar.csv": "007a13b9c3030e30e4706dd674c8820413b584eece58d6ae59a2b563239878b0"
+    },
+    "verified_chunks_sha256": "bc21bb360b8209bebc2cf598a1cd5213703f681de7d266bd3489ab9832b05c27",
+    "chunks": 320,
+    "core_coverage": {
+      "rows_before_complete_case_filter": 51525,
+      "complete_feature_row_fraction": 0.27365356622998543,
+      "post_warmup_complete_feature_row_fraction": 1.0,
+      "mean_primary_pair_valid_day_fraction": 1.0,
+      "sector_pair_coverage_minimum": {
+        "Semiconductors": 1.0,
+        "Financials": 1.0,
+        "Energy": 1.0,
+        "Health Care": 1.0,
+        "Industrials": 1.0
+      }
+    },
+    "rows": 9450,
+    "stocks": 75,
+    "protocol_sha256": "9fe9e57dfcbbc852d835d578ed6416dcb0a9d914c2fbe3046749b8729a50e0e5",
+    "cache_sha256": {
+      "features.parquet": "5e49ef4584c012976f48e45c70d36c131c42fa485d6f8f885d062af5e085512d",
+      "prices.parquet": "27c8f98ad3f5eae2d0708687a822afeb28e4ddf140e88e4758f54cbb8fd29908",
+      "sessions.parquet": "87b0346420a13960c39156b73949199ccb7997d736f5ae547cf65d615c630d3f"
+    },
+    "builder": "827bdc42fceb75acba865d50379ccb742bc757be8b999bae527ac9cc0cfb4cb6"
+  },
+  "overview": [
+    {
+      "model": "A",
+      "variant": "model",
+      "fold": "pooled",
+      "days": 103,
+      "active_days": 103,
+      "mean_gross_exposure": 0.476794894171443,
+      "peak_gross_exposure": 0.516665857139021,
+      "max_abs_weight": 0.081408251961598,
+      "annualized_intraday": 0.05815816862169,
+      "annualized_overnight": -0.001651501115654,
+      "annualized_gross": 0.056506667506035,
+      "annualized_turnover": 48.41771977927825,
+      "cost_bps": 2,
+      "borrow_rate": 0.01,
+      "annualized_trading_cost": 0.009683543955856,
+      "annualized_borrow_cost": 0.002307818045763,
+      "annualized_net": 0.044515305504417,
+      "annualized_volatility": 0.039259309797541,
+      "net_sharpe": 1.133878963588009,
+      "total_net": 0.018194747884742,
+      "max_drawdown_on_reference": -0.018294274040597,
+      "break_even_bps": 11.194011140414807,
+      "period_gross": 0.023095979179054,
+      "period_ex_energy_semis": -0.013455432093041,
+      "period_ex_health_semis": 0.001209505127072,
+      "period_net_5bp": 0.012257813197521,
+      "study": "original50"
+    },
+    {
+      "model": "B",
+      "variant": "model",
+      "fold": "pooled",
+      "days": 103,
+      "active_days": 103,
+      "mean_gross_exposure": 0.476503425825792,
+      "peak_gross_exposure": 0.518707729351676,
+      "max_abs_weight": 0.081408251961598,
+      "annualized_intraday": 0.064770612030725,
+      "annualized_overnight": 0.012481261258108,
+      "annualized_gross": 0.077251873288833,
+      "annualized_turnover": 48.46596156886744,
+      "cost_bps": 2,
+      "borrow_rate": 0.01,
+      "annualized_trading_cost": 0.009693192313773,
+      "annualized_borrow_cost": 0.002305062942161,
+      "annualized_net": 0.065253618032898,
+      "annualized_volatility": 0.039621665075346,
+      "net_sharpe": 1.646917612089476,
+      "total_net": 0.026671121656304,
+      "max_drawdown_on_reference": -0.018641187286099,
+      "break_even_bps": 15.463803444851987,
+      "period_gross": 0.031575170431547,
+      "period_ex_energy_semis": -0.009767969156188,
+      "period_ex_health_semis": 0.007879491465198,
+      "period_net_5bp": 0.020728271606788,
+      "study": "original50"
+    },
+    {
+      "model": "H",
+      "variant": "model",
+      "fold": "pooled",
+      "days": 103,
+      "active_days": 103,
+      "mean_gross_exposure": 0.475351111743419,
+      "peak_gross_exposure": 0.518398232200008,
+      "max_abs_weight": 0.081408251961598,
+      "annualized_intraday": 0.079836803367734,
+      "annualized_overnight": 0.013259492640838,
+      "annualized_gross": 0.093096296008572,
+      "annualized_turnover": 48.429234839292576,
+      "cost_bps": 2,
+      "borrow_rate": 0.01,
+      "annualized_trading_cost": 0.009685846967859,
+      "annualized_borrow_cost": 0.002301124114297,
+      "annualized_net": 0.081109324926416,
+      "annualized_volatility": 0.038891632401687,
+      "net_sharpe": 2.085521227000437,
+      "total_net": 0.03315182725167,
+      "max_drawdown_on_reference": -0.018780624741866,
+      "break_even_bps": 18.748008758670117,
+      "period_gross": 0.038051263844774,
+      "period_ex_energy_semis": -0.007091257674536,
+      "period_ex_health_semis": 0.008244708810189,
+      "period_net_5bp": 0.027213480598757,
+      "study": "original50"
+    },
+    {
+      "model": "A",
+      "variant": "model",
+      "fold": "pooled",
+      "days": 103,
+      "active_days": 103,
+      "mean_gross_exposure": 0.47991176487007,
+      "peak_gross_exposure": 0.516646946858836,
+      "max_abs_weight": 0.079989281268325,
+      "annualized_intraday": 0.000325693136564,
+      "annualized_overnight": 0.016122693715569,
+      "annualized_gross": 0.016448386852133,
+      "annualized_turnover": 48.455131781642294,
+      "cost_bps": 2,
+      "borrow_rate": 0.01,
+      "annualized_trading_cost": 0.009691026356328,
+      "annualized_borrow_cost": 0.002371962766626,
+      "annualized_net": 0.004385397729178,
+      "annualized_volatility": 0.040209544092419,
+      "net_sharpe": 0.10906360238999,
+      "total_net": 0.001792444309942,
+      "max_drawdown_on_reference": -0.022090895839141,
+      "break_even_bps": 2.905042988829474,
+      "period_gross": 0.006722951768927,
+      "period_ex_energy_semis": -0.024785510385955,
+      "period_ex_health_semis": -0.005361408302863,
+      "period_net_5bp": -0.004149077801378,
+      "study": "expanded75"
+    },
+    {
+      "model": "B",
+      "variant": "model",
+      "fold": "pooled",
+      "days": 103,
+      "active_days": 103,
+      "mean_gross_exposure": 0.478176845427818,
+      "peak_gross_exposure": 0.515192353202288,
+      "max_abs_weight": 0.081732485022578,
+      "annualized_intraday": -0.005784677947845,
+      "annualized_overnight": 0.025801303310446,
+      "annualized_gross": 0.020016625362601,
+      "annualized_turnover": 48.484021520385824,
+      "cost_bps": 2,
+      "borrow_rate": 0.01,
+      "annualized_trading_cost": 0.009696804304077,
+      "annualized_borrow_cost": 0.002337213022086,
+      "annualized_net": 0.007982608036438,
+      "annualized_volatility": 0.040687687991028,
+      "net_sharpe": 0.196192224984574,
+      "total_net": 0.003262732649814,
+      "max_drawdown_on_reference": -0.023790263183351,
+      "break_even_bps": 3.646440989446707,
+      "period_gross": 0.008181398461698,
+      "period_ex_energy_semis": -0.018301365123004,
+      "period_ex_health_semis": -0.007786147616855,
+      "period_net_5bp": -0.002682331893757,
+      "study": "expanded75"
+    },
+    {
+      "model": "H",
+      "variant": "model",
+      "fold": "pooled",
+      "days": 103,
+      "active_days": 103,
+      "mean_gross_exposure": 0.478961147256066,
+      "peak_gross_exposure": 0.517405537023336,
+      "max_abs_weight": 0.081732485022578,
+      "annualized_intraday": 0.037917718446985,
+      "annualized_overnight": 0.017124794356878,
+      "annualized_gross": 0.055042512803863,
+      "annualized_turnover": 48.469608816722854,
+      "cost_bps": 2,
+      "borrow_rate": 0.01,
+      "annualized_trading_cost": 0.009693921763345,
+      "annualized_borrow_cost": 0.002355161316662,
+      "annualized_net": 0.042993429723856,
+      "annualized_volatility": 0.040870443304986,
+      "net_sharpe": 1.051944296347065,
+      "total_net": 0.017572711355386,
+      "max_drawdown_on_reference": -0.020456342915654,
+      "break_even_bps": 10.870182940082431,
+      "period_gross": 0.02249753499523,
+      "period_ex_energy_semis": -0.016559829122997,
+      "period_ex_health_semis": -0.003880163420918,
+      "period_net_5bp": 0.011629414083811,
+      "study": "expanded75"
+    },
+    {
+      "model": "A",
+      "variant": "model",
+      "fold": "pooled",
+      "days": 103,
+      "active_days": 103,
+      "mean_gross_exposure": 0.468922162734422,
+      "peak_gross_exposure": 0.515612734469486,
+      "max_abs_weight": 0.081316175703518,
+      "annualized_intraday": -0.038269461199041,
+      "annualized_overnight": 0.014689043354564,
+      "annualized_gross": -0.023580417844477,
+      "annualized_turnover": 48.393904033287775,
+      "cost_bps": 2,
+      "borrow_rate": 0.01,
+      "annualized_trading_cost": 0.009678780806658,
+      "annualized_borrow_cost": 0.002151333190361,
+      "annualized_net": -0.035410531841495,
+      "annualized_volatility": 0.03715974256957,
+      "net_sharpe": -0.952927264638593,
+      "total_net": -0.014473352300294,
+      "max_drawdown_on_reference": -0.034985122504006,
+      "break_even_bps": -5.317147179764182,
+      "period_gross": -0.009638027928496,
+      "period_ex_energy_semis": -0.018227243844297,
+      "period_ex_health_semis": 0.000395567671739,
+      "period_net_5bp": -0.020407366723423,
+      "study": "new20"
+    },
+    {
+      "model": "B",
+      "variant": "model",
+      "fold": "pooled",
+      "days": 103,
+      "active_days": 103,
+      "mean_gross_exposure": 0.466872637955541,
+      "peak_gross_exposure": 0.517575649211605,
+      "max_abs_weight": 0.080020650829732,
+      "annualized_intraday": -0.041789699928304,
+      "annualized_overnight": -0.004865332887156,
+      "annualized_gross": -0.04665503281546,
+      "annualized_turnover": 48.41464036962063,
+      "cost_bps": 2,
+      "borrow_rate": 0.01,
+      "annualized_trading_cost": 0.009682928073924,
+      "annualized_borrow_cost": 0.002158687799353,
+      "annualized_net": -0.058496648688737,
+      "annualized_volatility": 0.038683058992541,
+      "net_sharpe": -1.512203279994374,
+      "total_net": -0.02390934450373,
+      "max_drawdown_on_reference": -0.044850111866278,
+      "break_even_bps": -10.082429662214892,
+      "period_gross": -0.019069318968224,
+      "period_ex_energy_semis": -0.021729320778015,
+      "period_ex_health_semis": -0.01423863200507,
+      "period_net_5bp": -0.029845901596671,
+      "study": "new20"
+    },
+    {
+      "model": "H",
+      "variant": "model",
+      "fold": "pooled",
+      "days": 103,
+      "active_days": 103,
+      "mean_gross_exposure": 0.470422239105066,
+      "peak_gross_exposure": 0.516947986212115,
+      "max_abs_weight": 0.080142594530792,
+      "annualized_intraday": -0.033990160908828,
+      "annualized_overnight": -0.000780172830861,
+      "annualized_gross": -0.034770333739689,
+      "annualized_turnover": 48.41029977888845,
+      "cost_bps": 2,
+      "borrow_rate": 0.01,
+      "annualized_trading_cost": 0.009682059955778,
+      "annualized_borrow_cost": 0.002154211234091,
+      "annualized_net": -0.046606604929558,
+      "annualized_volatility": 0.035483365470587,
+      "net_sharpe": -1.313477577773497,
+      "total_net": -0.019049525030732,
+      "max_drawdown_on_reference": -0.038480206672272,
+      "break_even_bps": -7.627415062999196,
+      "period_gross": -0.014211684028524,
+      "period_ex_energy_semis": -0.016774366795851,
+      "period_ex_health_semis": -0.008817965070933,
+      "period_net_5bp": -0.024985549884572,
+      "study": "new20"
+    }
+  ]
+}
