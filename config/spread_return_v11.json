@@ -1,0 +1,55 @@
+{
+  "experiment": "spread_return_v11",
+  "status": "Retrospective sector attribution. Design locked before evaluating new benchmarks. The model outcomes and dates of experiments 6 and 10 have already been inspected. This is not a new holdout.",
+  "question": "Does either model select three sectors more profitably than independent random choice, trailing model profitability, ETF momentum or ETF mean reversion when the stock pair and hedge of every sector-date remain fixed?",
+  "sources": {
+    "v10_manifest_sha256": "989d712df7f7b774e44b99c59ddd3ff8795d293baf7c3485d5b624bfe77dc845",
+    "v6_manifest_sha256": "5d124e126559e95342ac065e571f474498cc73ee515fd918526cbdd2970823ac",
+    "v2_protocol_sha256": "fa8ea3662f6ad184fb18de0425b74abec5d5be0b1b9b7cc666d9baeaf53829f9"
+  },
+  "studies": {
+    "expanded": {
+      "role": "Primary. The 50-name July 2026 disclosed cohort in v10. Rebuild July 2026 candidates from frozen fits as signal history only.",
+      "start": "2026-08-03",
+      "end": "2026-12-28",
+      "days": 103,
+      "entries": 99
+    },
+    "new_only": {
+      "role": "Sensitivity. Same v10 evaluation, same twenty previously unmodeled stocks. No new fits or date selection.",
+      "start": "2026-08-03",
+      "end": "2026-12-28",
+      "days": 103,
+      "entries": 99
+    },
+    "prior": {
+      "role": "Historical robustness. Original 30-stock v6 primary, first 20 sessions for signal history. Freeze stock pairs and rankings, start every comparison flat, keep v6 fold wind-downs.",
+      "start": "2024-01-31",
+      "end": "2026-06-30",
+      "days": 605,
+      "entries": 585
+    }
+  },
+  "matching": "Within A or B preserve the exact future-blind candidate stock pair, lagged stock betas, fixed ETF hedge, order dates, cost rates, and five-session fixed-share execution. Three distinct sectors daily with 10% gross of fixed reference capital divided equally among them. Also show all five using the same total budget. Never choose stocks using a benchmark rank. Realized portfolios may differ in gross after position netting.",
+  "accounting": "Use v3 execution and v2 cost accounting. Start each evaluation flat. Open t to close t+4, four nights, zero cash yield. Charge 2 basis points per side on auction trades after netting and 1% annual calendar borrow on closing net shorts. Keep choices fixed in cost stresses including 5 bp per side. Include idle dates and final wind-down. Compare period net and 252 times mean daily net.",
+  "windows": {
+    "main": 20,
+    "additional": 5
+  },
+  "variants": {
+    "model": "Frozen expected net per gross dollar rank_net at most three, including the archived calibration fallback. No re-ranking based on outcomes.",
+    "profit": "Rank prior 20 official sessions' net mark-to-market profit for this model's continuously simulated all-five portfolio, separately by sector. Every sector gets 2% new gross per entry, including sectors that would never be selected. Include fees, accrued borrow and all live cohorts through yesterday's close only. Allow signal history across folds, no positions across folds.",
+    "momentum": "Rank sector ETFs by trailing 20-session adjusted simple close-to-close return from close t-21 through close t-1, highest first.",
+    "reversal": "Lowest trailing ETF returns first. Keep the model's own long and short unchanged. Ties on every benchmark break alphabetically by sector.",
+    "additional": "Repeat all three deterministic benchmarks for five prior sessions, preserving the same test dates.",
+    "random": "Draw three of five sectors uniformly without replacement per entry date, independently through time. Use common draws across models, simulate and charge each portfolio separately.",
+    "shuffled": "Secondary timing diagnostic. Randomly permute the model's complete three-sector subsets across eligible dates within each fold to preserve frequencies and sector co-occurrences. This retrospective control cannot trade in real time."
+  },
+  "random": {
+    "paths": 1000,
+    "seed": 112026,
+    "shuffle_seed": 112027
+  },
+  "inference": "Use the v2 paired non-circular moving-block resampling on whole session dates within folds with 5000 draws. 10 sessions primary and 20 sensitivity. Compare to daily mean across independently costed paths. Path ranks condition on observed prices and are distinct from uncertainty across dates. Model B minus A mixes different stock pairs and may mix sector schedules.",
+  "decision": "Assess A and B separately in expanded. Require positive model period net and a strictly positive lower bound of the paired 95% interval versus each of random, profit, momentum and reversal, using the primary block and signal lengths. No choice of benchmark or sample based on results. Report secondary evidence separately, including new_only, prior, five-session rules and concentration controls."
+}

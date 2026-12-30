@@ -7,6 +7,12 @@ listed there are not implicitly active.
 
 ## Direct spread-return forecasts
 
+The [sector ranking benchmarks](spread_return/v11/README.md) held each
+model's stock pairs and entry budgets fixed. A and B beat random sector
+selection and shuffled timing in the 50-stock sample. Their advantages over
+trailing profit and momentum were uncertain, and the lead over momentum
+almost disappeared on new companies.
+
 The [50-stock holdout](spread_return/v10/README.md) tested 103 previously
 unused sessions from August through December 2026. The top-three portfolios
 earned +1.82% for A and +2.67% for B after costs. Both beat all three
