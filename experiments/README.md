@@ -7,6 +7,12 @@ listed there are not implicitly active.
 
 ## Direct spread-return forecasts
 
+The [50-stock holdout](spread_return/v10/README.md) tested 103 previously
+unused sessions from August through December 2026. The top-three portfolios
+earned +1.82% for A and +2.67% for B after costs. Both beat all three
+benchmarks on average with wide intervals. B's advantage on common selected
+sectors disappeared when the choices were restricted to new stocks.
+
 The [stock selection study](spread_return/v9/README.md) held dates, sectors
 and entry budgets fixed. A and B beat random picks, mean reversion and
 momentum on average. Neither established a reliable lead over mean

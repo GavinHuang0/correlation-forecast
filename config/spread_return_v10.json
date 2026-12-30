@@ -1,0 +1,38 @@
+{
+  "experiment": "spread_return_v10",
+  "status": "Design frozen after checking dates, membership, historical replay and availability, before computing holdout strategies. A retrospective test on dates previously unused by this project. No forward trading.",
+  "evaluation": {
+    "start": "2026-08-03",
+    "end": "2026-12-28",
+    "fold": "fold_14",
+    "sessions": 103,
+    "entries": 99,
+    "cutoff": "09:00 America/New_York",
+    "exclusions": "Previous strategy history ends June 30. July includes unrelated provider checks and is reserved for initialization only. End before the current partial New York date and the provider's recent-data cutoff."
+  },
+  "universe": {
+    "membership": "config/spread_return_v10_membership.csv",
+    "membership_sha256_lf": "30ac83d431fd376e9f4ff00786c3f3976f4f94523624ffe23f93c25ff2764fd7",
+    "prior": "config/price_universe.json",
+    "prior_sha256": "05c0ed6b3cdab421f103f6846f1bb9706c33007e8c23799fd6e28bb2c6a85d46",
+    "selection": "One semiannual cohort effective July 1. For each of the original five ETFs take its ten largest disclosed equity holdings as of March 31 in reports filed before July 1. Use reported order for SPDR ties. Hold roster fixed through December. Do not screen stocks on subsequent survival, performance, or future coverage.",
+    "sources": {
+      "SOXX": "https://www.sec.gov/Archives/edgar/data/1100663/000207169126012504/xslFormNPORT-P_X01/primary_doc.xml",
+      "SPDR": "https://www.sec.gov/Archives/edgar/data/1064641/000119312526256847/d128483dncsrs.htm"
+    }
+  },
+  "studies": {
+    "expanded": 10,
+    "new_only": 4
+  },
+  "new_only": "Secondary transfer test, ten-name sector features as in expanded, restrict the opportunity set before choosing pairs and sectors to the four highest disclosure-ranked names per sector absent from the 30 training names. Never select a subset on outcomes.",
+  "prior_manifest_sha256": "689ad8e1ce2ae01a14ecc76a956e5dd1b8928b068754814f6a85f81ab68e085d",
+  "training": "Reuse existing v2 quant histories, v3 fixed spread histories, v4 latest calibration and v6 expected net ranking. Fit on original names only. Validate and calibrate on 2026 H1, purge target ends at fold boundaries. Fit upstream T2 ETF v2 rung 3 (CPU) through June 30. Spread pairwise logit fit Feb 2 2023 to Dec 31 2025. No new tuning or holdout fitting. Five-session continuous positions, fixed lagged hedges, no fallback based on results.",
+  "features": "Alpaca 15-minute SIP adjusted all, Jan 2024 through Dec 28 2026, official market sessions, overnight and pre-open features per training protocol. No realized holdout targets for selection. Prior history includes pre-membership prices for warmup only. Apply original optional input handling, no future-dependent coverage filter. If an entire sector lacks valid required pre-open inputs, cancel that day's new entries across all portfolios and disclose the reason. Do not discard held dates. Require executable opening and closing marks.",
+  "controls": "Hold dates, entry sector gross and total gross constant. Use A top three, B top three, and all five schedules with every picker. Per sector, long one stock and short one, fixed beta-difference ETF hedge. 10% of reference allocated per entry divided equally. Hold shares from first open to fifth close. Uniform independent directed random pairs, also stock identity permutations preserving the model's repeated choices. Mean reversion buys the lowest and shorts the highest prior five completed sessions' beta-adjusted ETF-relative simple return, momentum reverses it. Zero cash yield, 2 bp each side of trades after netting, 1% annual calendar borrow and 5 bp stress. All returns on fixed reference capital.",
+  "random": {
+    "paths": 1000,
+    "seed": 102026
+  },
+  "decision": "For each model on its own expanded top-three sector schedule, require positive net and positive lower 95% bounds on paired net gains over independent random, mean reversion and momentum. Separately compare B minus A within each schedule and assess exposure-matched permutations, new-only stocks and sector exclusions without reallocating. Use 5000 paired moving-block resamples of whole dates with 10 sessions primary and 20 sensitivity as in v9. Only one partial half-year, no multi-fold stability claim. Report cumulative period gains first, with 252x daily mean for comparison. No selection among variants based on these tests."
+}
