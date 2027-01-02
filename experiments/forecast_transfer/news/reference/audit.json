@@ -18,14 +18,14 @@
     "experiments/forecast_transfer/news/reference/paired.csv": "2d43b3a25c8476cf17b5538bf844007d2cff88b7708ad7997553a42143b1b79e",
     "experiments/forecast_transfer/news/reference/partition.csv": "3b1612cd2bae636e76ea0e7e6397f6b01a418fa2b3ef0a31d12ccbcea31df464",
     "experiments/forecast_transfer/news/reference/route_match.csv": "95724903e08b878819c69fdcf74c1d8ef73744dd32c8e5241838f1ce00d5e6ca",
-    "experiments/forecast_transfer/news/reference/sample.json": "3b91d3b81b17423ea64271da8125814f1a5333dea14888f6f5129fe9e3168fbb",
+    "experiments/forecast_transfer/news/reference/sample.json": "36c5f62c4c92d74a1ffe3f4df20184d9514214013ad9add36cdbaac0ff8cb3e5",
     "experiments/forecast_transfer/news/reference/summary.csv": "3515ff71c8d834116916230a23fc9e743f867f7e8291d7ebb19bcca7c934e46a",
     "experiments/forecast_transfer/news/reference/support.csv": "113e4903eab6e8139c06ef4c9b8a0ed476679f374f9dcdccb145cbed1e65ba47",
     "outputs/forecast_transfer/news/reference/source.parquet": "c986a9074e60d46657edad744a6ef30c38d5440b93e4b4dbc0ec1907fdc08c42",
     "outputs/forecast_transfer/news/routing/articles.parquet": "13cf9664b3aadf058af6c86d9eabb02bee113682b709114f053f698ec67fbe03",
     "outputs/forecast_transfer/news/routing/assignments.parquet": "dc4ce9b8aeee38634af16c91affc04497ad9188e3a92c1838b1284f3d7e8ffe2",
     "scripts/news5_decisions.py": "f489fe03bb14d6c25bba868cd6b3669d5d59f7be2c06517f58a10c4f999ad013",
-    "scripts/news5_reference.py": "7ad408410f4948edc6cef69ec37315647c8b09fc8ae49a86b308cb790e87fe46"
+    "scripts/news5_reference.py": "81517d73ac4c2ebc931297a09716747ebf164b22dbda5b5825a8fdb8eb0fd851"
   },
   "human_verified": false,
   "replicated": 80

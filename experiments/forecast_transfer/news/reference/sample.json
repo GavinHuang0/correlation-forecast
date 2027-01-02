@@ -9,9 +9,9 @@
     "wire": 12
   },
   "files": {
-    "C:/Users/gavin/correlation-forecast/data/benchmarks/news_text_ablation_300/v1/massive_description.jsonl": "24dc9de18dc6123ad26ad5fd21b4e46175b695a220fbd85a089d9394c74ce2a4",
     "config/news_deterministic_v2_static_rules.json": "3f507da8ebbee8c2237962ea24c6bb62c66050b0e11d1f0c3cc6a988adcccd66",
     "config/news_target_universe_30.json": "18075f33e372e47cd4cddfc33936435797bff682bc55ad5ee927f50704b286c8",
+    "data/benchmarks/news_text_ablation_300/v1/massive_description.jsonl": "24dc9de18dc6123ad26ad5fd21b4e46175b695a220fbd85a089d9394c74ce2a4",
     "data/features/news_deterministic/massive_v1/normalized_articles.csv.gz": "9d20803816f8cf63fe02b0b4d6e95ce3f3df735f3ef71a930904e80c6928d220",
     "experiments/forecast_transfer/news/events/release_articles.csv": "d2b17001bff1a2499d742e6fafe976da137e48b98df2ec830aa956fab4cdf1b0",
     "experiments/forecast_transfer/news/events/trace.csv": "b67e606ccbcecb94387a5ef0cc25222257cfa51d58be696c2016597e4338bc58",

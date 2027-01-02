@@ -180,7 +180,7 @@ def main():
     print(a[["a","b"]].ne("").sum())
     print(a.groupby(["split","stratum"]).similarity.min())
     export(a,d)
-    files=[cov.NORMAL,prior.BENCH,cov.RULES,cov.TARGETS,events.DEST/"release_articles.csv",
+    files=[cov.NORMAL,prior.BENCH.relative_to(prior.ROOT),cov.RULES,cov.TARGETS,events.DEST/"release_articles.csv",
            events.DEST/"trace.csv",ROOT/"manifest.csv",LOCAL/"a.txt",LOCAL/"b.txt",LOCAL/"inputs.parquet"]
     common.atomic_json(ROOT/"sample.json",dict(seed=SEED,periods=PERIODS,counts=COUNTS,
          files={p.as_posix():prior.digest(p) for p in files}))
