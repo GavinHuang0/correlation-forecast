@@ -1,0 +1,31 @@
+sector,stock,days,available,latest,older_than_hour,exact_response,fund,clipped
+Energy,COP,917,885,527,42,326,917,0
+Energy,CVX,917,916,797,3,678,917,1
+Energy,EOG,917,693,266,106,112,917,0
+Energy,MPC,917,684,284,106,107,917,0
+Energy,SLB,917,916,732,5,567,917,1
+Energy,XOM,917,917,874,0,822,917,0
+Financials,BAC,917,917,907,0,891,917,0
+Financials,C,917,917,848,0,737,917,2
+Financials,GS,917,823,528,29,316,917,1
+Financials,JPM,917,915,802,2,654,917,1
+Financials,MS,917,881,542,41,302,917,1
+Financials,WFC,917,913,731,12,534,917,1
+Health Care,ABBV,917,800,364,56,171,890,2
+Health Care,AMGN,917,695,264,90,92,890,2
+Health Care,GILD,917,857,433,68,202,890,1
+Health Care,JNJ,917,893,533,38,280,890,0
+Health Care,MRK,917,895,585,29,380,890,1
+Health Care,PFE,917,917,909,0,903,890,1
+Industrials,BA,917,917,906,0,875,860,1
+Industrials,CAT,917,863,572,32,357,860,1
+Industrials,DE,917,630,233,106,84,860,2
+Industrials,LMT,917,660,328,45,177,860,2
+Industrials,UNP,917,391,132,98,27,860,3
+Industrials,UPS,917,791,540,45,345,860,6
+Semiconductors,AMD,917,917,917,0,917,911,3
+Semiconductors,AVGO,917,874,739,10,635,911,4
+Semiconductors,INTC,917,917,917,0,917,911,6
+Semiconductors,MU,917,917,909,0,879,911,2
+Semiconductors,NVDA,917,917,917,0,917,911,3
+Semiconductors,QCOM,917,917,849,0,743,911,5

@@ -1,0 +1,13 @@
+scope,rule,raw,semantic,selected,one_sector,all_five,updated
+all,all,19510,19219,17647,15181,1563,146
+all,headline,1239,1192,1172,380,738,90
+all,fresh,663,634,626,224,374,61
+all,trade,394,365,356,207,124,19
+spy_only,all,586,295,295,10,285,57
+spy_only,headline,267,220,220,2,218,45
+spy_only,fresh,151,122,122,0,122,26
+spy_only,trade,69,40,40,1,39,9
+other,all,18924,18924,17352,15171,1278,89
+other,headline,972,972,952,378,520,45
+other,fresh,512,512,504,224,252,35
+other,trade,325,325,316,206,85,10

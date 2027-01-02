@@ -1,0 +1,43 @@
+stock,notice_date,scheduled_date,release_session,source_url,kind,detail
+DE,2023-02-08,2023-02-17,unknown,https://www.newswire.ca/news-releases/deere-to-announce-first-quarter-2023-financial-results-835762669.html,call,Deere scheduled a 09:00 Central call. Release timing unspecified.
+DE,2023-05-10,2023-05-19,unknown,https://www.prnewswire.com/news-releases/deere-to-announce-second-quarter-2023-financial-results-301820594.html,call,Deere scheduled a 09:00 Central call. Release timing unspecified.
+DE,2023-08-09,2023-08-18,unknown,https://www.newswire.ca/news-releases/deere-to-announce-third-quarter-2023-financial-results-811048156.html,call,Deere scheduled a 09:00 Central call. Release timing unspecified.
+DE,2023-11-15,2023-11-22,unknown,https://www.newswire.ca/news-releases/deere-to-announce-fourth-quarter-2023-financial-results-806612013.html,call,Deere scheduled a 09:00 Central call. Release timing unspecified.
+DE,2024-02-05,2024-02-15,unknown,https://www.prnewswire.com/news-releases/deere-to-announce-first-quarter-2024-financial-results-302053421.html,call,Deere scheduled a 09:00 Central call. Release timing unspecified.
+DE,2024-05-08,2024-05-16,unknown,https://www.prnewswire.com/news-releases/deere-to-announce-second-quarter-2024-financial-results-302140072.html,call,Deere scheduled a 09:00 Central call. Release timing unspecified.
+DE,2024-08-01,2024-08-15,unknown,https://www.prnewswire.com/news-releases/deere-to-announce-third-quarter-2024-financial-results-302212265.html,call,Deere scheduled a 09:00 Central call. Release timing unspecified.
+DE,2024-11-07,2024-11-21,unknown,https://www.prnewswire.com/news-releases/deere-to-announce-fourth-quarter-2024-financial-results-302298555.html,call,Deere scheduled a 09:00 Central call. Release timing unspecified.
+DE,2025-02-07,2025-02-13,unknown,https://www.prnewswire.com/news-releases/deere-to-announce-first-quarter-2025-financial-results-302371390.html,call,Deere scheduled a 09:00 Central call. Release timing unspecified.
+DE,2025-04-30,2025-05-15,unknown,https://www.prnewswire.com/news-releases/deere-to-announce-second-quarter-2025-financial-results-302443004.html,call,Deere scheduled a 09:00 Central call. Release timing unspecified.
+DE,2025-07-30,2025-08-14,unknown,https://www.prnewswire.com/news-releases/deere-to-announce-third-quarter-2025-financial-results-302516638.html,call,Deere scheduled a 09:00 Central call. Release timing unspecified.
+DE,2025-11-12,2025-11-26,unknown,https://www.prnewswire.com/news-releases/deere-to-announce-fourth-quarter-2025-financial-results-302609259.html,call,Deere scheduled a 09:00 Central call. Release timing unspecified.
+DE,2026-02-04,2026-02-19,unknown,https://www.prnewswire.com/news-releases/deere-to-announce-first-quarter-2026-financial-results-302674319.html,call,Deere scheduled a 09:00 Central call. Release timing unspecified.
+DE,2026-05-06,2026-05-21,unknown,https://www.prnewswire.com/news-releases/deere-to-announce-second-quarter-2026-financial-results-302764173.html,call,Deere scheduled a 09:00 Central call. Release timing unspecified.
+LMT,2023-01-17,2023-01-24,pre-market,https://news.lockheedmartin.com/2023-01-17-Lockheed-Martin-Announces-Fourth-Quarter-and-Full-Year-2022-Earnings-Results-Webcast,issuer,Issuer separately states results will precede market open.
+LMT,2023-04-11,2023-04-18,pre-market,https://news.lockheedmartin.com/2023-04-11-Lockheed-Martin-Announces-First-Quarter-2023-Earnings-Results-Webcast,issuer,Issuer separately states results will precede market open.
+LMT,2023-07-11,2023-07-18,pre-market,https://news.lockheedmartin.com/2023-07-11-Lockheed-Martin-Announces-Second-Quarter-2023-Earnings-Results-Webcast,issuer,Issuer separately states results will precede market open.
+LMT,2023-10-10,2023-10-17,pre-market,https://news.lockheedmartin.com/2023-10-10-Lockheed-Martin-Announces-Third-Quarter-2023-Earnings-Results-Webcast,issuer,Issuer separately states results will precede market open.
+LMT,2024-01-16,2024-01-23,pre-market,https://news.lockheedmartin.com/2024-01-16-Lockheed-Martin-Announces-Fourth-Quarter-and-Full-Year-2023-Earnings-Results-Webcast,issuer,Issuer separately states results will precede market open.
+LMT,2024-04-01,2024-04-23,pre-market,https://news.lockheedmartin.com/2024-04-01-Lockheed-Martin-Announces-First-Quarter-2024-Earnings-Results-Webcast,issuer,Issuer separately states results will precede market open.
+LMT,2024-07-01,2024-07-23,pre-market,https://news.lockheedmartin.com/2024-07-01-Lockheed-Martin-Announces-Second-Quarter-2024-Earnings-Results-Webcast,issuer,Issuer separately states results will precede market open.
+LMT,2024-10-01,2024-10-22,pre-market,https://news.lockheedmartin.com/2024-10-01-Lockheed-Martin-Announces-Third-Quarter-2024-Earnings-Results-Webcast,issuer,Issuer separately states results will precede market open.
+LMT,2025-01-02,2025-01-28,pre-market,https://news.lockheedmartin.com/2025-01-02-Lockheed-Martin-Announces-Fourth-Quarter-and-Full-Year-2024-Earnings-Results-Webcast,issuer,Issuer separately states results will precede market open.
+LMT,2025-04-01,2025-04-22,pre-market,https://news.lockheedmartin.com/2025-04-01-Lockheed-Martin-Announces-First-Quarter-2025-Earnings-Results-Webcast,issuer,Issuer separately states results will precede market open.
+LMT,2025-07-01,2025-07-22,pre-market,https://news.lockheedmartin.com/2025-07-01-Lockheed-Martin-Announces-Second-Quarter-2025-Earnings-Results-Webcast,issuer,Issuer separately states results will precede market open.
+LMT,2025-10-01,2025-10-21,pre-market,https://news.lockheedmartin.com/2025-10-01-Lockheed-Martin-Announces-Third-Quarter-2025-Earnings-Results-Webcast,issuer,Issuer separately states results will precede market open.
+LMT,2026-01-05,2026-01-29,pre-market,https://news.lockheedmartin.com/2026-01-05-Lockheed-Martin-Announces-Fourth-Quarter-and-Full-Year-2025-Earnings-Results-Webcast,issuer,Issuer separately states results will precede market open.
+LMT,2026-04-01,2026-04-23,pre-market,https://news.lockheedmartin.com/2026-04-01-Lockheed-Martin-Announces-First-Quarter-2026-Earnings-Results-Webcast,issuer,Issuer separately states results will precede market open.
+UNP,2022-12-13,2023-01-24,pre-market,https://investor.unionpacific.com/news-releases/news-release-details/union-pacific-corporation-announces-fourth-quarter-2022-0,issuer,Results scheduled for 07:45 ET.
+UNP,2023-04-13,2023-04-20,pre-market,https://www.up.com/press-releases/financial/1q23-earnings-date-nr-230413,issuer,Results scheduled for 07:45 ET.
+UNP,2023-07-19,2023-07-26,pre-market,https://www.up.com/press-releases/financial/2q23-earnings-date-nr-230719,issuer,Results scheduled for 07:45 ET.
+UNP,2023-09-21,2023-10-19,pre-market,https://www.up.com/press-releases/financial/3q23-earnings-date-nr-230921,issuer,Results scheduled for 07:45 ET.
+UNP,2024-01-18,2024-01-25,pre-market,https://www.up.com/press-releases/financial/4q23-earnins-date-nr-240118,issuer,Results scheduled for 07:45 ET.
+UNP,2024-03-28,2024-04-25,pre-market,https://www.up.com/press-releases/financial/1q24-earnings-date-nr-240328,issuer,Results scheduled for 07:45 ET.
+UNP,2024-06-27,2024-07-25,pre-market,https://investor.unionpacific.com/news-releases/news-release-details/union-pacific-corporation-announces-second-quarter-2024-earnings,issuer,Results scheduled for 07:45 ET.
+UNP,2024-09-25,2024-10-24,pre-market,https://www.up.com/press-releases/financial/3q24-earnings-date-nr-240925,issuer,Results scheduled for 07:45 ET.
+UNP,2024-12-19,2025-01-23,pre-market,https://investor.unionpacific.com/news-releases/news-release-details/union-pacific-corporation-announces-fourth-quarter-2024-earnings,issuer,Results scheduled for 07:45 ET.
+UNP,2025-03-27,2025-04-24,pre-market,https://investor.unionpacific.com/news-releases/news-release-details/union-pacific-corporation-announces-first-quarter-2025-earnings,issuer,Results scheduled for 07:45 ET.
+UNP,2025-07-17,2025-07-24,pre-market,https://investor.unionpacific.com/news-releases/news-release-details/union-pacific-corporation-announces-second-quarter-2025-0,issuer,Results scheduled for 07:45 ET.
+UNP,2025-09-25,2025-10-23,pre-market,https://investor.unionpacific.com/news-releases/news-release-details/union-pacific-corporation-announces-third-quarter-2025-earnings,issuer,Results scheduled for 07:45 ET.
+UNP,2025-12-30,2026-01-27,pre-market,https://investor.unionpacific.com/news-releases/news-release-details/union-pacific-corporation-announces-fourth-quarter-2025-earnings,issuer,Results scheduled for 07:45 ET.
+UNP,2026-04-16,2026-04-23,pre-market,https://investor.unionpacific.com/news-releases/news-release-details/union-pacific-corporation-announces-first-quarter-2026-0,issuer,Results scheduled for 07:45 ET.

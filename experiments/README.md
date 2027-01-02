@@ -5,6 +5,32 @@ reviews, and artifact pointers. Forecast selection status is defined only by
 the [`active model registry`](../models/active/registry.json); directories not
 listed there are not implicitly active.
 
+## Forecast research
+
+The [progress summary](../docs/forecast_progress.md) connects the studies
+below to [quantitative model selection](forecast_transfer/selection/README.md)
+and the [news experiments](forecast_transfer/news/README.md). The
+[roadmap](../docs/forecast_roadmap.md) tracks the next tests.
+
+The [three-stage forecast study](forecast_transfer/README.md) compares
+regular-session and overnight histories, covariance and variance models,
+and market conditions and recency weighting. The registered forecasts
+remain unchanged.
+
+## Earnings calendar
+
+The [30-stock earnings study](earnings_calendar/README.md) checks historical
+publication times, replays dated issuer schedules and overnight filings,
+and compares them with projections from earlier reports. These forecasts
+remain experimental.
+
+## Correlation forecast review
+
+The [December 2026 review](forecast_review/README.md) tests the selected
+forecasts and their news correction on matched dates. It includes new C6
+controls, a local Qwen extractor comparison, earnings timing, stock bias
+and raw-correlation calibration. All candidates remain experimental.
+
 ## Direct spread-return forecasts
 
 **Paused December 30, 2026.** The [trading checkpoint](../docs/trading_checkpoint.md)

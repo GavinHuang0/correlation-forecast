@@ -47,8 +47,10 @@ The core-22 block contains:
 
 The extended quantitative blocks add overnight and premarket returns,
 relative volumes, realized volatility, sector dispersion, market and rate
-context, release-calendar indicators, earnings state, and simplified
-factor-implied correlation. Availability indicators distinguish a genuine
+context and macro release-calendar indicators. The selected panel omits
+earnings state and factor-implied correlation. The [earnings-date
+experiment](../experiments/forecast_review/reports/README.md) is a separate
+correction to saved forecasts. Availability indicators distinguish a genuine
 zero from a missing source. Early folds cannot learn from extended-hours
 features before those data begin in November 2022.
 

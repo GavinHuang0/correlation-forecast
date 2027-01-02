@@ -1,0 +1,9 @@
+{
+  "data/features/quant/training_v2/modeling_panel.parquet": "e1fa58f54633a5fdff65ccd16a27f738b3b79451b35cf9cd66f4d0aeb898dc11",
+  "outputs/forecast_transfer/components/history.parquet": "7f7cbcf85fecae35345a45938c53dba9dafa4070917f36742dc3fca3a5306bed",
+  "outputs/forecast_transfer/components/psd/t1_etf.parquet": "487535a4a621d9ce7496b545edc8e38f4cd0b42663f0fbc75ec8318351ce4b13",
+  "outputs/forecast_transfer/components/psd/t1_loo.parquet": "3690b2577f928d2f436ae92b76cf212936f5a51459d6cb7725bc37bd1aaf35c6",
+  "outputs/forecast_transfer/components/psd/t2_etf.parquet": "9533fbb2e16def456b7792c5c429bb52149481a1d5d20ae100e1594bfd2e628b",
+  "outputs/forecast_transfer/components/psd/t2_loo.parquet": "991fc1ff5be14df867a2f5a26e4a9812feaac72cb1eb59672cd35482404c37a8",
+  "outputs/forecast_transfer/history.parquet": "a5816177217f0a3b92078cec2bbee5e0564e67cb081109fe9de1c70c034f3305"
+}

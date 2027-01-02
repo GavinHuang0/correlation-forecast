@@ -1,0 +1,11 @@
+{
+  "data/external/earnings_calendar/edgar/quant500.csv": "a86f0cf091604048bf85072afbe5bebb93bbf8065b49b82d3aa1c2bf75ca03a7",
+  "data/external/earnings_calendar/ir/notices.csv": "1720f490459fdbf0ac3e54c4842d0e8d6a46511b8e2e4551dd17917991895dbc",
+  "data/external/earnings_calendar/notices/advance_notices.csv": "e329def225f8a16f0881af180e04d2723127c41fe09ad40ebaed28898c573d8f",
+  "experiments/earnings_calendar/additional_notices.csv": "e24860ff0618a2c589321354012dc06c8c4b1c3fb761adb48e5f77c266de6871",
+  "experiments/earnings_calendar/flashes/schedules.csv": "de7792367ae70cd12f0d5cc52368878a9a27e82c425d7ee576fcadfcafa539a5",
+  "experiments/earnings_calendar/forecasts/inputs.json": "e5d4a30b2cc03141fe672a60bc27d4a9fb03eb350dd3d5dad849f40307e0fa61",
+  "experiments/earnings_calendar/ir/extension.csv": "ad4398a1665d8603637d3e39825e15d67bf41fc8216f2d39c22aa87de10703fc",
+  "outputs/earnings_calendar/forecasts/oracle_ex_post_only.parquet": "f076a25ea44cfccba9b9cc0212a5e8858c0f6451b85fadf5f76bb5a98f8c1f00",
+  "outputs/earnings_calendar/forecasts/predictions.parquet": "2d5806dc54eb6170844e85e7f641f680359bc869e9bcdbda47032da9fd45fd4e"
+}

@@ -5,6 +5,8 @@
 | Document | Purpose |
 |---|---|
 | [`../README.md`](../README.md) | Research question, architecture, results, local setup, and next improvements |
+| [Forecast research progress](forecast_progress.md) | Matched improvements over the registered models, limitations and news results |
+| [Research roadmap](forecast_roadmap.md) | Next experiments, controls and criteria for adoption |
 | [`methodology.md`](methodology.md) | Targets, features, folds, estimators, semantic construction, and statistical tests |
 | [`results.md`](results.md) | Detailed long-Q and Q+L results, promotion decision, negative findings, and interpretation |
 | [`reproducibility.md`](reproducibility.md) | Protocols, commands, artifacts, hashes, and verification workflow |

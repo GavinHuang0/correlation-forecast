@@ -1,0 +1,17 @@
+{
+  "files": {
+    "experiments/forecast_transfer/jumps/calendar/ledger.csv": "dc9890c8fcb022afbfbdcd81453492ecc9ce3818915774e9eaf0ec849bddfd47",
+    "experiments/forecast_transfer/macro/fed/ledger.csv": "f2e0bd01bb67bb829b6cc9cb9a33b9a383167e5cfa8fc3e67399c1448c534d90",
+    "outputs/forecast_transfer/extension/core/calendar.json": "40966c674bd3bbad7f09d0a264f8067cafc269c95c370826d0ff1985fe84b737",
+    "outputs/forecast_transfer/macro/fed/USMPD.xlsx": "5feac163a18b67d403b65007df31ee17d4e99c5d05d823f828908bb74b265bae"
+  },
+  "first": "2013-01-30",
+  "last": "2026-06-17",
+  "matched": 30,
+  "page": "https://www.frbsf.org/research-and-insights/data-and-indicators/us-monetary-policy-event-study-database/",
+  "recent": 30,
+  "scheduled": 107,
+  "source": "https://www.frbsf.org/wp-content/uploads/USMPD.xlsx",
+  "study": 16,
+  "unscheduled_excluded": 7
+}

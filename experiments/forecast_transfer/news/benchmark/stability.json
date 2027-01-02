@@ -1,0 +1,18 @@
+{
+  "files": {
+    "experiments/forecast_transfer/news/benchmark/bounded.csv": "b65a919aa0c2049454067fa0c14c3920825d45b8a3d4f3f06fd473ca59bbac90",
+    "experiments/forecast_transfer/news/benchmark/bounded_classes.csv": "c60fd730b202a65902021a7f06e350b4e37e47dd09c156ddf363d51e4470386a",
+    "experiments/forecast_transfer/news/benchmark/bounded_probabilities.csv": "28c321ffdd5938e50d0903e51f997f1389b6e6a20cb9752e3058a43f7258590e",
+    "experiments/forecast_transfer/news/benchmark/contrasts.csv": "c69717857dcdbe04d14e843d354136a840e4d5989ddbaad91cba1237fd26a782",
+    "experiments/forecast_transfer/news/benchmark/stability.csv": "195db8458ec21416c103c5435488ddadd67366990565d5f8975059032ba16029",
+    "experiments/forecast_transfer/news/benchmark/subsets.csv": "79c1b157831d6ba3e70c8f644879d0a6f8bbfb81118b5fb265aada57d9585b89",
+    "experiments/forecast_transfer/news/labels/splits.csv": "85579d7ed86e23149a7c635d68deaf84db8d48604a018eae32567474f77eafad",
+    "outputs/forecast_transfer/news/extract/emb/features.npz": "71f40e161df212c226adeda96eae2b06c7c023674b0a8bc915c3a68958bfaa45",
+    "outputs/forecast_transfer/news/extract/olmo/features.npz": "06d3b8a39d79ae45d90703d5d5e947c1a163da286e14530ba23eb76020c43f85",
+    "outputs/forecast_transfer/news/extract/qwen/features.npz": "b2456c8cc7a60335bec5e608d773fa5e4af846fdaf2dfd5b98ef05132e1145a1",
+    "outputs/forecast_transfer/news/probes/emb_research.npz": "f288a90f2fdda18bd65d88abe617430975837cde12e77b6f3e14270bba01f29f",
+    "outputs/forecast_transfer/news/probes/olmo_research.npz": "9f7c419c3d32484b547712e87183ed043535acbce1917af08614da6e6f7cd564",
+    "outputs/forecast_transfer/news/probes/qwen_research.npz": "5c066ffa61e52bb1443d1d40185daacf66cba3cd5c2407e9c1dabd1aaf06cedc"
+  },
+  "latest_development_date": "2026-06-29"
+}

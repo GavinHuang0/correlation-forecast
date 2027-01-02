@@ -1,0 +1,58 @@
+{
+  "bias_direction": "prediction minus realization",
+  "core_features": [
+    "loo_rc_d",
+    "loo_rc_w",
+    "loo_rc_m",
+    "loo_rc_negative_d",
+    "loo_rc_negative_w",
+    "loo_rc_negative_m",
+    "loo_exp_rc_d",
+    "loo_exp_rc_w",
+    "loo_exp_rc_m",
+    "loo_exp_rc_q",
+    "loo_exp_rc_negative_d",
+    "loo_exp_rc_negative_w",
+    "loo_exp_rc_negative_m",
+    "loo_exp_rc_negative_q",
+    "sector_exp_rc_d",
+    "sector_exp_rc_w",
+    "sector_exp_rc_m",
+    "sector_exp_rc_q",
+    "sector_exp_rc_negative_d",
+    "sector_exp_rc_negative_w",
+    "sector_exp_rc_negative_m",
+    "sector_exp_rc_negative_q"
+  ],
+  "input_sha256": {
+    "config/quant_training_protocol_v2.json": "fa0ab9ca6992f480d7e8c000644cc95c12cfabbc1c4d98bed90e381e5ec39014",
+    "data/features/quant/training_v2/modeling_panel.parquet": "e1fa58f54633a5fdff65ccd16a27f738b3b79451b35cf9cd66f4d0aeb898dc11",
+    "data/prices/alpaca/calendar/2016-01-01_2026-06-30.json": "941056352b9ef21db689ea91787e6903f2ebb65017301ddfa1f518c6887c42e0",
+    "outputs/quant_training/v2/rung_01/predictions.parquet": "aab5dbe930273bc30cf910413e42f16b8d38987691ef6aef63e7c4bce1af79e5"
+  },
+  "input_transform": "atanh after clipping at +/-0.995, missing inputs preserved",
+  "intervals": "pointwise 95%, 2000 paired 10-date blocks within half-years",
+  "maximum_absolute_replay_difference": {
+    "lasso": 0.0,
+    "ols": 0.0
+  },
+  "regular_session_reconstruction": {
+    "loo_rth_rc_d": {
+      "comparable_rows": 58278,
+      "max_abs_difference": 0.0
+    },
+    "loo_rth_rc_m": {
+      "comparable_rows": 54186,
+      "max_abs_difference": 7.771561172376096e-16
+    },
+    "loo_rth_rc_w": {
+      "comparable_rows": 57408,
+      "max_abs_difference": 1.0880185641326534e-14
+    }
+  },
+  "rth_added_features": [
+    "loo_rth_rc_d",
+    "loo_rth_rc_w",
+    "loo_rth_rc_m"
+  ]
+}

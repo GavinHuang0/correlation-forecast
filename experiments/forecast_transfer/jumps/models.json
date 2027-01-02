@@ -1,0 +1,11 @@
+{
+  "data/features/news_semantic/massive_v4/flan_w17_soft_route/daily_soft_route.parquet": "5241620ca67dab02f217dadbbae8cab2c44c92569d18b9474d19c17e37286ffc",
+  "experiments/forecast_transfer/jumps/news/daily.csv": "0dbb19bcad8a4b0356707f48cdc98f8754c870c1ea4ca9ebdf9965660d50eb1c",
+  "outputs/forecast_transfer/jumps/alarms1.parquet": "64c829bb897bfa4173c97ac3e4b6e59ae56e123d0c42008ffb64d31c134f4a6d",
+  "outputs/forecast_transfer/jumps/alarms5.parquet": "84c779f0b2c9817145f812d2f422fd61d268cfc995de1883c8d1e0fd9bca473d",
+  "outputs/forecast_transfer/jumps/calendar.parquet": "8525b2f09f703425d32f662750104d46a94fb3ba484377b360514f971d9617cd",
+  "outputs/forecast_transfer/jumps/market1.parquet": "c463413eff093b953e6218a1b988254a0cb371bb2be8316ee1100056235fa8ad",
+  "outputs/forecast_transfer/jumps/market5.parquet": "e7d946b299feaf6490b00c90cf3c8ddfc3f2902ad9f6c02e59c896207c050261",
+  "outputs/forecast_transfer/jumps/news.parquet": "7a28756ee2297d5cb19711e02acff2993616bed6097d710e23ccbb4810a43a66",
+  "outputs/forecast_transfer/jumps/response.parquet": "edb9903cb013a2f57dab4657471770c01cd043dd7c5887d76689e9764753a2e0"
+}

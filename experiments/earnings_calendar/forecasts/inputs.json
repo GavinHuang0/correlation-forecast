@@ -1,0 +1,12 @@
+{
+  "data/external/alpha-vantage-earnings/reported_earnings.csv": "241d4b1b25c946038935c45021475493fa45a2bfd54eb0c9e4508592be4cf5ac",
+  "data/external/earnings_calendar/events.csv#stock,reported_date,session,reaction_date": "5709a998aa6ea06d10a04be94db099eb0eb6ae924819e2bd3236871ab31bb8a2",
+  "data/features/news_semantic/massive_v2/article_target_assignments.parquet": "f53b3141ad00a25a6c9757027a63e7a5f49375efc18bc94d18d6d4d0b5efc1d6",
+  "data/features/news_semantic/massive_v2/semantic_articles.parquet": "8575e414421c17c2b9711e68c08a8b67315f397c9ee32b7ce6764601c37c16d2",
+  "data/features/news_semantic/massive_v3/flan_w17_lite_k16/selected_assignments.parquet": "e9b134ba99a187ae4ef93f684589da221b62a30a8a25b52ff834ec550cffc01a",
+  "data/features/q_plus_d/massive_v4/modeling_panel_q_d2_soft_route.parquet": "5b8d4cfa77cfe8d3fe7892d6c30f9def7017b99a2735cf15907fdd195eff3136",
+  "data/prices/alpaca/calendar/2016-01-01_2026-06-30.json": "941056352b9ef21db689ea91787e6903f2ebb65017301ddfa1f518c6887c42e0",
+  "models/active/registry.json": "d6fb67abd6fa15399ea8334f61b080c61775eb3d3b5705969f5e6efec8b1735e",
+  "outputs/quant_training/v2/rung_01/predictions.parquet": "aab5dbe930273bc30cf910413e42f16b8d38987691ef6aef63e7c4bce1af79e5",
+  "outputs/quant_training/v2/rung_03/predictions.parquet": "1b4a6c60ed6d673b8b4a6e1fdf39e32a2272f07849a1b07960f28dd6aaa6e87b"
+}

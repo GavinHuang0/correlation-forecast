@@ -1,0 +1,172 @@
+{
+  "features": 36,
+  "full_missing": {
+    "etf_cov1": 108,
+    "etf_cov10": 972,
+    "etf_cov126": 11358,
+    "etf_cov21": 1962,
+    "etf_cov5": 522,
+    "etf_cov63": 6132,
+    "etf_ref1": 108,
+    "etf_ref10": 972,
+    "etf_ref126": 11358,
+    "etf_ref21": 1962,
+    "etf_ref5": 522,
+    "etf_ref63": 6132,
+    "etf_var1": 108,
+    "etf_var10": 972,
+    "etf_var126": 11358,
+    "etf_var21": 1962,
+    "etf_var5": 522,
+    "etf_var63": 6132,
+    "loo_cov1": 108,
+    "loo_cov10": 972,
+    "loo_cov126": 11358,
+    "loo_cov21": 1962,
+    "loo_cov5": 522,
+    "loo_cov63": 6132,
+    "loo_ref1": 108,
+    "loo_ref10": 972,
+    "loo_ref126": 11358,
+    "loo_ref21": 1962,
+    "loo_ref5": 522,
+    "loo_ref63": 6132,
+    "loo_var1": 108,
+    "loo_var10": 972,
+    "loo_var126": 11358,
+    "loo_var21": 1962,
+    "loo_var5": 522,
+    "loo_var63": 6132
+  },
+  "label_reconstruction": {
+    "target_etf_t1_correlation": {
+      "max_abs_diff": 0.0,
+      "missing": 192,
+      "valid": 58308
+    },
+    "target_etf_t2_correlation": {
+      "max_abs_diff": 0.0,
+      "missing": 1062,
+      "valid": 57438
+    },
+    "target_loo_t1_correlation": {
+      "max_abs_diff": 0.0,
+      "missing": 192,
+      "valid": 58308
+    },
+    "target_loo_t2_correlation": {
+      "max_abs_diff": 0.0,
+      "missing": 1062,
+      "valid": 57438
+    }
+  },
+  "lag_reconstruction": {
+    "etf_r1": {
+      "max_abs_diff": 0.0,
+      "missing": 108,
+      "valid": 58392
+    },
+    "etf_r10": {
+      "max_abs_diff": 3.3306690738754696e-16,
+      "missing": 972,
+      "valid": 57528
+    },
+    "etf_r126": {
+      "max_abs_diff": 3.3306690738754696e-16,
+      "missing": 11358,
+      "valid": 47142
+    },
+    "etf_r21": {
+      "max_abs_diff": 3.3306690738754696e-16,
+      "missing": 1962,
+      "valid": 56538
+    },
+    "etf_r5": {
+      "max_abs_diff": 3.3306690738754696e-16,
+      "missing": 522,
+      "valid": 57978
+    },
+    "etf_r63": {
+      "max_abs_diff": 3.3306690738754696e-16,
+      "missing": 6132,
+      "valid": 52368
+    },
+    "loo_r1": {
+      "max_abs_diff": 0.0,
+      "missing": 108,
+      "valid": 58392
+    },
+    "loo_r10": {
+      "max_abs_diff": 3.3306690738754696e-16,
+      "missing": 972,
+      "valid": 57528
+    },
+    "loo_r126": {
+      "max_abs_diff": 3.3306690738754696e-16,
+      "missing": 11358,
+      "valid": 47142
+    },
+    "loo_r21": {
+      "max_abs_diff": 3.3306690738754696e-16,
+      "missing": 1962,
+      "valid": 56538
+    },
+    "loo_r5": {
+      "max_abs_diff": 3.3306690738754696e-16,
+      "missing": 522,
+      "valid": 57978
+    },
+    "loo_r63": {
+      "max_abs_diff": 3.3306690738754696e-16,
+      "missing": 6132,
+      "valid": 52368
+    }
+  },
+  "rows": 58500,
+  "sha256": {
+    "data/features/quant/training_v1/correlation_targets_and_loo_features.parquet": "b807c704e935ed7422d09cf7f9ff67ed224c96a54071fc49e71f9ef205b63337",
+    "data/features/quant/training_v2/modeling_panel.parquet": "e1fa58f54633a5fdff65ccd16a27f738b3b79451b35cf9cd66f4d0aeb898dc11",
+    "data/prices/alpaca/calendar/2016-01-01_2026-06-30.json": "941056352b9ef21db689ea91787e6903f2ebb65017301ddfa1f518c6887c42e0",
+    "outputs/forecast_transfer/components/history.parquet": "7f7cbcf85fecae35345a45938c53dba9dafa4070917f36742dc3fca3a5306bed",
+    "outputs/forecast_transfer/history.parquet": "a5816177217f0a3b92078cec2bbee5e0564e67cb081109fe9de1c70c034f3305"
+  },
+  "study_missing": {
+    "etf_cov1": 0,
+    "etf_cov10": 0,
+    "etf_cov126": 0,
+    "etf_cov21": 0,
+    "etf_cov5": 0,
+    "etf_cov63": 0,
+    "etf_ref1": 0,
+    "etf_ref10": 0,
+    "etf_ref126": 0,
+    "etf_ref21": 0,
+    "etf_ref5": 0,
+    "etf_ref63": 0,
+    "etf_var1": 0,
+    "etf_var10": 0,
+    "etf_var126": 0,
+    "etf_var21": 0,
+    "etf_var5": 0,
+    "etf_var63": 0,
+    "loo_cov1": 0,
+    "loo_cov10": 0,
+    "loo_cov126": 0,
+    "loo_cov21": 0,
+    "loo_cov5": 0,
+    "loo_cov63": 0,
+    "loo_ref1": 0,
+    "loo_ref10": 0,
+    "loo_ref126": 0,
+    "loo_ref21": 0,
+    "loo_ref5": 0,
+    "loo_ref63": 0,
+    "loo_var1": 0,
+    "loo_var10": 0,
+    "loo_var126": 0,
+    "loo_var21": 0,
+    "loo_var5": 0,
+    "loo_var63": 0
+  },
+  "study_rows": 18750
+}

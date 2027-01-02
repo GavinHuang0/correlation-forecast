@@ -1,0 +1,6 @@
+target,fold,rule,train_rows,test_rows,last_train_label,first_forecast
+t1_etf,fold_09,recent126,8160,3720,2023-12-29,2024-01-02
+t1_etf,fold_10,recent126,11880,3840,2024-06-28,2024-07-01
+t1_etf,fold_11,recent126,15720,3660,2024-12-31,2025-01-02
+t1_etf,fold_12,recent126,19380,3840,2025-06-30,2025-07-01
+t1_etf,fold_13,recent126,23220,3690,2025-12-31,2026-01-02

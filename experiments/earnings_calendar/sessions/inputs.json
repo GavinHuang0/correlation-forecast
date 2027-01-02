@@ -1,0 +1,14 @@
+{
+  "data/external/earnings_calendar/completed_with_timing.csv": "e2b6ba69397e4ba36d8fdacbebadb7726ef5324ac627aac1699527ad88dbbb11",
+  "data/external/earnings_calendar/edgar/quant500.csv": "a86f0cf091604048bf85072afbe5bebb93bbf8065b49b82d3aa1c2bf75ca03a7",
+  "data/external/earnings_calendar/events.csv": "2ca4ecd562b41e577041701103e877f083d32543d447d6f7d680eb950fc2fd81",
+  "data/external/earnings_calendar/release_sessions.csv": "b7620f43643ac1af90675a7673ac77b2482d1392f2cad45b090e878bbadd775e",
+  "data/prices/alpaca/calendar/2016-01-01_2026-06-30.json": "941056352b9ef21db689ea91787e6903f2ebb65017301ddfa1f518c6887c42e0",
+  "experiments/earnings_calendar/completion/inputs.json": "344985b88190f181ff64bc777b264210856cf646657ac40905489dcd13264ed0",
+  "experiments/earnings_calendar/sessions/ba.csv": "2a5f11899c96e686913a6c84568dc9b424f3fdc398784b1cfc503a0c5d9adc53",
+  "experiments/earnings_calendar/sessions/eog.csv": "bd9cdc6749fcfccf3fa6b90d6d3308cdb2ead58a1069cc95c0e96bc54ad70c34",
+  "experiments/earnings_calendar/sessions/mpc.csv": "4c5640f7b9c0f0245440979a28a2fab1099121d0286ffed397b29fb88c6b390c",
+  "experiments/earnings_calendar/sessions/mu.csv": "5c7895e3221f0d3402e97d1ed99048da5f3e4ebbb5a9e87e13e7ba910b7b3f84",
+  "outputs/earnings_calendar/completion/predictions.parquet": "10d1c7b6befa55089d2a7494e085e1594bde434ce3d303c50e696fbc6e2ac929",
+  "outputs/earnings_calendar/forecasts/oracle_ex_post_only.parquet": "f076a25ea44cfccba9b9cc0212a5e8858c0f6451b85fadf5f76bb5a98f8c1f00"
+}

@@ -1,0 +1,74 @@
+{
+  "files": {
+    "annotations/news_provider_fulltext/v1_0/gpt_5_6_sol_silver.jsonl": "6536f25228706ce5d70c9556a266bdae74f21be613573c3fc2a2ba5a8bd0fb70",
+    "config/news_feature_schema_coarse.json": "201e19a0f2b9723e690c3a62eb145213b7e6d8c106a09e0da7374b71830d05fa",
+    "data/benchmarks/news_text_ablation_300/v1/massive_description.jsonl": "24dc9de18dc6123ad26ad5fd21b4e46175b695a220fbd85a089d9394c74ce2a4",
+    "data/features/news_semantic/massive_v3/flan_w17_lite_k16/predictions.jsonl": "9496cc382fa77c68edc05768af22ffd55a92e3721d6d4ddd2b846a41b09059e1",
+    "data/features/news_semantic/massive_v3/flan_w17_lite_k16/selected_articles.jsonl.gz": "e3ee74f1ea861f4d554ec009295928f6d852f79c0d6912bf15cb3aff1ebfa1f5",
+    "experiments/forecast_review/qwen/followup.csv": "bdda320d0a4887b8f5445671293b2edca18a4c543e83d8b36dd4e3d20e805815",
+    "experiments/forecast_transfer/news/PLAN.md": "8b8ff35ecf9800c32247c4766b288775f4bf3364872dbf9b03c7a60ac60336f4",
+    "experiments/forecast_transfer/news/benchmark/general.csv": "d2a84bb000a65748cef1ddc8b7a41aa675fb7b1d1231adee5ccbde853498c6d3",
+    "experiments/forecast_transfer/news/benchmark/groups.csv": "abb16d4f2536b42cfca8e60c9147b597a9af4f958d33c9acffeba8c2244ad498",
+    "experiments/forecast_transfer/news/benchmark/order.csv": "f6bf7fa27cb27f48eac3f1fc99b89898deebda63d724b01a4cf086eb3ce00745",
+    "experiments/forecast_transfer/news/benchmark/paired.csv": "4ac9ea52914f6fe59bf158a47cb4861afb630ed927352dea5685898dbc6a6b6d",
+    "experiments/forecast_transfer/news/benchmark/predictions.csv": "686f6421b6df4c720f885d7ed9100244d75ec809755dee5185934bc145eb2424",
+    "experiments/forecast_transfer/news/benchmark/signals.csv": "25adecd2a17c4fe74c0ff8e1b3fcc3a7fcb41430d29ae3434043984b140bf654",
+    "experiments/forecast_transfer/news/benchmark/weights.json": "22601c5cd2488b5d5c0634eff8b73e860943d0feafb25128062f71830a44565d",
+    "experiments/forecast_transfer/news/labels/splits.csv": "85579d7ed86e23149a7c635d68deaf84db8d48604a018eae32567474f77eafad",
+    "outputs/forecast_review/benchmark_qwen.jsonl": "00f8073d86c5ee172d62ffd88f232a50ba32342296d184dcadb598e9e19409fc",
+    "outputs/forecast_transfer/news/extract/emb/features.npz": "71f40e161df212c226adeda96eae2b06c7c023674b0a8bc915c3a68958bfaa45",
+    "outputs/forecast_transfer/news/extract/emb/info.json": "36d1db0f792c1d8f00270a33b575b6d949283c587fffbf4f9ba604429b27c602",
+    "outputs/forecast_transfer/news/extract/olmo/compact.jsonl": "aed586768de80e56f48abdeecb07ccb494c535b4f902f6b950cb9e6f4a887a91",
+    "outputs/forecast_transfer/news/extract/olmo/features.npz": "06d3b8a39d79ae45d90703d5d5e947c1a163da286e14530ba23eb76020c43f85",
+    "outputs/forecast_transfer/news/extract/olmo/info.json": "c5cd018a3f17c28c32e8e87b67e2209fe9d527c5bd85b9e1e807d5bdcbea3a1d",
+    "outputs/forecast_transfer/news/extract/olmo/original.jsonl": "3a61bb08af386da2860a498636197bafc0c92578bfa137c41839f53e37e014e4",
+    "outputs/forecast_transfer/news/extract/qwen/compact.jsonl": "c981debe4ed66b909d66b484fc6a4af2f11cd6b65a3c714061b9a7fe23fa7d48",
+    "outputs/forecast_transfer/news/extract/qwen/features.npz": "b2456c8cc7a60335bec5e608d773fa5e4af846fdaf2dfd5b98ef05132e1145a1",
+    "outputs/forecast_transfer/news/extract/qwen/info.json": "4da04c1c9e38d5b857afa17e8a11b580ccf8166c2d046eb1369ceeebc19e589b",
+    "outputs/news_provider_fulltext/v1_0/flan_t5_xl/massive_description.jsonl": "89ade123043109858f5e24e818470c2ff2c8dac79b7b798e9cb555b63cc8251c",
+    "outputs/news_provider_fulltext/v1_0/llama_3_1/massive_description.jsonl": "66642a78f1694059522485571fa04679ae8d2c620c11899fcfd4e0179df7f342"
+  },
+  "labels": {
+    "directional_alignment": [
+      "single_firm_only",
+      "same_direction",
+      "opposite_direction",
+      "common_direction_unclear",
+      "unclear"
+    ],
+    "event_family": [
+      "earnings_guidance",
+      "product_demand",
+      "supply_capacity",
+      "regulation_legal",
+      "corporate_analyst",
+      "macro_market",
+      "other_or_unclear"
+    ],
+    "group": [
+      "firm_operating_financial",
+      "policy_corporate",
+      "macro_market",
+      "other_or_unclear"
+    ],
+    "information_status": [
+      "confirmed",
+      "anticipated",
+      "rumor_or_opinion",
+      "unclear"
+    ],
+    "shock_scope": [
+      "idiosyncratic",
+      "common",
+      "mixed",
+      "unclear"
+    ]
+  },
+  "repeats": 2000,
+  "seed": 5102,
+  "tags": [
+    "qwen",
+    "olmo",
+    "emb"
+  ]
+}

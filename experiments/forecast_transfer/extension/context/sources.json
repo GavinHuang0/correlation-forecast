@@ -1,0 +1,64 @@
+{
+  "sources": [
+    {
+      "name": "VIXCLS",
+      "rows": 782,
+      "sha256": "f75e38a7aa65c999acc6be2e11522ef56f1b6ebea5ad0e9ed7c2de9218ccf914",
+      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS&cosd=2013-01-01&coed=2015-12-31"
+    },
+    {
+      "name": "DGS2",
+      "rows": 782,
+      "sha256": "4e27f36c3fbe767e60c659fd73602f2a0a8feed95e5c1a9f16c326b0c12ae859",
+      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2&cosd=2013-01-01&coed=2015-12-31"
+    },
+    {
+      "name": "DGS5",
+      "rows": 782,
+      "sha256": "1add782e34cda6e18e1aaa83b7adb4a0529b11607b964cd5b8af35a268d71179",
+      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS5&cosd=2013-01-01&coed=2015-12-31"
+    },
+    {
+      "name": "DGS10",
+      "rows": 782,
+      "sha256": "97252c1327d6a9f9a96b76f98adf3e936082579b4898232cfc86513b36105fac",
+      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2013-01-01&coed=2015-12-31"
+    },
+    {
+      "name": "bls2013",
+      "rows": 64,
+      "sha256": "4bb2f4ed7a5a8de975d46d9a5a1b561707086e18ba45ae8620da74ee3abe05f3",
+      "source": "https://www.bls.gov/schedule/2013/home.htm"
+    },
+    {
+      "name": "fed2013",
+      "rows": 8,
+      "sha256": "da68b9636f2e41146a7d3692f0c91333e49382c3963335eb7f6fc8d6283e5ce8",
+      "source": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2013.htm"
+    },
+    {
+      "name": "bls2014",
+      "rows": 64,
+      "sha256": "698624af0b27f10c9dbecbf24c1f02c1fb05e89feb359c93c155dbcba0c9af2c",
+      "source": "https://www.bls.gov/schedule/2014/home.htm"
+    },
+    {
+      "name": "fed2014",
+      "rows": 8,
+      "sha256": "421ec65f7db0d9460ca2d30cd64aae0d23079bd8937c92b05a911600d0719356",
+      "source": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2014.htm"
+    },
+    {
+      "name": "bls2015",
+      "rows": 64,
+      "sha256": "33d0ef6c5e66c425819ac53f3f0b1dcd080176956f7d1493ff4b879085105074",
+      "source": "https://www.bls.gov/schedule/2015/home.htm"
+    },
+    {
+      "name": "fed2015",
+      "rows": 8,
+      "sha256": "7b98013418b1409ce5bdf3e11b2f27c5bb2714ce43311f6cc221e435fc95700a",
+      "source": "https://www.federalreserve.gov/monetarypolicy/fomchistorical2015.htm"
+    }
+  ]
+}

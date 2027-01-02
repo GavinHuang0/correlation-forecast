@@ -1,0 +1,46 @@
+month,sector,design,days,fund,days_complete,windows_5_complete,windows_5_possible,minimum_complete_stocks,maximum_complete_stocks
+2005-01,Semiconductors,original_six_plus_fund,20,IGW,0,0,16,9,9
+2005-01,Semiconductors,all_ten_plus_fund,20,IGW,0,0,16,9,9
+2005-01,Semiconductors,any_six_plus_fund,20,IGW,12,0,16,9,9
+2005-01,Financials,original_six_plus_fund,20,XLF,20,16,16,9,9
+2005-01,Financials,all_ten_plus_fund,20,XLF,0,0,16,9,9
+2005-01,Financials,any_six_plus_fund,20,XLF,20,16,16,9,9
+2005-01,Energy,original_six_plus_fund,20,XLE,0,0,16,8,8
+2005-01,Energy,all_ten_plus_fund,20,XLE,0,0,16,8,8
+2005-01,Energy,any_six_plus_fund,20,XLE,20,16,16,8,8
+2005-01,Health Care,original_six_plus_fund,20,XLV,0,0,16,9,9
+2005-01,Health Care,all_ten_plus_fund,20,XLV,0,0,16,9,9
+2005-01,Health Care,any_six_plus_fund,20,XLV,20,16,16,9,9
+2005-01,Industrials,original_six_plus_fund,20,XLI,20,16,16,10,10
+2005-01,Industrials,all_ten_plus_fund,20,XLI,20,16,16,10,10
+2005-01,Industrials,any_six_plus_fund,20,XLI,20,16,16,10,10
+2008-10,Semiconductors,original_six_plus_fund,23,IGW,0,0,19,9,9
+2008-10,Semiconductors,all_ten_plus_fund,23,IGW,0,0,19,9,9
+2008-10,Semiconductors,any_six_plus_fund,23,IGW,19,13,19,9,9
+2008-10,Financials,original_six_plus_fund,23,XLF,23,19,19,10,10
+2008-10,Financials,all_ten_plus_fund,23,XLF,23,19,19,10,10
+2008-10,Financials,any_six_plus_fund,23,XLF,23,19,19,10,10
+2008-10,Energy,original_six_plus_fund,23,XLE,0,0,19,8,8
+2008-10,Energy,all_ten_plus_fund,23,XLE,0,0,19,8,8
+2008-10,Energy,any_six_plus_fund,23,XLE,23,19,19,8,8
+2008-10,Health Care,original_six_plus_fund,23,XLV,0,0,19,9,9
+2008-10,Health Care,all_ten_plus_fund,23,XLV,0,0,19,9,9
+2008-10,Health Care,any_six_plus_fund,23,XLV,23,19,19,9,9
+2008-10,Industrials,original_six_plus_fund,23,XLI,23,19,19,10,10
+2008-10,Industrials,all_ten_plus_fund,23,XLI,23,19,19,10,10
+2008-10,Industrials,any_six_plus_fund,23,XLI,23,19,19,10,10
+2015-01,Semiconductors,original_six_plus_fund,20,SOXX,16,6,16,10,10
+2015-01,Semiconductors,all_ten_plus_fund,20,SOXX,16,6,16,10,10
+2015-01,Semiconductors,any_six_plus_fund,20,SOXX,16,6,16,10,10
+2015-01,Financials,original_six_plus_fund,20,XLF,20,16,16,10,10
+2015-01,Financials,all_ten_plus_fund,20,XLF,20,16,16,10,10
+2015-01,Financials,any_six_plus_fund,20,XLF,20,16,16,10,10
+2015-01,Energy,original_six_plus_fund,20,XLE,20,16,16,10,10
+2015-01,Energy,all_ten_plus_fund,20,XLE,20,16,16,10,10
+2015-01,Energy,any_six_plus_fund,20,XLE,20,16,16,10,10
+2015-01,Health Care,original_six_plus_fund,20,XLV,20,16,16,10,10
+2015-01,Health Care,all_ten_plus_fund,20,XLV,20,16,16,10,10
+2015-01,Health Care,any_six_plus_fund,20,XLV,20,16,16,10,10
+2015-01,Industrials,original_six_plus_fund,20,XLI,20,16,16,10,10
+2015-01,Industrials,all_ten_plus_fund,20,XLI,20,16,16,10,10
+2015-01,Industrials,any_six_plus_fund,20,XLI,20,16,16,10,10

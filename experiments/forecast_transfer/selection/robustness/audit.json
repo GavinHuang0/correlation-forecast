@@ -1,0 +1,69 @@
+{
+  "coverage": {
+    "t1_etf": {
+      "dates": 501,
+      "episodes": 38,
+      "extreme": 9,
+      "jumps": 40,
+      "models": 45,
+      "parts": 119,
+      "protected": 1569,
+      "rows": 15030
+    },
+    "t1_loo": {
+      "dates": 501,
+      "episodes": 38,
+      "extreme": 9,
+      "jumps": 40,
+      "models": 45,
+      "parts": 119,
+      "protected": 1569,
+      "rows": 15030
+    },
+    "t2_etf": {
+      "dates": 485,
+      "episodes": 8,
+      "extreme": 6,
+      "jumps": 23,
+      "models": 45,
+      "parts": 124,
+      "protected": 2803,
+      "rows": 14550
+    },
+    "t2_loo": {
+      "dates": 485,
+      "episodes": 8,
+      "extreme": 6,
+      "jumps": 23,
+      "models": 45,
+      "parts": 124,
+      "protected": 2803,
+      "rows": 14550
+    }
+  },
+  "files": {
+    "experiments/forecast_transfer/selection/robustness/episodes.csv": "0f811f3a060438c95bd234a4d4581286e0da312b2a79451a6889b9fd1fe608a4",
+    "experiments/forecast_transfer/selection/robustness/segments.csv": "4ba1dba5ef9ed8b9f60f5e69891753ba1368c26dc3bff716a8f91312175422b7",
+    "experiments/forecast_transfer/selection/robustness/summary.csv": "1c38b65ffd4a540cc4a977c69e741a63ab67a827aed419f26f2f2710a3145a7e",
+    "outputs/forecast_transfer/adaptation/stress/market1.parquet": "6352cde7a0b228997b4f623cc65eddbaa8fcdb4c88c59b0687ea8fb80a24d5fa",
+    "outputs/forecast_transfer/adaptation/stress/market5.parquet": "9e58aff23e1e87c32df9666f930c327a62f7083e3e450914a4bab14993a6a13b",
+    "outputs/forecast_transfer/industry/t1_etf.parquet": "d50d7244db05d604b032cc1e14892393586b2dda07a1634a48d11628cfcdb5cc",
+    "outputs/forecast_transfer/industry/t1_loo.parquet": "9332f141471b99167bc6685a8ed3f8883dbe4f16c27674bbea55fb7c77fd476b",
+    "outputs/forecast_transfer/industry/t2_etf.parquet": "0fecbca08c5d02952c848028222f36c887a620949b225e1cb556b4c425e4466a",
+    "outputs/forecast_transfer/industry/t2_loo.parquet": "8d9924ef74dce3f5616530e78e3f5d7249183b7abe8aee80187cbb85b27a2b49",
+    "outputs/forecast_transfer/jumps/market1.parquet": "c463413eff093b953e6218a1b988254a0cb371bb2be8316ee1100056235fa8ad",
+    "outputs/forecast_transfer/jumps/market5.parquet": "e7d946b299feaf6490b00c90cf3c8ddfc3f2902ad9f6c02e59c896207c050261",
+    "outputs/forecast_transfer/macro/daily.parquet": "3738ad821c5e4bc09851cf0122ec4fa45dde73b4da710959ed033788025cc21e",
+    "outputs/forecast_transfer/selection/panel/t1_etf.parquet": "de44ff7093431be7ffdc5174a6f1286554abc7e38dce46ecdd7d2ee6d80d851f",
+    "outputs/forecast_transfer/selection/panel/t1_loo.parquet": "5e52fd65b9e61747a20840ee6e4f09d6a8da735cb7465ab99fa8c9b4381202b8",
+    "outputs/forecast_transfer/selection/panel/t2_etf.parquet": "5da98b47b408c55b5b4fd95909c0c1e907872f2b703c8cd243bbd9540739faf3",
+    "outputs/forecast_transfer/selection/panel/t2_loo.parquet": "369c87a9c40dd352b05284c825b4d38ad627b46482ad2b42b20a5153e5cb2afe",
+    "outputs/forecast_transfer/shocks/checks/t1_etf.parquet": "a58476f102b1db9158783ee0822b5514aa88c806d16ba07ddc95a3b28447a1e5",
+    "outputs/forecast_transfer/shocks/checks/t1_loo.parquet": "263eab9ba77ffbbf33846593392545a1ac6b3eab457b04afc182e66e367c1111",
+    "outputs/forecast_transfer/shocks/checks/t2_etf.parquet": "5ace4e80ad4d6fc4ba19136052866cd4e47c15b8be0bcddc25e4af0be1ebf4b1",
+    "outputs/forecast_transfer/shocks/checks/t2_loo.parquet": "131ffbe85fafdea163fbeb59b167e5ebcce866ab06683ff34205b586457d89e5",
+    "outputs/forecast_transfer/shocks/detection/h1.parquet": "07a00b8fc6632cc5734dbaf2ceac6459c95815125a38ce5d7890580309b5ad44",
+    "outputs/forecast_transfer/shocks/detection/h5.parquet": "c71aceeef6171e7be21c6d552f2bc35ae1e096bb0d3fdc5549db8bad5ae66255",
+    "outputs/forecast_transfer/shocks/features/market.parquet": "35168307accc921894ca66cd3c0c9d30fc49e26dd897dc4b194c34c7809b90bc"
+  }
+}

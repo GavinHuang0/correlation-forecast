@@ -1,0 +1,15 @@
+{
+  "extra_loo": 1986,
+  "files": {
+    "data/features/quant/training_v2/modeling_panel.parquet": "e1fa58f54633a5fdff65ccd16a27f738b3b79451b35cf9cd66f4d0aeb898dc11",
+    "outputs/forecast_transfer/extension/context/features.parquet": "7ba5b8c204e3bdd1d6bfc4693e8b38040fe3da9f4b91dc61c64d1f2187d953e2",
+    "outputs/forecast_transfer/extension/core/calendar.json": "40966c674bd3bbad7f09d0a264f8067cafc269c95c370826d0ff1985fe84b737",
+    "outputs/forecast_transfer/extension/core/dense.parquet": "772ab46007252ce39d4e580bfed47557442312856ceeb7511113ab7538ef2b2f",
+    "outputs/forecast_transfer/extension/core/semiconductor_loo.parquet": "5423479e5ddeb12c861be93bbeff3a9eafc29dcd5ae48d315a2df75ab106448a",
+    "outputs/forecast_transfer/extension/training.parquet": "97de383d6790325fe9ecff156891f21bd5ac7401ab6c3fa01918fa8c3d7b658f",
+    "outputs/forecast_transfer/history.parquet": "a5816177217f0a3b92078cec2bbee5e0564e67cb081109fe9de1c70c034f3305"
+  },
+  "first": "2014-12-29",
+  "original": 58500,
+  "rows": 80784
+}

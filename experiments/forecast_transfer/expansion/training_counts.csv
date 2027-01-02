@@ -1,0 +1,1281 @@
+target,fold,sector,stock,period,eligible,used,lost
+t1_etf,fold_06,Energy,HAL,train,931,929,2
+t1_etf,fold_06,Energy,OXY,train,931,927,4
+t1_etf,fold_06,Energy,PSX,train,931,931,0
+t1_etf,fold_06,Energy,VLO,train,931,931,0
+t1_etf,fold_06,Financials,BK,train,933,931,2
+t1_etf,fold_06,Financials,PNC,train,933,931,2
+t1_etf,fold_06,Financials,SCHW,train,933,933,0
+t1_etf,fold_06,Financials,USB,train,933,931,2
+t1_etf,fold_06,Health Care,BMY,train,857,857,0
+t1_etf,fold_06,Health Care,LLY,train,857,855,2
+t1_etf,fold_06,Health Care,MDT,train,857,857,0
+t1_etf,fold_06,Health Care,UNH,train,857,857,0
+t1_etf,fold_06,Industrials,CSX,train,927,927,0
+t1_etf,fold_06,Industrials,FDX,train,927,927,0
+t1_etf,fold_06,Industrials,GD,train,927,927,0
+t1_etf,fold_06,Industrials,HON,train,927,927,0
+t1_etf,fold_06,Semiconductors,ADI,train,934,934,0
+t1_etf,fold_06,Semiconductors,AMAT,train,934,934,0
+t1_etf,fold_06,Semiconductors,LRCX,train,934,934,0
+t1_etf,fold_06,Semiconductors,TXN,train,934,934,0
+t1_etf,fold_06,Energy,HAL,validation,14,14,0
+t1_etf,fold_06,Energy,OXY,validation,14,14,0
+t1_etf,fold_06,Energy,PSX,validation,14,14,0
+t1_etf,fold_06,Energy,VLO,validation,14,14,0
+t1_etf,fold_06,Financials,BK,validation,14,14,0
+t1_etf,fold_06,Financials,PNC,validation,14,14,0
+t1_etf,fold_06,Financials,SCHW,validation,14,14,0
+t1_etf,fold_06,Financials,USB,validation,14,14,0
+t1_etf,fold_06,Health Care,BMY,validation,14,14,0
+t1_etf,fold_06,Health Care,LLY,validation,14,14,0
+t1_etf,fold_06,Health Care,MDT,validation,14,14,0
+t1_etf,fold_06,Health Care,UNH,validation,14,14,0
+t1_etf,fold_06,Industrials,CSX,validation,14,14,0
+t1_etf,fold_06,Industrials,FDX,validation,14,14,0
+t1_etf,fold_06,Industrials,GD,validation,14,14,0
+t1_etf,fold_06,Industrials,HON,validation,14,14,0
+t1_etf,fold_06,Semiconductors,ADI,validation,124,124,0
+t1_etf,fold_06,Semiconductors,AMAT,validation,124,124,0
+t1_etf,fold_06,Semiconductors,LRCX,validation,124,124,0
+t1_etf,fold_06,Semiconductors,TXN,validation,124,124,0
+t1_etf,fold_07,Energy,HAL,train,945,943,2
+t1_etf,fold_07,Energy,OXY,train,945,941,4
+t1_etf,fold_07,Energy,PSX,train,945,945,0
+t1_etf,fold_07,Energy,VLO,train,945,945,0
+t1_etf,fold_07,Financials,BK,train,947,945,2
+t1_etf,fold_07,Financials,PNC,train,947,945,2
+t1_etf,fold_07,Financials,SCHW,train,947,947,0
+t1_etf,fold_07,Financials,USB,train,947,945,2
+t1_etf,fold_07,Health Care,BMY,train,871,871,0
+t1_etf,fold_07,Health Care,LLY,train,871,869,2
+t1_etf,fold_07,Health Care,MDT,train,871,871,0
+t1_etf,fold_07,Health Care,UNH,train,871,871,0
+t1_etf,fold_07,Industrials,CSX,train,941,941,0
+t1_etf,fold_07,Industrials,FDX,train,941,941,0
+t1_etf,fold_07,Industrials,GD,train,941,941,0
+t1_etf,fold_07,Industrials,HON,train,941,941,0
+t1_etf,fold_07,Semiconductors,ADI,train,1058,1058,0
+t1_etf,fold_07,Semiconductors,AMAT,train,1058,1058,0
+t1_etf,fold_07,Semiconductors,LRCX,train,1058,1058,0
+t1_etf,fold_07,Semiconductors,TXN,train,1058,1058,0
+t1_etf,fold_07,Energy,HAL,validation,109,109,0
+t1_etf,fold_07,Energy,OXY,validation,109,109,0
+t1_etf,fold_07,Energy,PSX,validation,109,109,0
+t1_etf,fold_07,Energy,VLO,validation,109,109,0
+t1_etf,fold_07,Financials,BK,validation,109,109,0
+t1_etf,fold_07,Financials,PNC,validation,109,109,0
+t1_etf,fold_07,Financials,SCHW,validation,109,109,0
+t1_etf,fold_07,Financials,USB,validation,109,109,0
+t1_etf,fold_07,Health Care,BMY,validation,109,109,0
+t1_etf,fold_07,Health Care,LLY,validation,109,109,0
+t1_etf,fold_07,Health Care,MDT,validation,109,109,0
+t1_etf,fold_07,Health Care,UNH,validation,109,109,0
+t1_etf,fold_07,Industrials,CSX,validation,109,109,0
+t1_etf,fold_07,Industrials,FDX,validation,109,109,0
+t1_etf,fold_07,Industrials,GD,validation,109,109,0
+t1_etf,fold_07,Industrials,HON,validation,109,109,0
+t1_etf,fold_07,Semiconductors,ADI,validation,127,127,0
+t1_etf,fold_07,Semiconductors,AMAT,validation,127,127,0
+t1_etf,fold_07,Semiconductors,LRCX,validation,127,127,0
+t1_etf,fold_07,Semiconductors,TXN,validation,127,127,0
+t1_etf,fold_08,Energy,HAL,train,1054,1052,2
+t1_etf,fold_08,Energy,OXY,train,1054,1050,4
+t1_etf,fold_08,Energy,PSX,train,1054,1054,0
+t1_etf,fold_08,Energy,VLO,train,1054,1054,0
+t1_etf,fold_08,Financials,BK,train,1056,1054,2
+t1_etf,fold_08,Financials,PNC,train,1056,1054,2
+t1_etf,fold_08,Financials,SCHW,train,1056,1056,0
+t1_etf,fold_08,Financials,USB,train,1056,1054,2
+t1_etf,fold_08,Health Care,BMY,train,980,980,0
+t1_etf,fold_08,Health Care,LLY,train,980,978,2
+t1_etf,fold_08,Health Care,MDT,train,980,980,0
+t1_etf,fold_08,Health Care,UNH,train,980,980,0
+t1_etf,fold_08,Industrials,CSX,train,1050,1050,0
+t1_etf,fold_08,Industrials,FDX,train,1050,1050,0
+t1_etf,fold_08,Industrials,GD,train,1050,1050,0
+t1_etf,fold_08,Industrials,HON,train,1050,1050,0
+t1_etf,fold_08,Semiconductors,ADI,train,1185,1185,0
+t1_etf,fold_08,Semiconductors,AMAT,train,1185,1185,0
+t1_etf,fold_08,Semiconductors,LRCX,train,1185,1185,0
+t1_etf,fold_08,Semiconductors,TXN,train,1185,1185,0
+t1_etf,fold_08,Energy,HAL,validation,124,124,0
+t1_etf,fold_08,Energy,OXY,validation,124,124,0
+t1_etf,fold_08,Energy,PSX,validation,124,124,0
+t1_etf,fold_08,Energy,VLO,validation,124,124,0
+t1_etf,fold_08,Financials,BK,validation,124,124,0
+t1_etf,fold_08,Financials,PNC,validation,124,124,0
+t1_etf,fold_08,Financials,SCHW,validation,124,124,0
+t1_etf,fold_08,Financials,USB,validation,124,124,0
+t1_etf,fold_08,Health Care,BMY,validation,124,124,0
+t1_etf,fold_08,Health Care,LLY,validation,124,124,0
+t1_etf,fold_08,Health Care,MDT,validation,124,124,0
+t1_etf,fold_08,Health Care,UNH,validation,124,124,0
+t1_etf,fold_08,Industrials,CSX,validation,124,124,0
+t1_etf,fold_08,Industrials,FDX,validation,124,124,0
+t1_etf,fold_08,Industrials,GD,validation,124,124,0
+t1_etf,fold_08,Industrials,HON,validation,124,124,0
+t1_etf,fold_08,Semiconductors,ADI,validation,124,124,0
+t1_etf,fold_08,Semiconductors,AMAT,validation,124,124,0
+t1_etf,fold_08,Semiconductors,LRCX,validation,124,124,0
+t1_etf,fold_08,Semiconductors,TXN,validation,124,124,0
+t1_etf,fold_09,Energy,HAL,train,1178,1176,2
+t1_etf,fold_09,Energy,OXY,train,1178,1174,4
+t1_etf,fold_09,Energy,PSX,train,1178,1178,0
+t1_etf,fold_09,Energy,VLO,train,1178,1178,0
+t1_etf,fold_09,Financials,BK,train,1180,1178,2
+t1_etf,fold_09,Financials,PNC,train,1180,1178,2
+t1_etf,fold_09,Financials,SCHW,train,1180,1180,0
+t1_etf,fold_09,Financials,USB,train,1180,1178,2
+t1_etf,fold_09,Health Care,BMY,train,1104,1104,0
+t1_etf,fold_09,Health Care,LLY,train,1104,1102,2
+t1_etf,fold_09,Health Care,MDT,train,1104,1104,0
+t1_etf,fold_09,Health Care,UNH,train,1104,1104,0
+t1_etf,fold_09,Industrials,CSX,train,1174,1174,0
+t1_etf,fold_09,Industrials,FDX,train,1174,1174,0
+t1_etf,fold_09,Industrials,GD,train,1174,1174,0
+t1_etf,fold_09,Industrials,HON,train,1174,1174,0
+t1_etf,fold_09,Semiconductors,ADI,train,1309,1309,0
+t1_etf,fold_09,Semiconductors,AMAT,train,1309,1309,0
+t1_etf,fold_09,Semiconductors,LRCX,train,1309,1309,0
+t1_etf,fold_09,Semiconductors,TXN,train,1309,1309,0
+t1_etf,fold_09,Energy,HAL,validation,126,126,0
+t1_etf,fold_09,Energy,OXY,validation,126,126,0
+t1_etf,fold_09,Energy,PSX,validation,126,126,0
+t1_etf,fold_09,Energy,VLO,validation,126,126,0
+t1_etf,fold_09,Financials,BK,validation,126,126,0
+t1_etf,fold_09,Financials,PNC,validation,126,126,0
+t1_etf,fold_09,Financials,SCHW,validation,126,126,0
+t1_etf,fold_09,Financials,USB,validation,126,126,0
+t1_etf,fold_09,Health Care,BMY,validation,126,126,0
+t1_etf,fold_09,Health Care,LLY,validation,126,126,0
+t1_etf,fold_09,Health Care,MDT,validation,126,126,0
+t1_etf,fold_09,Health Care,UNH,validation,126,126,0
+t1_etf,fold_09,Industrials,CSX,validation,126,126,0
+t1_etf,fold_09,Industrials,FDX,validation,126,126,0
+t1_etf,fold_09,Industrials,GD,validation,126,126,0
+t1_etf,fold_09,Industrials,HON,validation,126,126,0
+t1_etf,fold_09,Semiconductors,ADI,validation,126,126,0
+t1_etf,fold_09,Semiconductors,AMAT,validation,126,126,0
+t1_etf,fold_09,Semiconductors,LRCX,validation,126,126,0
+t1_etf,fold_09,Semiconductors,TXN,validation,126,126,0
+t1_etf,fold_10,Energy,HAL,train,1304,1302,2
+t1_etf,fold_10,Energy,OXY,train,1304,1300,4
+t1_etf,fold_10,Energy,PSX,train,1304,1304,0
+t1_etf,fold_10,Energy,VLO,train,1304,1304,0
+t1_etf,fold_10,Financials,BK,train,1306,1304,2
+t1_etf,fold_10,Financials,PNC,train,1306,1304,2
+t1_etf,fold_10,Financials,SCHW,train,1306,1306,0
+t1_etf,fold_10,Financials,USB,train,1306,1304,2
+t1_etf,fold_10,Health Care,BMY,train,1230,1230,0
+t1_etf,fold_10,Health Care,LLY,train,1230,1228,2
+t1_etf,fold_10,Health Care,MDT,train,1230,1230,0
+t1_etf,fold_10,Health Care,UNH,train,1230,1230,0
+t1_etf,fold_10,Industrials,CSX,train,1300,1300,0
+t1_etf,fold_10,Industrials,FDX,train,1300,1300,0
+t1_etf,fold_10,Industrials,GD,train,1300,1300,0
+t1_etf,fold_10,Industrials,HON,train,1300,1300,0
+t1_etf,fold_10,Semiconductors,ADI,train,1435,1435,0
+t1_etf,fold_10,Semiconductors,AMAT,train,1435,1435,0
+t1_etf,fold_10,Semiconductors,LRCX,train,1435,1435,0
+t1_etf,fold_10,Semiconductors,TXN,train,1435,1435,0
+t1_etf,fold_10,Energy,HAL,validation,124,124,0
+t1_etf,fold_10,Energy,OXY,validation,124,124,0
+t1_etf,fold_10,Energy,PSX,validation,124,124,0
+t1_etf,fold_10,Energy,VLO,validation,124,124,0
+t1_etf,fold_10,Financials,BK,validation,124,124,0
+t1_etf,fold_10,Financials,PNC,validation,124,124,0
+t1_etf,fold_10,Financials,SCHW,validation,124,124,0
+t1_etf,fold_10,Financials,USB,validation,124,124,0
+t1_etf,fold_10,Health Care,BMY,validation,124,124,0
+t1_etf,fold_10,Health Care,LLY,validation,124,124,0
+t1_etf,fold_10,Health Care,MDT,validation,124,124,0
+t1_etf,fold_10,Health Care,UNH,validation,124,124,0
+t1_etf,fold_10,Industrials,CSX,validation,124,124,0
+t1_etf,fold_10,Industrials,FDX,validation,124,124,0
+t1_etf,fold_10,Industrials,GD,validation,124,124,0
+t1_etf,fold_10,Industrials,HON,validation,124,124,0
+t1_etf,fold_10,Semiconductors,ADI,validation,124,124,0
+t1_etf,fold_10,Semiconductors,AMAT,validation,124,124,0
+t1_etf,fold_10,Semiconductors,LRCX,validation,124,124,0
+t1_etf,fold_10,Semiconductors,TXN,validation,124,124,0
+t1_etf,fold_11,Energy,HAL,train,1428,1426,2
+t1_etf,fold_11,Energy,OXY,train,1428,1424,4
+t1_etf,fold_11,Energy,PSX,train,1428,1428,0
+t1_etf,fold_11,Energy,VLO,train,1428,1428,0
+t1_etf,fold_11,Financials,BK,train,1430,1428,2
+t1_etf,fold_11,Financials,PNC,train,1430,1428,2
+t1_etf,fold_11,Financials,SCHW,train,1430,1430,0
+t1_etf,fold_11,Financials,USB,train,1430,1428,2
+t1_etf,fold_11,Health Care,BMY,train,1354,1354,0
+t1_etf,fold_11,Health Care,LLY,train,1354,1352,2
+t1_etf,fold_11,Health Care,MDT,train,1354,1354,0
+t1_etf,fold_11,Health Care,UNH,train,1354,1354,0
+t1_etf,fold_11,Industrials,CSX,train,1424,1424,0
+t1_etf,fold_11,Industrials,FDX,train,1424,1424,0
+t1_etf,fold_11,Industrials,GD,train,1424,1424,0
+t1_etf,fold_11,Industrials,HON,train,1424,1424,0
+t1_etf,fold_11,Semiconductors,ADI,train,1559,1559,0
+t1_etf,fold_11,Semiconductors,AMAT,train,1559,1559,0
+t1_etf,fold_11,Semiconductors,LRCX,train,1559,1559,0
+t1_etf,fold_11,Semiconductors,TXN,train,1559,1559,0
+t1_etf,fold_11,Energy,HAL,validation,128,128,0
+t1_etf,fold_11,Energy,OXY,validation,128,128,0
+t1_etf,fold_11,Energy,PSX,validation,128,128,0
+t1_etf,fold_11,Energy,VLO,validation,128,128,0
+t1_etf,fold_11,Financials,BK,validation,128,128,0
+t1_etf,fold_11,Financials,PNC,validation,128,128,0
+t1_etf,fold_11,Financials,SCHW,validation,128,128,0
+t1_etf,fold_11,Financials,USB,validation,128,128,0
+t1_etf,fold_11,Health Care,BMY,validation,128,128,0
+t1_etf,fold_11,Health Care,LLY,validation,128,128,0
+t1_etf,fold_11,Health Care,MDT,validation,128,128,0
+t1_etf,fold_11,Health Care,UNH,validation,128,128,0
+t1_etf,fold_11,Industrials,CSX,validation,128,128,0
+t1_etf,fold_11,Industrials,FDX,validation,128,128,0
+t1_etf,fold_11,Industrials,GD,validation,128,128,0
+t1_etf,fold_11,Industrials,HON,validation,128,128,0
+t1_etf,fold_11,Semiconductors,ADI,validation,128,128,0
+t1_etf,fold_11,Semiconductors,AMAT,validation,128,128,0
+t1_etf,fold_11,Semiconductors,LRCX,validation,128,128,0
+t1_etf,fold_11,Semiconductors,TXN,validation,128,128,0
+t1_etf,fold_12,Energy,HAL,train,1556,1554,2
+t1_etf,fold_12,Energy,OXY,train,1556,1552,4
+t1_etf,fold_12,Energy,PSX,train,1556,1556,0
+t1_etf,fold_12,Energy,VLO,train,1556,1556,0
+t1_etf,fold_12,Financials,BK,train,1558,1556,2
+t1_etf,fold_12,Financials,PNC,train,1558,1556,2
+t1_etf,fold_12,Financials,SCHW,train,1558,1558,0
+t1_etf,fold_12,Financials,USB,train,1558,1556,2
+t1_etf,fold_12,Health Care,BMY,train,1482,1482,0
+t1_etf,fold_12,Health Care,LLY,train,1482,1480,2
+t1_etf,fold_12,Health Care,MDT,train,1482,1482,0
+t1_etf,fold_12,Health Care,UNH,train,1482,1482,0
+t1_etf,fold_12,Industrials,CSX,train,1552,1552,0
+t1_etf,fold_12,Industrials,FDX,train,1552,1552,0
+t1_etf,fold_12,Industrials,GD,train,1552,1552,0
+t1_etf,fold_12,Industrials,HON,train,1552,1552,0
+t1_etf,fold_12,Semiconductors,ADI,train,1687,1687,0
+t1_etf,fold_12,Semiconductors,AMAT,train,1687,1687,0
+t1_etf,fold_12,Semiconductors,LRCX,train,1687,1687,0
+t1_etf,fold_12,Semiconductors,TXN,train,1687,1687,0
+t1_etf,fold_12,Energy,HAL,validation,122,122,0
+t1_etf,fold_12,Energy,OXY,validation,122,122,0
+t1_etf,fold_12,Energy,PSX,validation,122,122,0
+t1_etf,fold_12,Energy,VLO,validation,122,122,0
+t1_etf,fold_12,Financials,BK,validation,122,122,0
+t1_etf,fold_12,Financials,PNC,validation,122,122,0
+t1_etf,fold_12,Financials,SCHW,validation,122,122,0
+t1_etf,fold_12,Financials,USB,validation,122,122,0
+t1_etf,fold_12,Health Care,BMY,validation,122,122,0
+t1_etf,fold_12,Health Care,LLY,validation,122,122,0
+t1_etf,fold_12,Health Care,MDT,validation,122,122,0
+t1_etf,fold_12,Health Care,UNH,validation,122,122,0
+t1_etf,fold_12,Industrials,CSX,validation,122,122,0
+t1_etf,fold_12,Industrials,FDX,validation,122,122,0
+t1_etf,fold_12,Industrials,GD,validation,122,122,0
+t1_etf,fold_12,Industrials,HON,validation,122,122,0
+t1_etf,fold_12,Semiconductors,ADI,validation,122,122,0
+t1_etf,fold_12,Semiconductors,AMAT,validation,122,122,0
+t1_etf,fold_12,Semiconductors,LRCX,validation,122,122,0
+t1_etf,fold_12,Semiconductors,TXN,validation,122,122,0
+t1_etf,fold_13,Energy,HAL,train,1678,1676,2
+t1_etf,fold_13,Energy,OXY,train,1678,1674,4
+t1_etf,fold_13,Energy,PSX,train,1678,1678,0
+t1_etf,fold_13,Energy,VLO,train,1678,1678,0
+t1_etf,fold_13,Financials,BK,train,1680,1678,2
+t1_etf,fold_13,Financials,PNC,train,1680,1678,2
+t1_etf,fold_13,Financials,SCHW,train,1680,1680,0
+t1_etf,fold_13,Financials,USB,train,1680,1678,2
+t1_etf,fold_13,Health Care,BMY,train,1604,1604,0
+t1_etf,fold_13,Health Care,LLY,train,1604,1602,2
+t1_etf,fold_13,Health Care,MDT,train,1604,1604,0
+t1_etf,fold_13,Health Care,UNH,train,1604,1604,0
+t1_etf,fold_13,Industrials,CSX,train,1674,1674,0
+t1_etf,fold_13,Industrials,FDX,train,1674,1674,0
+t1_etf,fold_13,Industrials,GD,train,1674,1674,0
+t1_etf,fold_13,Industrials,HON,train,1674,1674,0
+t1_etf,fold_13,Semiconductors,ADI,train,1809,1809,0
+t1_etf,fold_13,Semiconductors,AMAT,train,1809,1809,0
+t1_etf,fold_13,Semiconductors,LRCX,train,1809,1809,0
+t1_etf,fold_13,Semiconductors,TXN,train,1809,1809,0
+t1_etf,fold_13,Energy,HAL,validation,128,128,0
+t1_etf,fold_13,Energy,OXY,validation,128,128,0
+t1_etf,fold_13,Energy,PSX,validation,128,128,0
+t1_etf,fold_13,Energy,VLO,validation,128,128,0
+t1_etf,fold_13,Financials,BK,validation,128,128,0
+t1_etf,fold_13,Financials,PNC,validation,128,128,0
+t1_etf,fold_13,Financials,SCHW,validation,128,128,0
+t1_etf,fold_13,Financials,USB,validation,128,128,0
+t1_etf,fold_13,Health Care,BMY,validation,128,128,0
+t1_etf,fold_13,Health Care,LLY,validation,128,128,0
+t1_etf,fold_13,Health Care,MDT,validation,128,128,0
+t1_etf,fold_13,Health Care,UNH,validation,128,128,0
+t1_etf,fold_13,Industrials,CSX,validation,128,128,0
+t1_etf,fold_13,Industrials,FDX,validation,128,128,0
+t1_etf,fold_13,Industrials,GD,validation,128,128,0
+t1_etf,fold_13,Industrials,HON,validation,128,128,0
+t1_etf,fold_13,Semiconductors,ADI,validation,128,128,0
+t1_etf,fold_13,Semiconductors,AMAT,validation,128,128,0
+t1_etf,fold_13,Semiconductors,LRCX,validation,128,128,0
+t1_etf,fold_13,Semiconductors,TXN,validation,128,128,0
+t1_loo,fold_06,Energy,HAL,train,931,929,2
+t1_loo,fold_06,Energy,OXY,train,931,927,4
+t1_loo,fold_06,Energy,PSX,train,931,931,0
+t1_loo,fold_06,Energy,VLO,train,931,931,0
+t1_loo,fold_06,Financials,BK,train,933,931,2
+t1_loo,fold_06,Financials,PNC,train,933,931,2
+t1_loo,fold_06,Financials,SCHW,train,933,933,0
+t1_loo,fold_06,Financials,USB,train,933,931,2
+t1_loo,fold_06,Health Care,BMY,train,857,857,0
+t1_loo,fold_06,Health Care,LLY,train,857,855,2
+t1_loo,fold_06,Health Care,MDT,train,857,857,0
+t1_loo,fold_06,Health Care,UNH,train,857,857,0
+t1_loo,fold_06,Industrials,CSX,train,927,927,0
+t1_loo,fold_06,Industrials,FDX,train,927,927,0
+t1_loo,fold_06,Industrials,GD,train,927,927,0
+t1_loo,fold_06,Industrials,HON,train,927,927,0
+t1_loo,fold_06,Semiconductors,ADI,train,934,934,0
+t1_loo,fold_06,Semiconductors,AMAT,train,934,934,0
+t1_loo,fold_06,Semiconductors,LRCX,train,934,934,0
+t1_loo,fold_06,Semiconductors,TXN,train,934,934,0
+t1_loo,fold_06,Energy,HAL,validation,14,14,0
+t1_loo,fold_06,Energy,OXY,validation,14,14,0
+t1_loo,fold_06,Energy,PSX,validation,14,14,0
+t1_loo,fold_06,Energy,VLO,validation,14,14,0
+t1_loo,fold_06,Financials,BK,validation,14,14,0
+t1_loo,fold_06,Financials,PNC,validation,14,14,0
+t1_loo,fold_06,Financials,SCHW,validation,14,14,0
+t1_loo,fold_06,Financials,USB,validation,14,14,0
+t1_loo,fold_06,Health Care,BMY,validation,14,14,0
+t1_loo,fold_06,Health Care,LLY,validation,14,14,0
+t1_loo,fold_06,Health Care,MDT,validation,14,14,0
+t1_loo,fold_06,Health Care,UNH,validation,14,14,0
+t1_loo,fold_06,Industrials,CSX,validation,14,14,0
+t1_loo,fold_06,Industrials,FDX,validation,14,14,0
+t1_loo,fold_06,Industrials,GD,validation,14,14,0
+t1_loo,fold_06,Industrials,HON,validation,14,14,0
+t1_loo,fold_06,Semiconductors,ADI,validation,124,124,0
+t1_loo,fold_06,Semiconductors,AMAT,validation,124,124,0
+t1_loo,fold_06,Semiconductors,LRCX,validation,124,124,0
+t1_loo,fold_06,Semiconductors,TXN,validation,124,124,0
+t1_loo,fold_07,Energy,HAL,train,945,943,2
+t1_loo,fold_07,Energy,OXY,train,945,941,4
+t1_loo,fold_07,Energy,PSX,train,945,945,0
+t1_loo,fold_07,Energy,VLO,train,945,945,0
+t1_loo,fold_07,Financials,BK,train,947,945,2
+t1_loo,fold_07,Financials,PNC,train,947,945,2
+t1_loo,fold_07,Financials,SCHW,train,947,947,0
+t1_loo,fold_07,Financials,USB,train,947,945,2
+t1_loo,fold_07,Health Care,BMY,train,871,871,0
+t1_loo,fold_07,Health Care,LLY,train,871,869,2
+t1_loo,fold_07,Health Care,MDT,train,871,871,0
+t1_loo,fold_07,Health Care,UNH,train,871,871,0
+t1_loo,fold_07,Industrials,CSX,train,941,941,0
+t1_loo,fold_07,Industrials,FDX,train,941,941,0
+t1_loo,fold_07,Industrials,GD,train,941,941,0
+t1_loo,fold_07,Industrials,HON,train,941,941,0
+t1_loo,fold_07,Semiconductors,ADI,train,1058,1058,0
+t1_loo,fold_07,Semiconductors,AMAT,train,1058,1058,0
+t1_loo,fold_07,Semiconductors,LRCX,train,1058,1058,0
+t1_loo,fold_07,Semiconductors,TXN,train,1058,1058,0
+t1_loo,fold_07,Energy,HAL,validation,109,109,0
+t1_loo,fold_07,Energy,OXY,validation,109,109,0
+t1_loo,fold_07,Energy,PSX,validation,109,109,0
+t1_loo,fold_07,Energy,VLO,validation,109,109,0
+t1_loo,fold_07,Financials,BK,validation,109,109,0
+t1_loo,fold_07,Financials,PNC,validation,109,109,0
+t1_loo,fold_07,Financials,SCHW,validation,109,109,0
+t1_loo,fold_07,Financials,USB,validation,109,109,0
+t1_loo,fold_07,Health Care,BMY,validation,109,109,0
+t1_loo,fold_07,Health Care,LLY,validation,109,109,0
+t1_loo,fold_07,Health Care,MDT,validation,109,109,0
+t1_loo,fold_07,Health Care,UNH,validation,109,109,0
+t1_loo,fold_07,Industrials,CSX,validation,109,109,0
+t1_loo,fold_07,Industrials,FDX,validation,109,109,0
+t1_loo,fold_07,Industrials,GD,validation,109,109,0
+t1_loo,fold_07,Industrials,HON,validation,109,109,0
+t1_loo,fold_07,Semiconductors,ADI,validation,127,127,0
+t1_loo,fold_07,Semiconductors,AMAT,validation,127,127,0
+t1_loo,fold_07,Semiconductors,LRCX,validation,127,127,0
+t1_loo,fold_07,Semiconductors,TXN,validation,127,127,0
+t1_loo,fold_08,Energy,HAL,train,1054,1052,2
+t1_loo,fold_08,Energy,OXY,train,1054,1050,4
+t1_loo,fold_08,Energy,PSX,train,1054,1054,0
+t1_loo,fold_08,Energy,VLO,train,1054,1054,0
+t1_loo,fold_08,Financials,BK,train,1056,1054,2
+t1_loo,fold_08,Financials,PNC,train,1056,1054,2
+t1_loo,fold_08,Financials,SCHW,train,1056,1056,0
+t1_loo,fold_08,Financials,USB,train,1056,1054,2
+t1_loo,fold_08,Health Care,BMY,train,980,980,0
+t1_loo,fold_08,Health Care,LLY,train,980,978,2
+t1_loo,fold_08,Health Care,MDT,train,980,980,0
+t1_loo,fold_08,Health Care,UNH,train,980,980,0
+t1_loo,fold_08,Industrials,CSX,train,1050,1050,0
+t1_loo,fold_08,Industrials,FDX,train,1050,1050,0
+t1_loo,fold_08,Industrials,GD,train,1050,1050,0
+t1_loo,fold_08,Industrials,HON,train,1050,1050,0
+t1_loo,fold_08,Semiconductors,ADI,train,1185,1185,0
+t1_loo,fold_08,Semiconductors,AMAT,train,1185,1185,0
+t1_loo,fold_08,Semiconductors,LRCX,train,1185,1185,0
+t1_loo,fold_08,Semiconductors,TXN,train,1185,1185,0
+t1_loo,fold_08,Energy,HAL,validation,124,124,0
+t1_loo,fold_08,Energy,OXY,validation,124,124,0
+t1_loo,fold_08,Energy,PSX,validation,124,124,0
+t1_loo,fold_08,Energy,VLO,validation,124,124,0
+t1_loo,fold_08,Financials,BK,validation,124,124,0
+t1_loo,fold_08,Financials,PNC,validation,124,124,0
+t1_loo,fold_08,Financials,SCHW,validation,124,124,0
+t1_loo,fold_08,Financials,USB,validation,124,124,0
+t1_loo,fold_08,Health Care,BMY,validation,124,124,0
+t1_loo,fold_08,Health Care,LLY,validation,124,124,0
+t1_loo,fold_08,Health Care,MDT,validation,124,124,0
+t1_loo,fold_08,Health Care,UNH,validation,124,124,0
+t1_loo,fold_08,Industrials,CSX,validation,124,124,0
+t1_loo,fold_08,Industrials,FDX,validation,124,124,0
+t1_loo,fold_08,Industrials,GD,validation,124,124,0
+t1_loo,fold_08,Industrials,HON,validation,124,124,0
+t1_loo,fold_08,Semiconductors,ADI,validation,124,124,0
+t1_loo,fold_08,Semiconductors,AMAT,validation,124,124,0
+t1_loo,fold_08,Semiconductors,LRCX,validation,124,124,0
+t1_loo,fold_08,Semiconductors,TXN,validation,124,124,0
+t1_loo,fold_09,Energy,HAL,train,1178,1176,2
+t1_loo,fold_09,Energy,OXY,train,1178,1174,4
+t1_loo,fold_09,Energy,PSX,train,1178,1178,0
+t1_loo,fold_09,Energy,VLO,train,1178,1178,0
+t1_loo,fold_09,Financials,BK,train,1180,1178,2
+t1_loo,fold_09,Financials,PNC,train,1180,1178,2
+t1_loo,fold_09,Financials,SCHW,train,1180,1180,0
+t1_loo,fold_09,Financials,USB,train,1180,1178,2
+t1_loo,fold_09,Health Care,BMY,train,1104,1104,0
+t1_loo,fold_09,Health Care,LLY,train,1104,1102,2
+t1_loo,fold_09,Health Care,MDT,train,1104,1104,0
+t1_loo,fold_09,Health Care,UNH,train,1104,1104,0
+t1_loo,fold_09,Industrials,CSX,train,1174,1174,0
+t1_loo,fold_09,Industrials,FDX,train,1174,1174,0
+t1_loo,fold_09,Industrials,GD,train,1174,1174,0
+t1_loo,fold_09,Industrials,HON,train,1174,1174,0
+t1_loo,fold_09,Semiconductors,ADI,train,1309,1309,0
+t1_loo,fold_09,Semiconductors,AMAT,train,1309,1309,0
+t1_loo,fold_09,Semiconductors,LRCX,train,1309,1309,0
+t1_loo,fold_09,Semiconductors,TXN,train,1309,1309,0
+t1_loo,fold_09,Energy,HAL,validation,126,126,0
+t1_loo,fold_09,Energy,OXY,validation,126,126,0
+t1_loo,fold_09,Energy,PSX,validation,126,126,0
+t1_loo,fold_09,Energy,VLO,validation,126,126,0
+t1_loo,fold_09,Financials,BK,validation,126,126,0
+t1_loo,fold_09,Financials,PNC,validation,126,126,0
+t1_loo,fold_09,Financials,SCHW,validation,126,126,0
+t1_loo,fold_09,Financials,USB,validation,126,126,0
+t1_loo,fold_09,Health Care,BMY,validation,126,126,0
+t1_loo,fold_09,Health Care,LLY,validation,126,126,0
+t1_loo,fold_09,Health Care,MDT,validation,126,126,0
+t1_loo,fold_09,Health Care,UNH,validation,126,126,0
+t1_loo,fold_09,Industrials,CSX,validation,126,126,0
+t1_loo,fold_09,Industrials,FDX,validation,126,126,0
+t1_loo,fold_09,Industrials,GD,validation,126,126,0
+t1_loo,fold_09,Industrials,HON,validation,126,126,0
+t1_loo,fold_09,Semiconductors,ADI,validation,126,126,0
+t1_loo,fold_09,Semiconductors,AMAT,validation,126,126,0
+t1_loo,fold_09,Semiconductors,LRCX,validation,126,126,0
+t1_loo,fold_09,Semiconductors,TXN,validation,126,126,0
+t1_loo,fold_10,Energy,HAL,train,1304,1302,2
+t1_loo,fold_10,Energy,OXY,train,1304,1300,4
+t1_loo,fold_10,Energy,PSX,train,1304,1304,0
+t1_loo,fold_10,Energy,VLO,train,1304,1304,0
+t1_loo,fold_10,Financials,BK,train,1306,1304,2
+t1_loo,fold_10,Financials,PNC,train,1306,1304,2
+t1_loo,fold_10,Financials,SCHW,train,1306,1306,0
+t1_loo,fold_10,Financials,USB,train,1306,1304,2
+t1_loo,fold_10,Health Care,BMY,train,1230,1230,0
+t1_loo,fold_10,Health Care,LLY,train,1230,1228,2
+t1_loo,fold_10,Health Care,MDT,train,1230,1230,0
+t1_loo,fold_10,Health Care,UNH,train,1230,1230,0
+t1_loo,fold_10,Industrials,CSX,train,1300,1300,0
+t1_loo,fold_10,Industrials,FDX,train,1300,1300,0
+t1_loo,fold_10,Industrials,GD,train,1300,1300,0
+t1_loo,fold_10,Industrials,HON,train,1300,1300,0
+t1_loo,fold_10,Semiconductors,ADI,train,1435,1435,0
+t1_loo,fold_10,Semiconductors,AMAT,train,1435,1435,0
+t1_loo,fold_10,Semiconductors,LRCX,train,1435,1435,0
+t1_loo,fold_10,Semiconductors,TXN,train,1435,1435,0
+t1_loo,fold_10,Energy,HAL,validation,124,124,0
+t1_loo,fold_10,Energy,OXY,validation,124,124,0
+t1_loo,fold_10,Energy,PSX,validation,124,124,0
+t1_loo,fold_10,Energy,VLO,validation,124,124,0
+t1_loo,fold_10,Financials,BK,validation,124,124,0
+t1_loo,fold_10,Financials,PNC,validation,124,124,0
+t1_loo,fold_10,Financials,SCHW,validation,124,124,0
+t1_loo,fold_10,Financials,USB,validation,124,124,0
+t1_loo,fold_10,Health Care,BMY,validation,124,124,0
+t1_loo,fold_10,Health Care,LLY,validation,124,124,0
+t1_loo,fold_10,Health Care,MDT,validation,124,124,0
+t1_loo,fold_10,Health Care,UNH,validation,124,124,0
+t1_loo,fold_10,Industrials,CSX,validation,124,124,0
+t1_loo,fold_10,Industrials,FDX,validation,124,124,0
+t1_loo,fold_10,Industrials,GD,validation,124,124,0
+t1_loo,fold_10,Industrials,HON,validation,124,124,0
+t1_loo,fold_10,Semiconductors,ADI,validation,124,124,0
+t1_loo,fold_10,Semiconductors,AMAT,validation,124,124,0
+t1_loo,fold_10,Semiconductors,LRCX,validation,124,124,0
+t1_loo,fold_10,Semiconductors,TXN,validation,124,124,0
+t1_loo,fold_11,Energy,HAL,train,1428,1426,2
+t1_loo,fold_11,Energy,OXY,train,1428,1424,4
+t1_loo,fold_11,Energy,PSX,train,1428,1428,0
+t1_loo,fold_11,Energy,VLO,train,1428,1428,0
+t1_loo,fold_11,Financials,BK,train,1430,1428,2
+t1_loo,fold_11,Financials,PNC,train,1430,1428,2
+t1_loo,fold_11,Financials,SCHW,train,1430,1430,0
+t1_loo,fold_11,Financials,USB,train,1430,1428,2
+t1_loo,fold_11,Health Care,BMY,train,1354,1354,0
+t1_loo,fold_11,Health Care,LLY,train,1354,1352,2
+t1_loo,fold_11,Health Care,MDT,train,1354,1354,0
+t1_loo,fold_11,Health Care,UNH,train,1354,1354,0
+t1_loo,fold_11,Industrials,CSX,train,1424,1424,0
+t1_loo,fold_11,Industrials,FDX,train,1424,1424,0
+t1_loo,fold_11,Industrials,GD,train,1424,1424,0
+t1_loo,fold_11,Industrials,HON,train,1424,1424,0
+t1_loo,fold_11,Semiconductors,ADI,train,1559,1559,0
+t1_loo,fold_11,Semiconductors,AMAT,train,1559,1559,0
+t1_loo,fold_11,Semiconductors,LRCX,train,1559,1559,0
+t1_loo,fold_11,Semiconductors,TXN,train,1559,1559,0
+t1_loo,fold_11,Energy,HAL,validation,128,128,0
+t1_loo,fold_11,Energy,OXY,validation,128,128,0
+t1_loo,fold_11,Energy,PSX,validation,128,128,0
+t1_loo,fold_11,Energy,VLO,validation,128,128,0
+t1_loo,fold_11,Financials,BK,validation,128,128,0
+t1_loo,fold_11,Financials,PNC,validation,128,128,0
+t1_loo,fold_11,Financials,SCHW,validation,128,128,0
+t1_loo,fold_11,Financials,USB,validation,128,128,0
+t1_loo,fold_11,Health Care,BMY,validation,128,128,0
+t1_loo,fold_11,Health Care,LLY,validation,128,128,0
+t1_loo,fold_11,Health Care,MDT,validation,128,128,0
+t1_loo,fold_11,Health Care,UNH,validation,128,128,0
+t1_loo,fold_11,Industrials,CSX,validation,128,128,0
+t1_loo,fold_11,Industrials,FDX,validation,128,128,0
+t1_loo,fold_11,Industrials,GD,validation,128,128,0
+t1_loo,fold_11,Industrials,HON,validation,128,128,0
+t1_loo,fold_11,Semiconductors,ADI,validation,128,128,0
+t1_loo,fold_11,Semiconductors,AMAT,validation,128,128,0
+t1_loo,fold_11,Semiconductors,LRCX,validation,128,128,0
+t1_loo,fold_11,Semiconductors,TXN,validation,128,128,0
+t1_loo,fold_12,Energy,HAL,train,1556,1554,2
+t1_loo,fold_12,Energy,OXY,train,1556,1552,4
+t1_loo,fold_12,Energy,PSX,train,1556,1556,0
+t1_loo,fold_12,Energy,VLO,train,1556,1556,0
+t1_loo,fold_12,Financials,BK,train,1558,1556,2
+t1_loo,fold_12,Financials,PNC,train,1558,1556,2
+t1_loo,fold_12,Financials,SCHW,train,1558,1558,0
+t1_loo,fold_12,Financials,USB,train,1558,1556,2
+t1_loo,fold_12,Health Care,BMY,train,1482,1482,0
+t1_loo,fold_12,Health Care,LLY,train,1482,1480,2
+t1_loo,fold_12,Health Care,MDT,train,1482,1482,0
+t1_loo,fold_12,Health Care,UNH,train,1482,1482,0
+t1_loo,fold_12,Industrials,CSX,train,1552,1552,0
+t1_loo,fold_12,Industrials,FDX,train,1552,1552,0
+t1_loo,fold_12,Industrials,GD,train,1552,1552,0
+t1_loo,fold_12,Industrials,HON,train,1552,1552,0
+t1_loo,fold_12,Semiconductors,ADI,train,1687,1687,0
+t1_loo,fold_12,Semiconductors,AMAT,train,1687,1687,0
+t1_loo,fold_12,Semiconductors,LRCX,train,1687,1687,0
+t1_loo,fold_12,Semiconductors,TXN,train,1687,1687,0
+t1_loo,fold_12,Energy,HAL,validation,122,122,0
+t1_loo,fold_12,Energy,OXY,validation,122,122,0
+t1_loo,fold_12,Energy,PSX,validation,122,122,0
+t1_loo,fold_12,Energy,VLO,validation,122,122,0
+t1_loo,fold_12,Financials,BK,validation,122,122,0
+t1_loo,fold_12,Financials,PNC,validation,122,122,0
+t1_loo,fold_12,Financials,SCHW,validation,122,122,0
+t1_loo,fold_12,Financials,USB,validation,122,122,0
+t1_loo,fold_12,Health Care,BMY,validation,122,122,0
+t1_loo,fold_12,Health Care,LLY,validation,122,122,0
+t1_loo,fold_12,Health Care,MDT,validation,122,122,0
+t1_loo,fold_12,Health Care,UNH,validation,122,122,0
+t1_loo,fold_12,Industrials,CSX,validation,122,122,0
+t1_loo,fold_12,Industrials,FDX,validation,122,122,0
+t1_loo,fold_12,Industrials,GD,validation,122,122,0
+t1_loo,fold_12,Industrials,HON,validation,122,122,0
+t1_loo,fold_12,Semiconductors,ADI,validation,122,122,0
+t1_loo,fold_12,Semiconductors,AMAT,validation,122,122,0
+t1_loo,fold_12,Semiconductors,LRCX,validation,122,122,0
+t1_loo,fold_12,Semiconductors,TXN,validation,122,122,0
+t1_loo,fold_13,Energy,HAL,train,1678,1676,2
+t1_loo,fold_13,Energy,OXY,train,1678,1674,4
+t1_loo,fold_13,Energy,PSX,train,1678,1678,0
+t1_loo,fold_13,Energy,VLO,train,1678,1678,0
+t1_loo,fold_13,Financials,BK,train,1680,1678,2
+t1_loo,fold_13,Financials,PNC,train,1680,1678,2
+t1_loo,fold_13,Financials,SCHW,train,1680,1680,0
+t1_loo,fold_13,Financials,USB,train,1680,1678,2
+t1_loo,fold_13,Health Care,BMY,train,1604,1604,0
+t1_loo,fold_13,Health Care,LLY,train,1604,1602,2
+t1_loo,fold_13,Health Care,MDT,train,1604,1604,0
+t1_loo,fold_13,Health Care,UNH,train,1604,1604,0
+t1_loo,fold_13,Industrials,CSX,train,1674,1674,0
+t1_loo,fold_13,Industrials,FDX,train,1674,1674,0
+t1_loo,fold_13,Industrials,GD,train,1674,1674,0
+t1_loo,fold_13,Industrials,HON,train,1674,1674,0
+t1_loo,fold_13,Semiconductors,ADI,train,1809,1809,0
+t1_loo,fold_13,Semiconductors,AMAT,train,1809,1809,0
+t1_loo,fold_13,Semiconductors,LRCX,train,1809,1809,0
+t1_loo,fold_13,Semiconductors,TXN,train,1809,1809,0
+t1_loo,fold_13,Energy,HAL,validation,128,128,0
+t1_loo,fold_13,Energy,OXY,validation,128,128,0
+t1_loo,fold_13,Energy,PSX,validation,128,128,0
+t1_loo,fold_13,Energy,VLO,validation,128,128,0
+t1_loo,fold_13,Financials,BK,validation,128,128,0
+t1_loo,fold_13,Financials,PNC,validation,128,128,0
+t1_loo,fold_13,Financials,SCHW,validation,128,128,0
+t1_loo,fold_13,Financials,USB,validation,128,128,0
+t1_loo,fold_13,Health Care,BMY,validation,128,128,0
+t1_loo,fold_13,Health Care,LLY,validation,128,128,0
+t1_loo,fold_13,Health Care,MDT,validation,128,128,0
+t1_loo,fold_13,Health Care,UNH,validation,128,128,0
+t1_loo,fold_13,Industrials,CSX,validation,128,128,0
+t1_loo,fold_13,Industrials,FDX,validation,128,128,0
+t1_loo,fold_13,Industrials,GD,validation,128,128,0
+t1_loo,fold_13,Industrials,HON,validation,128,128,0
+t1_loo,fold_13,Semiconductors,ADI,validation,128,128,0
+t1_loo,fold_13,Semiconductors,AMAT,validation,128,128,0
+t1_loo,fold_13,Semiconductors,LRCX,validation,128,128,0
+t1_loo,fold_13,Semiconductors,TXN,validation,128,128,0
+t2_etf,fold_06,Energy,HAL,train,895,885,10
+t2_etf,fold_06,Energy,OXY,train,895,883,12
+t2_etf,fold_06,Energy,PSX,train,895,895,0
+t2_etf,fold_06,Energy,VLO,train,895,895,0
+t2_etf,fold_06,Financials,BK,train,897,895,2
+t2_etf,fold_06,Financials,PNC,train,897,895,2
+t2_etf,fold_06,Financials,SCHW,train,897,897,0
+t2_etf,fold_06,Financials,USB,train,897,895,2
+t2_etf,fold_06,Health Care,BMY,train,809,809,0
+t2_etf,fold_06,Health Care,LLY,train,809,799,10
+t2_etf,fold_06,Health Care,MDT,train,809,809,0
+t2_etf,fold_06,Health Care,UNH,train,809,809,0
+t2_etf,fold_06,Industrials,CSX,train,877,877,0
+t2_etf,fold_06,Industrials,FDX,train,877,877,0
+t2_etf,fold_06,Industrials,GD,train,877,877,0
+t2_etf,fold_06,Industrials,HON,train,877,877,0
+t2_etf,fold_06,Semiconductors,ADI,train,918,918,0
+t2_etf,fold_06,Semiconductors,AMAT,train,918,918,0
+t2_etf,fold_06,Semiconductors,LRCX,train,918,918,0
+t2_etf,fold_06,Semiconductors,TXN,train,918,918,0
+t2_etf,fold_06,Energy,HAL,validation,10,10,0
+t2_etf,fold_06,Energy,OXY,validation,10,10,0
+t2_etf,fold_06,Energy,PSX,validation,10,10,0
+t2_etf,fold_06,Energy,VLO,validation,10,10,0
+t2_etf,fold_06,Financials,BK,validation,10,10,0
+t2_etf,fold_06,Financials,PNC,validation,10,10,0
+t2_etf,fold_06,Financials,SCHW,validation,10,10,0
+t2_etf,fold_06,Financials,USB,validation,10,10,0
+t2_etf,fold_06,Health Care,BMY,validation,10,10,0
+t2_etf,fold_06,Health Care,LLY,validation,10,10,0
+t2_etf,fold_06,Health Care,MDT,validation,10,10,0
+t2_etf,fold_06,Health Care,UNH,validation,10,10,0
+t2_etf,fold_06,Industrials,CSX,validation,10,10,0
+t2_etf,fold_06,Industrials,FDX,validation,10,10,0
+t2_etf,fold_06,Industrials,GD,validation,10,10,0
+t2_etf,fold_06,Industrials,HON,validation,10,10,0
+t2_etf,fold_06,Semiconductors,ADI,validation,120,120,0
+t2_etf,fold_06,Semiconductors,AMAT,validation,120,120,0
+t2_etf,fold_06,Semiconductors,LRCX,validation,120,120,0
+t2_etf,fold_06,Semiconductors,TXN,validation,120,120,0
+t2_etf,fold_07,Energy,HAL,train,909,899,10
+t2_etf,fold_07,Energy,OXY,train,909,897,12
+t2_etf,fold_07,Energy,PSX,train,909,909,0
+t2_etf,fold_07,Energy,VLO,train,909,909,0
+t2_etf,fold_07,Financials,BK,train,911,909,2
+t2_etf,fold_07,Financials,PNC,train,911,909,2
+t2_etf,fold_07,Financials,SCHW,train,911,911,0
+t2_etf,fold_07,Financials,USB,train,911,909,2
+t2_etf,fold_07,Health Care,BMY,train,823,823,0
+t2_etf,fold_07,Health Care,LLY,train,823,813,10
+t2_etf,fold_07,Health Care,MDT,train,823,823,0
+t2_etf,fold_07,Health Care,UNH,train,823,823,0
+t2_etf,fold_07,Industrials,CSX,train,891,891,0
+t2_etf,fold_07,Industrials,FDX,train,891,891,0
+t2_etf,fold_07,Industrials,GD,train,891,891,0
+t2_etf,fold_07,Industrials,HON,train,891,891,0
+t2_etf,fold_07,Semiconductors,ADI,train,1042,1042,0
+t2_etf,fold_07,Semiconductors,AMAT,train,1042,1042,0
+t2_etf,fold_07,Semiconductors,LRCX,train,1042,1042,0
+t2_etf,fold_07,Semiconductors,TXN,train,1042,1042,0
+t2_etf,fold_07,Energy,HAL,validation,105,105,0
+t2_etf,fold_07,Energy,OXY,validation,105,105,0
+t2_etf,fold_07,Energy,PSX,validation,105,105,0
+t2_etf,fold_07,Energy,VLO,validation,105,105,0
+t2_etf,fold_07,Financials,BK,validation,105,105,0
+t2_etf,fold_07,Financials,PNC,validation,105,105,0
+t2_etf,fold_07,Financials,SCHW,validation,105,105,0
+t2_etf,fold_07,Financials,USB,validation,105,105,0
+t2_etf,fold_07,Health Care,BMY,validation,105,105,0
+t2_etf,fold_07,Health Care,LLY,validation,105,105,0
+t2_etf,fold_07,Health Care,MDT,validation,105,105,0
+t2_etf,fold_07,Health Care,UNH,validation,105,105,0
+t2_etf,fold_07,Industrials,CSX,validation,105,105,0
+t2_etf,fold_07,Industrials,FDX,validation,105,105,0
+t2_etf,fold_07,Industrials,GD,validation,105,105,0
+t2_etf,fold_07,Industrials,HON,validation,105,105,0
+t2_etf,fold_07,Semiconductors,ADI,validation,123,123,0
+t2_etf,fold_07,Semiconductors,AMAT,validation,123,123,0
+t2_etf,fold_07,Semiconductors,LRCX,validation,123,123,0
+t2_etf,fold_07,Semiconductors,TXN,validation,123,123,0
+t2_etf,fold_08,Energy,HAL,train,1014,1004,10
+t2_etf,fold_08,Energy,OXY,train,1014,1002,12
+t2_etf,fold_08,Energy,PSX,train,1014,1014,0
+t2_etf,fold_08,Energy,VLO,train,1014,1014,0
+t2_etf,fold_08,Financials,BK,train,1016,1014,2
+t2_etf,fold_08,Financials,PNC,train,1016,1014,2
+t2_etf,fold_08,Financials,SCHW,train,1016,1016,0
+t2_etf,fold_08,Financials,USB,train,1016,1014,2
+t2_etf,fold_08,Health Care,BMY,train,928,928,0
+t2_etf,fold_08,Health Care,LLY,train,928,918,10
+t2_etf,fold_08,Health Care,MDT,train,928,928,0
+t2_etf,fold_08,Health Care,UNH,train,928,928,0
+t2_etf,fold_08,Industrials,CSX,train,996,996,0
+t2_etf,fold_08,Industrials,FDX,train,996,996,0
+t2_etf,fold_08,Industrials,GD,train,996,996,0
+t2_etf,fold_08,Industrials,HON,train,996,996,0
+t2_etf,fold_08,Semiconductors,ADI,train,1169,1169,0
+t2_etf,fold_08,Semiconductors,AMAT,train,1169,1169,0
+t2_etf,fold_08,Semiconductors,LRCX,train,1169,1169,0
+t2_etf,fold_08,Semiconductors,TXN,train,1169,1169,0
+t2_etf,fold_08,Energy,HAL,validation,120,120,0
+t2_etf,fold_08,Energy,OXY,validation,120,120,0
+t2_etf,fold_08,Energy,PSX,validation,120,120,0
+t2_etf,fold_08,Energy,VLO,validation,120,120,0
+t2_etf,fold_08,Financials,BK,validation,120,120,0
+t2_etf,fold_08,Financials,PNC,validation,120,120,0
+t2_etf,fold_08,Financials,SCHW,validation,120,120,0
+t2_etf,fold_08,Financials,USB,validation,120,120,0
+t2_etf,fold_08,Health Care,BMY,validation,120,120,0
+t2_etf,fold_08,Health Care,LLY,validation,120,120,0
+t2_etf,fold_08,Health Care,MDT,validation,120,120,0
+t2_etf,fold_08,Health Care,UNH,validation,120,120,0
+t2_etf,fold_08,Industrials,CSX,validation,120,120,0
+t2_etf,fold_08,Industrials,FDX,validation,120,120,0
+t2_etf,fold_08,Industrials,GD,validation,120,120,0
+t2_etf,fold_08,Industrials,HON,validation,120,120,0
+t2_etf,fold_08,Semiconductors,ADI,validation,120,120,0
+t2_etf,fold_08,Semiconductors,AMAT,validation,120,120,0
+t2_etf,fold_08,Semiconductors,LRCX,validation,120,120,0
+t2_etf,fold_08,Semiconductors,TXN,validation,120,120,0
+t2_etf,fold_09,Energy,HAL,train,1138,1128,10
+t2_etf,fold_09,Energy,OXY,train,1138,1126,12
+t2_etf,fold_09,Energy,PSX,train,1138,1138,0
+t2_etf,fold_09,Energy,VLO,train,1138,1138,0
+t2_etf,fold_09,Financials,BK,train,1140,1138,2
+t2_etf,fold_09,Financials,PNC,train,1140,1138,2
+t2_etf,fold_09,Financials,SCHW,train,1140,1140,0
+t2_etf,fold_09,Financials,USB,train,1140,1138,2
+t2_etf,fold_09,Health Care,BMY,train,1052,1052,0
+t2_etf,fold_09,Health Care,LLY,train,1052,1042,10
+t2_etf,fold_09,Health Care,MDT,train,1052,1052,0
+t2_etf,fold_09,Health Care,UNH,train,1052,1052,0
+t2_etf,fold_09,Industrials,CSX,train,1120,1120,0
+t2_etf,fold_09,Industrials,FDX,train,1120,1120,0
+t2_etf,fold_09,Industrials,GD,train,1120,1120,0
+t2_etf,fold_09,Industrials,HON,train,1120,1120,0
+t2_etf,fold_09,Semiconductors,ADI,train,1293,1293,0
+t2_etf,fold_09,Semiconductors,AMAT,train,1293,1293,0
+t2_etf,fold_09,Semiconductors,LRCX,train,1293,1293,0
+t2_etf,fold_09,Semiconductors,TXN,train,1293,1293,0
+t2_etf,fold_09,Energy,HAL,validation,122,122,0
+t2_etf,fold_09,Energy,OXY,validation,122,122,0
+t2_etf,fold_09,Energy,PSX,validation,122,122,0
+t2_etf,fold_09,Energy,VLO,validation,122,122,0
+t2_etf,fold_09,Financials,BK,validation,122,122,0
+t2_etf,fold_09,Financials,PNC,validation,122,122,0
+t2_etf,fold_09,Financials,SCHW,validation,122,122,0
+t2_etf,fold_09,Financials,USB,validation,122,122,0
+t2_etf,fold_09,Health Care,BMY,validation,122,122,0
+t2_etf,fold_09,Health Care,LLY,validation,122,122,0
+t2_etf,fold_09,Health Care,MDT,validation,122,122,0
+t2_etf,fold_09,Health Care,UNH,validation,122,122,0
+t2_etf,fold_09,Industrials,CSX,validation,122,122,0
+t2_etf,fold_09,Industrials,FDX,validation,122,122,0
+t2_etf,fold_09,Industrials,GD,validation,122,122,0
+t2_etf,fold_09,Industrials,HON,validation,122,122,0
+t2_etf,fold_09,Semiconductors,ADI,validation,122,122,0
+t2_etf,fold_09,Semiconductors,AMAT,validation,122,122,0
+t2_etf,fold_09,Semiconductors,LRCX,validation,122,122,0
+t2_etf,fold_09,Semiconductors,TXN,validation,122,122,0
+t2_etf,fold_10,Energy,HAL,train,1264,1254,10
+t2_etf,fold_10,Energy,OXY,train,1264,1252,12
+t2_etf,fold_10,Energy,PSX,train,1264,1264,0
+t2_etf,fold_10,Energy,VLO,train,1264,1264,0
+t2_etf,fold_10,Financials,BK,train,1266,1264,2
+t2_etf,fold_10,Financials,PNC,train,1266,1264,2
+t2_etf,fold_10,Financials,SCHW,train,1266,1266,0
+t2_etf,fold_10,Financials,USB,train,1266,1264,2
+t2_etf,fold_10,Health Care,BMY,train,1178,1178,0
+t2_etf,fold_10,Health Care,LLY,train,1178,1168,10
+t2_etf,fold_10,Health Care,MDT,train,1178,1178,0
+t2_etf,fold_10,Health Care,UNH,train,1178,1178,0
+t2_etf,fold_10,Industrials,CSX,train,1246,1246,0
+t2_etf,fold_10,Industrials,FDX,train,1246,1246,0
+t2_etf,fold_10,Industrials,GD,train,1246,1246,0
+t2_etf,fold_10,Industrials,HON,train,1246,1246,0
+t2_etf,fold_10,Semiconductors,ADI,train,1419,1419,0
+t2_etf,fold_10,Semiconductors,AMAT,train,1419,1419,0
+t2_etf,fold_10,Semiconductors,LRCX,train,1419,1419,0
+t2_etf,fold_10,Semiconductors,TXN,train,1419,1419,0
+t2_etf,fold_10,Energy,HAL,validation,120,120,0
+t2_etf,fold_10,Energy,OXY,validation,120,120,0
+t2_etf,fold_10,Energy,PSX,validation,120,120,0
+t2_etf,fold_10,Energy,VLO,validation,120,120,0
+t2_etf,fold_10,Financials,BK,validation,120,120,0
+t2_etf,fold_10,Financials,PNC,validation,120,120,0
+t2_etf,fold_10,Financials,SCHW,validation,120,120,0
+t2_etf,fold_10,Financials,USB,validation,120,120,0
+t2_etf,fold_10,Health Care,BMY,validation,120,120,0
+t2_etf,fold_10,Health Care,LLY,validation,120,120,0
+t2_etf,fold_10,Health Care,MDT,validation,120,120,0
+t2_etf,fold_10,Health Care,UNH,validation,120,120,0
+t2_etf,fold_10,Industrials,CSX,validation,120,120,0
+t2_etf,fold_10,Industrials,FDX,validation,120,120,0
+t2_etf,fold_10,Industrials,GD,validation,120,120,0
+t2_etf,fold_10,Industrials,HON,validation,120,120,0
+t2_etf,fold_10,Semiconductors,ADI,validation,120,120,0
+t2_etf,fold_10,Semiconductors,AMAT,validation,120,120,0
+t2_etf,fold_10,Semiconductors,LRCX,validation,120,120,0
+t2_etf,fold_10,Semiconductors,TXN,validation,120,120,0
+t2_etf,fold_11,Energy,HAL,train,1388,1378,10
+t2_etf,fold_11,Energy,OXY,train,1388,1376,12
+t2_etf,fold_11,Energy,PSX,train,1388,1388,0
+t2_etf,fold_11,Energy,VLO,train,1388,1388,0
+t2_etf,fold_11,Financials,BK,train,1390,1388,2
+t2_etf,fold_11,Financials,PNC,train,1390,1388,2
+t2_etf,fold_11,Financials,SCHW,train,1390,1390,0
+t2_etf,fold_11,Financials,USB,train,1390,1388,2
+t2_etf,fold_11,Health Care,BMY,train,1302,1302,0
+t2_etf,fold_11,Health Care,LLY,train,1302,1292,10
+t2_etf,fold_11,Health Care,MDT,train,1302,1302,0
+t2_etf,fold_11,Health Care,UNH,train,1302,1302,0
+t2_etf,fold_11,Industrials,CSX,train,1370,1370,0
+t2_etf,fold_11,Industrials,FDX,train,1370,1370,0
+t2_etf,fold_11,Industrials,GD,train,1370,1370,0
+t2_etf,fold_11,Industrials,HON,train,1370,1370,0
+t2_etf,fold_11,Semiconductors,ADI,train,1543,1543,0
+t2_etf,fold_11,Semiconductors,AMAT,train,1543,1543,0
+t2_etf,fold_11,Semiconductors,LRCX,train,1543,1543,0
+t2_etf,fold_11,Semiconductors,TXN,train,1543,1543,0
+t2_etf,fold_11,Energy,HAL,validation,124,124,0
+t2_etf,fold_11,Energy,OXY,validation,124,124,0
+t2_etf,fold_11,Energy,PSX,validation,124,124,0
+t2_etf,fold_11,Energy,VLO,validation,124,124,0
+t2_etf,fold_11,Financials,BK,validation,124,124,0
+t2_etf,fold_11,Financials,PNC,validation,124,124,0
+t2_etf,fold_11,Financials,SCHW,validation,124,124,0
+t2_etf,fold_11,Financials,USB,validation,124,124,0
+t2_etf,fold_11,Health Care,BMY,validation,124,124,0
+t2_etf,fold_11,Health Care,LLY,validation,124,124,0
+t2_etf,fold_11,Health Care,MDT,validation,124,124,0
+t2_etf,fold_11,Health Care,UNH,validation,124,124,0
+t2_etf,fold_11,Industrials,CSX,validation,124,124,0
+t2_etf,fold_11,Industrials,FDX,validation,124,124,0
+t2_etf,fold_11,Industrials,GD,validation,124,124,0
+t2_etf,fold_11,Industrials,HON,validation,124,124,0
+t2_etf,fold_11,Semiconductors,ADI,validation,124,124,0
+t2_etf,fold_11,Semiconductors,AMAT,validation,124,124,0
+t2_etf,fold_11,Semiconductors,LRCX,validation,124,124,0
+t2_etf,fold_11,Semiconductors,TXN,validation,124,124,0
+t2_etf,fold_12,Energy,HAL,train,1516,1506,10
+t2_etf,fold_12,Energy,OXY,train,1516,1504,12
+t2_etf,fold_12,Energy,PSX,train,1516,1516,0
+t2_etf,fold_12,Energy,VLO,train,1516,1516,0
+t2_etf,fold_12,Financials,BK,train,1518,1516,2
+t2_etf,fold_12,Financials,PNC,train,1518,1516,2
+t2_etf,fold_12,Financials,SCHW,train,1518,1518,0
+t2_etf,fold_12,Financials,USB,train,1518,1516,2
+t2_etf,fold_12,Health Care,BMY,train,1430,1430,0
+t2_etf,fold_12,Health Care,LLY,train,1430,1420,10
+t2_etf,fold_12,Health Care,MDT,train,1430,1430,0
+t2_etf,fold_12,Health Care,UNH,train,1430,1430,0
+t2_etf,fold_12,Industrials,CSX,train,1498,1498,0
+t2_etf,fold_12,Industrials,FDX,train,1498,1498,0
+t2_etf,fold_12,Industrials,GD,train,1498,1498,0
+t2_etf,fold_12,Industrials,HON,train,1498,1498,0
+t2_etf,fold_12,Semiconductors,ADI,train,1671,1671,0
+t2_etf,fold_12,Semiconductors,AMAT,train,1671,1671,0
+t2_etf,fold_12,Semiconductors,LRCX,train,1671,1671,0
+t2_etf,fold_12,Semiconductors,TXN,train,1671,1671,0
+t2_etf,fold_12,Energy,HAL,validation,118,118,0
+t2_etf,fold_12,Energy,OXY,validation,118,118,0
+t2_etf,fold_12,Energy,PSX,validation,118,118,0
+t2_etf,fold_12,Energy,VLO,validation,118,118,0
+t2_etf,fold_12,Financials,BK,validation,118,118,0
+t2_etf,fold_12,Financials,PNC,validation,118,118,0
+t2_etf,fold_12,Financials,SCHW,validation,118,118,0
+t2_etf,fold_12,Financials,USB,validation,118,118,0
+t2_etf,fold_12,Health Care,BMY,validation,118,118,0
+t2_etf,fold_12,Health Care,LLY,validation,118,118,0
+t2_etf,fold_12,Health Care,MDT,validation,118,118,0
+t2_etf,fold_12,Health Care,UNH,validation,118,118,0
+t2_etf,fold_12,Industrials,CSX,validation,118,118,0
+t2_etf,fold_12,Industrials,FDX,validation,118,118,0
+t2_etf,fold_12,Industrials,GD,validation,118,118,0
+t2_etf,fold_12,Industrials,HON,validation,118,118,0
+t2_etf,fold_12,Semiconductors,ADI,validation,118,118,0
+t2_etf,fold_12,Semiconductors,AMAT,validation,118,118,0
+t2_etf,fold_12,Semiconductors,LRCX,validation,118,118,0
+t2_etf,fold_12,Semiconductors,TXN,validation,118,118,0
+t2_etf,fold_13,Energy,HAL,train,1638,1628,10
+t2_etf,fold_13,Energy,OXY,train,1638,1626,12
+t2_etf,fold_13,Energy,PSX,train,1638,1638,0
+t2_etf,fold_13,Energy,VLO,train,1638,1638,0
+t2_etf,fold_13,Financials,BK,train,1640,1638,2
+t2_etf,fold_13,Financials,PNC,train,1640,1638,2
+t2_etf,fold_13,Financials,SCHW,train,1640,1640,0
+t2_etf,fold_13,Financials,USB,train,1640,1638,2
+t2_etf,fold_13,Health Care,BMY,train,1552,1552,0
+t2_etf,fold_13,Health Care,LLY,train,1552,1542,10
+t2_etf,fold_13,Health Care,MDT,train,1552,1552,0
+t2_etf,fold_13,Health Care,UNH,train,1552,1552,0
+t2_etf,fold_13,Industrials,CSX,train,1620,1620,0
+t2_etf,fold_13,Industrials,FDX,train,1620,1620,0
+t2_etf,fold_13,Industrials,GD,train,1620,1620,0
+t2_etf,fold_13,Industrials,HON,train,1620,1620,0
+t2_etf,fold_13,Semiconductors,ADI,train,1793,1793,0
+t2_etf,fold_13,Semiconductors,AMAT,train,1793,1793,0
+t2_etf,fold_13,Semiconductors,LRCX,train,1793,1793,0
+t2_etf,fold_13,Semiconductors,TXN,train,1793,1793,0
+t2_etf,fold_13,Energy,HAL,validation,124,124,0
+t2_etf,fold_13,Energy,OXY,validation,124,124,0
+t2_etf,fold_13,Energy,PSX,validation,124,124,0
+t2_etf,fold_13,Energy,VLO,validation,124,124,0
+t2_etf,fold_13,Financials,BK,validation,124,124,0
+t2_etf,fold_13,Financials,PNC,validation,124,124,0
+t2_etf,fold_13,Financials,SCHW,validation,124,124,0
+t2_etf,fold_13,Financials,USB,validation,124,124,0
+t2_etf,fold_13,Health Care,BMY,validation,124,124,0
+t2_etf,fold_13,Health Care,LLY,validation,124,124,0
+t2_etf,fold_13,Health Care,MDT,validation,124,124,0
+t2_etf,fold_13,Health Care,UNH,validation,124,124,0
+t2_etf,fold_13,Industrials,CSX,validation,124,124,0
+t2_etf,fold_13,Industrials,FDX,validation,124,124,0
+t2_etf,fold_13,Industrials,GD,validation,124,124,0
+t2_etf,fold_13,Industrials,HON,validation,124,124,0
+t2_etf,fold_13,Semiconductors,ADI,validation,124,124,0
+t2_etf,fold_13,Semiconductors,AMAT,validation,124,124,0
+t2_etf,fold_13,Semiconductors,LRCX,validation,124,124,0
+t2_etf,fold_13,Semiconductors,TXN,validation,124,124,0
+t2_loo,fold_06,Energy,HAL,train,895,885,10
+t2_loo,fold_06,Energy,OXY,train,895,883,12
+t2_loo,fold_06,Energy,PSX,train,895,895,0
+t2_loo,fold_06,Energy,VLO,train,895,895,0
+t2_loo,fold_06,Financials,BK,train,897,895,2
+t2_loo,fold_06,Financials,PNC,train,897,895,2
+t2_loo,fold_06,Financials,SCHW,train,897,897,0
+t2_loo,fold_06,Financials,USB,train,897,895,2
+t2_loo,fold_06,Health Care,BMY,train,809,809,0
+t2_loo,fold_06,Health Care,LLY,train,809,799,10
+t2_loo,fold_06,Health Care,MDT,train,809,809,0
+t2_loo,fold_06,Health Care,UNH,train,809,809,0
+t2_loo,fold_06,Industrials,CSX,train,877,877,0
+t2_loo,fold_06,Industrials,FDX,train,877,877,0
+t2_loo,fold_06,Industrials,GD,train,877,877,0
+t2_loo,fold_06,Industrials,HON,train,877,877,0
+t2_loo,fold_06,Semiconductors,ADI,train,918,918,0
+t2_loo,fold_06,Semiconductors,AMAT,train,918,918,0
+t2_loo,fold_06,Semiconductors,LRCX,train,918,918,0
+t2_loo,fold_06,Semiconductors,TXN,train,918,918,0
+t2_loo,fold_06,Energy,HAL,validation,10,10,0
+t2_loo,fold_06,Energy,OXY,validation,10,10,0
+t2_loo,fold_06,Energy,PSX,validation,10,10,0
+t2_loo,fold_06,Energy,VLO,validation,10,10,0
+t2_loo,fold_06,Financials,BK,validation,10,10,0
+t2_loo,fold_06,Financials,PNC,validation,10,10,0
+t2_loo,fold_06,Financials,SCHW,validation,10,10,0
+t2_loo,fold_06,Financials,USB,validation,10,10,0
+t2_loo,fold_06,Health Care,BMY,validation,10,10,0
+t2_loo,fold_06,Health Care,LLY,validation,10,10,0
+t2_loo,fold_06,Health Care,MDT,validation,10,10,0
+t2_loo,fold_06,Health Care,UNH,validation,10,10,0
+t2_loo,fold_06,Industrials,CSX,validation,10,10,0
+t2_loo,fold_06,Industrials,FDX,validation,10,10,0
+t2_loo,fold_06,Industrials,GD,validation,10,10,0
+t2_loo,fold_06,Industrials,HON,validation,10,10,0
+t2_loo,fold_06,Semiconductors,ADI,validation,120,120,0
+t2_loo,fold_06,Semiconductors,AMAT,validation,120,120,0
+t2_loo,fold_06,Semiconductors,LRCX,validation,120,120,0
+t2_loo,fold_06,Semiconductors,TXN,validation,120,120,0
+t2_loo,fold_07,Energy,HAL,train,909,899,10
+t2_loo,fold_07,Energy,OXY,train,909,897,12
+t2_loo,fold_07,Energy,PSX,train,909,909,0
+t2_loo,fold_07,Energy,VLO,train,909,909,0
+t2_loo,fold_07,Financials,BK,train,911,909,2
+t2_loo,fold_07,Financials,PNC,train,911,909,2
+t2_loo,fold_07,Financials,SCHW,train,911,911,0
+t2_loo,fold_07,Financials,USB,train,911,909,2
+t2_loo,fold_07,Health Care,BMY,train,823,823,0
+t2_loo,fold_07,Health Care,LLY,train,823,813,10
+t2_loo,fold_07,Health Care,MDT,train,823,823,0
+t2_loo,fold_07,Health Care,UNH,train,823,823,0
+t2_loo,fold_07,Industrials,CSX,train,891,891,0
+t2_loo,fold_07,Industrials,FDX,train,891,891,0
+t2_loo,fold_07,Industrials,GD,train,891,891,0
+t2_loo,fold_07,Industrials,HON,train,891,891,0
+t2_loo,fold_07,Semiconductors,ADI,train,1042,1042,0
+t2_loo,fold_07,Semiconductors,AMAT,train,1042,1042,0
+t2_loo,fold_07,Semiconductors,LRCX,train,1042,1042,0
+t2_loo,fold_07,Semiconductors,TXN,train,1042,1042,0
+t2_loo,fold_07,Energy,HAL,validation,105,105,0
+t2_loo,fold_07,Energy,OXY,validation,105,105,0
+t2_loo,fold_07,Energy,PSX,validation,105,105,0
+t2_loo,fold_07,Energy,VLO,validation,105,105,0
+t2_loo,fold_07,Financials,BK,validation,105,105,0
+t2_loo,fold_07,Financials,PNC,validation,105,105,0
+t2_loo,fold_07,Financials,SCHW,validation,105,105,0
+t2_loo,fold_07,Financials,USB,validation,105,105,0
+t2_loo,fold_07,Health Care,BMY,validation,105,105,0
+t2_loo,fold_07,Health Care,LLY,validation,105,105,0
+t2_loo,fold_07,Health Care,MDT,validation,105,105,0
+t2_loo,fold_07,Health Care,UNH,validation,105,105,0
+t2_loo,fold_07,Industrials,CSX,validation,105,105,0
+t2_loo,fold_07,Industrials,FDX,validation,105,105,0
+t2_loo,fold_07,Industrials,GD,validation,105,105,0
+t2_loo,fold_07,Industrials,HON,validation,105,105,0
+t2_loo,fold_07,Semiconductors,ADI,validation,123,123,0
+t2_loo,fold_07,Semiconductors,AMAT,validation,123,123,0
+t2_loo,fold_07,Semiconductors,LRCX,validation,123,123,0
+t2_loo,fold_07,Semiconductors,TXN,validation,123,123,0
+t2_loo,fold_08,Energy,HAL,train,1014,1004,10
+t2_loo,fold_08,Energy,OXY,train,1014,1002,12
+t2_loo,fold_08,Energy,PSX,train,1014,1014,0
+t2_loo,fold_08,Energy,VLO,train,1014,1014,0
+t2_loo,fold_08,Financials,BK,train,1016,1014,2
+t2_loo,fold_08,Financials,PNC,train,1016,1014,2
+t2_loo,fold_08,Financials,SCHW,train,1016,1016,0
+t2_loo,fold_08,Financials,USB,train,1016,1014,2
+t2_loo,fold_08,Health Care,BMY,train,928,928,0
+t2_loo,fold_08,Health Care,LLY,train,928,918,10
+t2_loo,fold_08,Health Care,MDT,train,928,928,0
+t2_loo,fold_08,Health Care,UNH,train,928,928,0
+t2_loo,fold_08,Industrials,CSX,train,996,996,0
+t2_loo,fold_08,Industrials,FDX,train,996,996,0
+t2_loo,fold_08,Industrials,GD,train,996,996,0
+t2_loo,fold_08,Industrials,HON,train,996,996,0
+t2_loo,fold_08,Semiconductors,ADI,train,1169,1169,0
+t2_loo,fold_08,Semiconductors,AMAT,train,1169,1169,0
+t2_loo,fold_08,Semiconductors,LRCX,train,1169,1169,0
+t2_loo,fold_08,Semiconductors,TXN,train,1169,1169,0
+t2_loo,fold_08,Energy,HAL,validation,120,120,0
+t2_loo,fold_08,Energy,OXY,validation,120,120,0
+t2_loo,fold_08,Energy,PSX,validation,120,120,0
+t2_loo,fold_08,Energy,VLO,validation,120,120,0
+t2_loo,fold_08,Financials,BK,validation,120,120,0
+t2_loo,fold_08,Financials,PNC,validation,120,120,0
+t2_loo,fold_08,Financials,SCHW,validation,120,120,0
+t2_loo,fold_08,Financials,USB,validation,120,120,0
+t2_loo,fold_08,Health Care,BMY,validation,120,120,0
+t2_loo,fold_08,Health Care,LLY,validation,120,120,0
+t2_loo,fold_08,Health Care,MDT,validation,120,120,0
+t2_loo,fold_08,Health Care,UNH,validation,120,120,0
+t2_loo,fold_08,Industrials,CSX,validation,120,120,0
+t2_loo,fold_08,Industrials,FDX,validation,120,120,0
+t2_loo,fold_08,Industrials,GD,validation,120,120,0
+t2_loo,fold_08,Industrials,HON,validation,120,120,0
+t2_loo,fold_08,Semiconductors,ADI,validation,120,120,0
+t2_loo,fold_08,Semiconductors,AMAT,validation,120,120,0
+t2_loo,fold_08,Semiconductors,LRCX,validation,120,120,0
+t2_loo,fold_08,Semiconductors,TXN,validation,120,120,0
+t2_loo,fold_09,Energy,HAL,train,1138,1128,10
+t2_loo,fold_09,Energy,OXY,train,1138,1126,12
+t2_loo,fold_09,Energy,PSX,train,1138,1138,0
+t2_loo,fold_09,Energy,VLO,train,1138,1138,0
+t2_loo,fold_09,Financials,BK,train,1140,1138,2
+t2_loo,fold_09,Financials,PNC,train,1140,1138,2
+t2_loo,fold_09,Financials,SCHW,train,1140,1140,0
+t2_loo,fold_09,Financials,USB,train,1140,1138,2
+t2_loo,fold_09,Health Care,BMY,train,1052,1052,0
+t2_loo,fold_09,Health Care,LLY,train,1052,1042,10
+t2_loo,fold_09,Health Care,MDT,train,1052,1052,0
+t2_loo,fold_09,Health Care,UNH,train,1052,1052,0
+t2_loo,fold_09,Industrials,CSX,train,1120,1120,0
+t2_loo,fold_09,Industrials,FDX,train,1120,1120,0
+t2_loo,fold_09,Industrials,GD,train,1120,1120,0
+t2_loo,fold_09,Industrials,HON,train,1120,1120,0
+t2_loo,fold_09,Semiconductors,ADI,train,1293,1293,0
+t2_loo,fold_09,Semiconductors,AMAT,train,1293,1293,0
+t2_loo,fold_09,Semiconductors,LRCX,train,1293,1293,0
+t2_loo,fold_09,Semiconductors,TXN,train,1293,1293,0
+t2_loo,fold_09,Energy,HAL,validation,122,122,0
+t2_loo,fold_09,Energy,OXY,validation,122,122,0
+t2_loo,fold_09,Energy,PSX,validation,122,122,0
+t2_loo,fold_09,Energy,VLO,validation,122,122,0
+t2_loo,fold_09,Financials,BK,validation,122,122,0
+t2_loo,fold_09,Financials,PNC,validation,122,122,0
+t2_loo,fold_09,Financials,SCHW,validation,122,122,0
+t2_loo,fold_09,Financials,USB,validation,122,122,0
+t2_loo,fold_09,Health Care,BMY,validation,122,122,0
+t2_loo,fold_09,Health Care,LLY,validation,122,122,0
+t2_loo,fold_09,Health Care,MDT,validation,122,122,0
+t2_loo,fold_09,Health Care,UNH,validation,122,122,0
+t2_loo,fold_09,Industrials,CSX,validation,122,122,0
+t2_loo,fold_09,Industrials,FDX,validation,122,122,0
+t2_loo,fold_09,Industrials,GD,validation,122,122,0
+t2_loo,fold_09,Industrials,HON,validation,122,122,0
+t2_loo,fold_09,Semiconductors,ADI,validation,122,122,0
+t2_loo,fold_09,Semiconductors,AMAT,validation,122,122,0
+t2_loo,fold_09,Semiconductors,LRCX,validation,122,122,0
+t2_loo,fold_09,Semiconductors,TXN,validation,122,122,0
+t2_loo,fold_10,Energy,HAL,train,1264,1254,10
+t2_loo,fold_10,Energy,OXY,train,1264,1252,12
+t2_loo,fold_10,Energy,PSX,train,1264,1264,0
+t2_loo,fold_10,Energy,VLO,train,1264,1264,0
+t2_loo,fold_10,Financials,BK,train,1266,1264,2
+t2_loo,fold_10,Financials,PNC,train,1266,1264,2
+t2_loo,fold_10,Financials,SCHW,train,1266,1266,0
+t2_loo,fold_10,Financials,USB,train,1266,1264,2
+t2_loo,fold_10,Health Care,BMY,train,1178,1178,0
+t2_loo,fold_10,Health Care,LLY,train,1178,1168,10
+t2_loo,fold_10,Health Care,MDT,train,1178,1178,0
+t2_loo,fold_10,Health Care,UNH,train,1178,1178,0
+t2_loo,fold_10,Industrials,CSX,train,1246,1246,0
+t2_loo,fold_10,Industrials,FDX,train,1246,1246,0
+t2_loo,fold_10,Industrials,GD,train,1246,1246,0
+t2_loo,fold_10,Industrials,HON,train,1246,1246,0
+t2_loo,fold_10,Semiconductors,ADI,train,1419,1419,0
+t2_loo,fold_10,Semiconductors,AMAT,train,1419,1419,0
+t2_loo,fold_10,Semiconductors,LRCX,train,1419,1419,0
+t2_loo,fold_10,Semiconductors,TXN,train,1419,1419,0
+t2_loo,fold_10,Energy,HAL,validation,120,120,0
+t2_loo,fold_10,Energy,OXY,validation,120,120,0
+t2_loo,fold_10,Energy,PSX,validation,120,120,0
+t2_loo,fold_10,Energy,VLO,validation,120,120,0
+t2_loo,fold_10,Financials,BK,validation,120,120,0
+t2_loo,fold_10,Financials,PNC,validation,120,120,0
+t2_loo,fold_10,Financials,SCHW,validation,120,120,0
+t2_loo,fold_10,Financials,USB,validation,120,120,0
+t2_loo,fold_10,Health Care,BMY,validation,120,120,0
+t2_loo,fold_10,Health Care,LLY,validation,120,120,0
+t2_loo,fold_10,Health Care,MDT,validation,120,120,0
+t2_loo,fold_10,Health Care,UNH,validation,120,120,0
+t2_loo,fold_10,Industrials,CSX,validation,120,120,0
+t2_loo,fold_10,Industrials,FDX,validation,120,120,0
+t2_loo,fold_10,Industrials,GD,validation,120,120,0
+t2_loo,fold_10,Industrials,HON,validation,120,120,0
+t2_loo,fold_10,Semiconductors,ADI,validation,120,120,0
+t2_loo,fold_10,Semiconductors,AMAT,validation,120,120,0
+t2_loo,fold_10,Semiconductors,LRCX,validation,120,120,0
+t2_loo,fold_10,Semiconductors,TXN,validation,120,120,0
+t2_loo,fold_11,Energy,HAL,train,1388,1378,10
+t2_loo,fold_11,Energy,OXY,train,1388,1376,12
+t2_loo,fold_11,Energy,PSX,train,1388,1388,0
+t2_loo,fold_11,Energy,VLO,train,1388,1388,0
+t2_loo,fold_11,Financials,BK,train,1390,1388,2
+t2_loo,fold_11,Financials,PNC,train,1390,1388,2
+t2_loo,fold_11,Financials,SCHW,train,1390,1390,0
+t2_loo,fold_11,Financials,USB,train,1390,1388,2
+t2_loo,fold_11,Health Care,BMY,train,1302,1302,0
+t2_loo,fold_11,Health Care,LLY,train,1302,1292,10
+t2_loo,fold_11,Health Care,MDT,train,1302,1302,0
+t2_loo,fold_11,Health Care,UNH,train,1302,1302,0
+t2_loo,fold_11,Industrials,CSX,train,1370,1370,0
+t2_loo,fold_11,Industrials,FDX,train,1370,1370,0
+t2_loo,fold_11,Industrials,GD,train,1370,1370,0
+t2_loo,fold_11,Industrials,HON,train,1370,1370,0
+t2_loo,fold_11,Semiconductors,ADI,train,1543,1543,0
+t2_loo,fold_11,Semiconductors,AMAT,train,1543,1543,0
+t2_loo,fold_11,Semiconductors,LRCX,train,1543,1543,0
+t2_loo,fold_11,Semiconductors,TXN,train,1543,1543,0
+t2_loo,fold_11,Energy,HAL,validation,124,124,0
+t2_loo,fold_11,Energy,OXY,validation,124,124,0
+t2_loo,fold_11,Energy,PSX,validation,124,124,0
+t2_loo,fold_11,Energy,VLO,validation,124,124,0
+t2_loo,fold_11,Financials,BK,validation,124,124,0
+t2_loo,fold_11,Financials,PNC,validation,124,124,0
+t2_loo,fold_11,Financials,SCHW,validation,124,124,0
+t2_loo,fold_11,Financials,USB,validation,124,124,0
+t2_loo,fold_11,Health Care,BMY,validation,124,124,0
+t2_loo,fold_11,Health Care,LLY,validation,124,124,0
+t2_loo,fold_11,Health Care,MDT,validation,124,124,0
+t2_loo,fold_11,Health Care,UNH,validation,124,124,0
+t2_loo,fold_11,Industrials,CSX,validation,124,124,0
+t2_loo,fold_11,Industrials,FDX,validation,124,124,0
+t2_loo,fold_11,Industrials,GD,validation,124,124,0
+t2_loo,fold_11,Industrials,HON,validation,124,124,0
+t2_loo,fold_11,Semiconductors,ADI,validation,124,124,0
+t2_loo,fold_11,Semiconductors,AMAT,validation,124,124,0
+t2_loo,fold_11,Semiconductors,LRCX,validation,124,124,0
+t2_loo,fold_11,Semiconductors,TXN,validation,124,124,0
+t2_loo,fold_12,Energy,HAL,train,1516,1506,10
+t2_loo,fold_12,Energy,OXY,train,1516,1504,12
+t2_loo,fold_12,Energy,PSX,train,1516,1516,0
+t2_loo,fold_12,Energy,VLO,train,1516,1516,0
+t2_loo,fold_12,Financials,BK,train,1518,1516,2
+t2_loo,fold_12,Financials,PNC,train,1518,1516,2
+t2_loo,fold_12,Financials,SCHW,train,1518,1518,0
+t2_loo,fold_12,Financials,USB,train,1518,1516,2
+t2_loo,fold_12,Health Care,BMY,train,1430,1430,0
+t2_loo,fold_12,Health Care,LLY,train,1430,1420,10
+t2_loo,fold_12,Health Care,MDT,train,1430,1430,0
+t2_loo,fold_12,Health Care,UNH,train,1430,1430,0
+t2_loo,fold_12,Industrials,CSX,train,1498,1498,0
+t2_loo,fold_12,Industrials,FDX,train,1498,1498,0
+t2_loo,fold_12,Industrials,GD,train,1498,1498,0
+t2_loo,fold_12,Industrials,HON,train,1498,1498,0
+t2_loo,fold_12,Semiconductors,ADI,train,1671,1671,0
+t2_loo,fold_12,Semiconductors,AMAT,train,1671,1671,0
+t2_loo,fold_12,Semiconductors,LRCX,train,1671,1671,0
+t2_loo,fold_12,Semiconductors,TXN,train,1671,1671,0
+t2_loo,fold_12,Energy,HAL,validation,118,118,0
+t2_loo,fold_12,Energy,OXY,validation,118,118,0
+t2_loo,fold_12,Energy,PSX,validation,118,118,0
+t2_loo,fold_12,Energy,VLO,validation,118,118,0
+t2_loo,fold_12,Financials,BK,validation,118,118,0
+t2_loo,fold_12,Financials,PNC,validation,118,118,0
+t2_loo,fold_12,Financials,SCHW,validation,118,118,0
+t2_loo,fold_12,Financials,USB,validation,118,118,0
+t2_loo,fold_12,Health Care,BMY,validation,118,118,0
+t2_loo,fold_12,Health Care,LLY,validation,118,118,0
+t2_loo,fold_12,Health Care,MDT,validation,118,118,0
+t2_loo,fold_12,Health Care,UNH,validation,118,118,0
+t2_loo,fold_12,Industrials,CSX,validation,118,118,0
+t2_loo,fold_12,Industrials,FDX,validation,118,118,0
+t2_loo,fold_12,Industrials,GD,validation,118,118,0
+t2_loo,fold_12,Industrials,HON,validation,118,118,0
+t2_loo,fold_12,Semiconductors,ADI,validation,118,118,0
+t2_loo,fold_12,Semiconductors,AMAT,validation,118,118,0
+t2_loo,fold_12,Semiconductors,LRCX,validation,118,118,0
+t2_loo,fold_12,Semiconductors,TXN,validation,118,118,0
+t2_loo,fold_13,Energy,HAL,train,1638,1628,10
+t2_loo,fold_13,Energy,OXY,train,1638,1626,12
+t2_loo,fold_13,Energy,PSX,train,1638,1638,0
+t2_loo,fold_13,Energy,VLO,train,1638,1638,0
+t2_loo,fold_13,Financials,BK,train,1640,1638,2
+t2_loo,fold_13,Financials,PNC,train,1640,1638,2
+t2_loo,fold_13,Financials,SCHW,train,1640,1640,0
+t2_loo,fold_13,Financials,USB,train,1640,1638,2
+t2_loo,fold_13,Health Care,BMY,train,1552,1552,0
+t2_loo,fold_13,Health Care,LLY,train,1552,1542,10
+t2_loo,fold_13,Health Care,MDT,train,1552,1552,0
+t2_loo,fold_13,Health Care,UNH,train,1552,1552,0
+t2_loo,fold_13,Industrials,CSX,train,1620,1620,0
+t2_loo,fold_13,Industrials,FDX,train,1620,1620,0
+t2_loo,fold_13,Industrials,GD,train,1620,1620,0
+t2_loo,fold_13,Industrials,HON,train,1620,1620,0
+t2_loo,fold_13,Semiconductors,ADI,train,1793,1793,0
+t2_loo,fold_13,Semiconductors,AMAT,train,1793,1793,0
+t2_loo,fold_13,Semiconductors,LRCX,train,1793,1793,0
+t2_loo,fold_13,Semiconductors,TXN,train,1793,1793,0
+t2_loo,fold_13,Energy,HAL,validation,124,124,0
+t2_loo,fold_13,Energy,OXY,validation,124,124,0
+t2_loo,fold_13,Energy,PSX,validation,124,124,0
+t2_loo,fold_13,Energy,VLO,validation,124,124,0
+t2_loo,fold_13,Financials,BK,validation,124,124,0
+t2_loo,fold_13,Financials,PNC,validation,124,124,0
+t2_loo,fold_13,Financials,SCHW,validation,124,124,0
+t2_loo,fold_13,Financials,USB,validation,124,124,0
+t2_loo,fold_13,Health Care,BMY,validation,124,124,0
+t2_loo,fold_13,Health Care,LLY,validation,124,124,0
+t2_loo,fold_13,Health Care,MDT,validation,124,124,0
+t2_loo,fold_13,Health Care,UNH,validation,124,124,0
+t2_loo,fold_13,Industrials,CSX,validation,124,124,0
+t2_loo,fold_13,Industrials,FDX,validation,124,124,0
+t2_loo,fold_13,Industrials,GD,validation,124,124,0
+t2_loo,fold_13,Industrials,HON,validation,124,124,0
+t2_loo,fold_13,Semiconductors,ADI,validation,124,124,0
+t2_loo,fold_13,Semiconductors,AMAT,validation,124,124,0
+t2_loo,fold_13,Semiconductors,LRCX,validation,124,124,0
+t2_loo,fold_13,Semiconductors,TXN,validation,124,124,0

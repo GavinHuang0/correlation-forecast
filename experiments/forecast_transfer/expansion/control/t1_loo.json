@@ -1,0 +1,306 @@
+{
+  "fold_06": {
+    "Energy": {
+      "alpha": 1e-05,
+      "ratio": 0.1,
+      "tree_weight": 0.0,
+      "trees": 38
+    },
+    "Financials": {
+      "alpha": 0.0003,
+      "ratio": 1.0,
+      "tree_weight": 1.0,
+      "trees": 195
+    },
+    "Health Care": {
+      "alpha": 0.03,
+      "ratio": 1.0,
+      "tree_weight": 0.5,
+      "trees": 40
+    },
+    "Industrials": {
+      "alpha": 0.003,
+      "ratio": 0.5,
+      "tree_weight": 0.5,
+      "trees": 108
+    },
+    "Semiconductors": {
+      "alpha": 0.01,
+      "ratio": 0.1,
+      "tree_weight": 0.75,
+      "trees": 458
+    },
+    "pooled": {
+      "alpha": 0.0001,
+      "ratio": 0.9,
+      "tree_weight": 0.5,
+      "trees": 296
+    }
+  },
+  "fold_07": {
+    "Energy": {
+      "alpha": 0.01,
+      "ratio": 0.5,
+      "tree_weight": 0.0,
+      "trees": 145
+    },
+    "Financials": {
+      "alpha": 0.0001,
+      "ratio": 0.5,
+      "tree_weight": 0.0,
+      "trees": 126
+    },
+    "Health Care": {
+      "alpha": 0.001,
+      "ratio": 0.9,
+      "tree_weight": 0.0,
+      "trees": 155
+    },
+    "Industrials": {
+      "alpha": 0.1,
+      "ratio": 0.1,
+      "tree_weight": 0.75,
+      "trees": 74
+    },
+    "Semiconductors": {
+      "alpha": 0.01,
+      "ratio": 0.9,
+      "tree_weight": 0.0,
+      "trees": 340
+    },
+    "pooled": {
+      "alpha": 1e-05,
+      "ratio": 0.1,
+      "tree_weight": 0.25,
+      "trees": 122
+    }
+  },
+  "fold_08": {
+    "Energy": {
+      "alpha": 0.03,
+      "ratio": 0.9,
+      "tree_weight": 1.0,
+      "trees": 259
+    },
+    "Financials": {
+      "alpha": 0.1,
+      "ratio": 0.1,
+      "tree_weight": 1.0,
+      "trees": 85
+    },
+    "Health Care": {
+      "alpha": 0.03,
+      "ratio": 0.1,
+      "tree_weight": 1.0,
+      "trees": 335
+    },
+    "Industrials": {
+      "alpha": 0.1,
+      "ratio": 0.5,
+      "tree_weight": 1.0,
+      "trees": 120
+    },
+    "Semiconductors": {
+      "alpha": 0.03,
+      "ratio": 0.9,
+      "tree_weight": 0.25,
+      "trees": 56
+    },
+    "pooled": {
+      "alpha": 0.03,
+      "ratio": 0.1,
+      "tree_weight": 0.5,
+      "trees": 152
+    }
+  },
+  "fold_09": {
+    "Energy": {
+      "alpha": 0.01,
+      "ratio": 0.5,
+      "tree_weight": 0.0,
+      "trees": 94
+    },
+    "Financials": {
+      "alpha": 0.003,
+      "ratio": 1.0,
+      "tree_weight": 0.5,
+      "trees": 225
+    },
+    "Health Care": {
+      "alpha": 0.01,
+      "ratio": 0.5,
+      "tree_weight": 0.25,
+      "trees": 27
+    },
+    "Industrials": {
+      "alpha": 0.001,
+      "ratio": 1.0,
+      "tree_weight": 0.25,
+      "trees": 185
+    },
+    "Semiconductors": {
+      "alpha": 0.01,
+      "ratio": 0.1,
+      "tree_weight": 0.5,
+      "trees": 33
+    },
+    "pooled": {
+      "alpha": 0.003,
+      "ratio": 1.0,
+      "tree_weight": 0.25,
+      "trees": 162
+    }
+  },
+  "fold_10": {
+    "Energy": {
+      "alpha": 0.003,
+      "ratio": 1.0,
+      "tree_weight": 0.75,
+      "trees": 366
+    },
+    "Financials": {
+      "alpha": 0.01,
+      "ratio": 0.5,
+      "tree_weight": 0.25,
+      "trees": 135
+    },
+    "Health Care": {
+      "alpha": 0.01,
+      "ratio": 1.0,
+      "tree_weight": 0.5,
+      "trees": 138
+    },
+    "Industrials": {
+      "alpha": 0.1,
+      "ratio": 0.1,
+      "tree_weight": 0.5,
+      "trees": 76
+    },
+    "Semiconductors": {
+      "alpha": 0.1,
+      "ratio": 0.1,
+      "tree_weight": 0.25,
+      "trees": 26
+    },
+    "pooled": {
+      "alpha": 0.01,
+      "ratio": 0.1,
+      "tree_weight": 0.5,
+      "trees": 412
+    }
+  },
+  "fold_11": {
+    "Energy": {
+      "alpha": 0.03,
+      "ratio": 1.0,
+      "tree_weight": 0.75,
+      "trees": 110
+    },
+    "Financials": {
+      "alpha": 0.1,
+      "ratio": 0.1,
+      "tree_weight": 0.5,
+      "trees": 100
+    },
+    "Health Care": {
+      "alpha": 0.03,
+      "ratio": 1.0,
+      "tree_weight": 0.5,
+      "trees": 33
+    },
+    "Industrials": {
+      "alpha": 0.01,
+      "ratio": 0.1,
+      "tree_weight": 0.5,
+      "trees": 208
+    },
+    "Semiconductors": {
+      "alpha": 0.003,
+      "ratio": 0.5,
+      "tree_weight": 0.25,
+      "trees": 181
+    },
+    "pooled": {
+      "alpha": 0.01,
+      "ratio": 0.9,
+      "tree_weight": 0.25,
+      "trees": 164
+    }
+  },
+  "fold_12": {
+    "Energy": {
+      "alpha": 0.1,
+      "ratio": 0.1,
+      "tree_weight": 0.25,
+      "trees": 91
+    },
+    "Financials": {
+      "alpha": 0.0003,
+      "ratio": 1.0,
+      "tree_weight": 0.0,
+      "trees": 316
+    },
+    "Health Care": {
+      "alpha": 0.01,
+      "ratio": 0.5,
+      "tree_weight": 0.0,
+      "trees": 75
+    },
+    "Industrials": {
+      "alpha": 0.01,
+      "ratio": 0.1,
+      "tree_weight": 0.25,
+      "trees": 252
+    },
+    "Semiconductors": {
+      "alpha": 0.03,
+      "ratio": 0.1,
+      "tree_weight": 0.5,
+      "trees": 234
+    },
+    "pooled": {
+      "alpha": 0.03,
+      "ratio": 0.1,
+      "tree_weight": 0.75,
+      "trees": 326
+    }
+  },
+  "fold_13": {
+    "Energy": {
+      "alpha": 0.03,
+      "ratio": 0.1,
+      "tree_weight": 0.25,
+      "trees": 273
+    },
+    "Financials": {
+      "alpha": 0.003,
+      "ratio": 0.5,
+      "tree_weight": 0.25,
+      "trees": 212
+    },
+    "Health Care": {
+      "alpha": 0.0001,
+      "ratio": 0.5,
+      "tree_weight": 0.25,
+      "trees": 272
+    },
+    "Industrials": {
+      "alpha": 0.0003,
+      "ratio": 0.1,
+      "tree_weight": 0.0,
+      "trees": 142
+    },
+    "Semiconductors": {
+      "alpha": 1e-05,
+      "ratio": 0.1,
+      "tree_weight": 0.25,
+      "trees": 293
+    },
+    "pooled": {
+      "alpha": 0.01,
+      "ratio": 0.1,
+      "tree_weight": 0.5,
+      "trees": 525
+    }
+  }
+}

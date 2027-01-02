@@ -1,0 +1,7 @@
+release_date,indicator,source,source_url,event,source_time,source_row,units,actual,forecast,previous
+2025-12-16,nfp,investing,https://huggingface.co/datasets/thomas819/eurusd-dax-calendar-data/resolve/bd0d806d09be1380fbac69cbbf3dac6119745168/calendar.csv,Nonfarm Payrolls (Oct),12:29,80880,thousands,-105.0000000000,,108.0000000000
+2026-01-14,ppi,investing,https://huggingface.co/datasets/thomas819/eurusd-dax-calendar-data/resolve/bd0d806d09be1380fbac69cbbf3dac6119745168/calendar.csv,PPI (MoM) (Oct),12:29,81928,pct_points,0.1000000000,,0.6000000000
+2026-01-14,core_ppi,investing,https://huggingface.co/datasets/thomas819/eurusd-dax-calendar-data/resolve/bd0d806d09be1380fbac69cbbf3dac6119745168/calendar.csv,Core PPI (MoM) (Oct),12:29,81929,pct_points,0.3000000000,,0.1000000000
+2025-12-16,nfp,forex,https://www.kaggle.com/api/v1/datasets/download/seyyedalimajedi/forexfactory-news-csv?datasetVersionNumber=1,Non-Farm Employment Change,00:00,151490,thousands,-105.0000000000,,108.0000000000
+2026-01-14,core_ppi,forex,https://www.kaggle.com/api/v1/datasets/download/seyyedalimajedi/forexfactory-news-csv?datasetVersionNumber=1,Core PPI m/m,00:00,151101,pct_points,0.3000000000,,0.4000000000
+2026-01-14,ppi,forex,https://www.kaggle.com/api/v1/datasets/download/seyyedalimajedi/forexfactory-news-csv?datasetVersionNumber=1,PPI m/m,00:00,151102,pct_points,0.1000000000,,0.6000000000

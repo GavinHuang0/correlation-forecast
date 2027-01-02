@@ -1,0 +1,34 @@
+{
+  "max_error": {
+    "t1_etf": 0.0,
+    "t1_loo": 0.0,
+    "t2_etf": 4.440892098500626e-16,
+    "t2_loo": 4.440892098500626e-16
+  },
+  "sha256": {
+    "outputs/forecast_transfer/industry/base/t1_etf.parquet": "b008db39f107f27abd98282ec3e099f7e4ee1d87e688f39ffdd23f542264eff2",
+    "outputs/forecast_transfer/industry/base/t1_loo.parquet": "34a8f1de8c54351df33433814338518af0e7044d912147e7dad59b724221a45d",
+    "outputs/forecast_transfer/industry/base/t2_etf.parquet": "995ab7111fb71074026725805a73937ca41cfb3270765b606383e17907d96f03",
+    "outputs/forecast_transfer/industry/base/t2_loo.parquet": "9b2e35b35904f8663b2fae3cf93154e803c28249cfa6e870b12969ac443ab9e3",
+    "outputs/forecast_transfer/industry/gap_flags.parquet": "38fc71d3874c1f706e6a54fcd7adce5a1ad09a4528e6af15a1dd411aae26734e",
+    "outputs/forecast_transfer/industry/ridge/t1_etf.parquet": "810840a81ef76bae4c429747cd24dcdcbd4afff5bf8d58f070b30e6d86b4167b",
+    "outputs/forecast_transfer/industry/ridge/t1_loo.parquet": "18374b1c0f3210b957d992d064b4b7c89373fd2c2ea359eac92b718e7de3b2bf",
+    "outputs/forecast_transfer/industry/ridge/t2_etf.parquet": "642fccdc122dcee532f0f7adccc472a190899eb1fafa996933ebe219c95da4b2",
+    "outputs/forecast_transfer/industry/ridge/t2_loo.parquet": "4304528b7e92bc282cf3ea22ea552bd408a8d15d0689b8cdb9e151a3ab0fa750",
+    "outputs/forecast_transfer/industry/t1_etf.parquet": "d50d7244db05d604b032cc1e14892393586b2dda07a1634a48d11628cfcdb5cc",
+    "outputs/forecast_transfer/industry/t1_loo.parquet": "9332f141471b99167bc6685a8ed3f8883dbe4f16c27674bbea55fb7c77fd476b",
+    "outputs/forecast_transfer/industry/t2_etf.parquet": "0fecbca08c5d02952c848028222f36c887a620949b225e1cb556b4c425e4466a",
+    "outputs/forecast_transfer/industry/t2_loo.parquet": "8d9924ef74dce3f5616530e78e3f5d7249183b7abe8aee80187cbb85b27a2b49",
+    "outputs/forecast_transfer/jumps/market1.parquet": "c463413eff093b953e6218a1b988254a0cb371bb2be8316ee1100056235fa8ad",
+    "outputs/forecast_transfer/jumps/market5.parquet": "e7d946b299feaf6490b00c90cf3c8ddfc3f2902ad9f6c02e59c896207c050261",
+    "outputs/forecast_transfer/jumps/response.parquet": "edb9903cb013a2f57dab4657471770c01cd043dd7c5887d76689e9764753a2e0",
+    "outputs/forecast_transfer/jumps/stocks/t1_etf.parquet": "b04d3d56df46908f14aea2e447fcf9619070e986c40b55ac1ced0c4e4c5f5d10",
+    "outputs/forecast_transfer/jumps/stocks/t1_loo.parquet": "7e88840208facd4b7a9030db623ea115f16dab9732188438924e158e8431c925",
+    "outputs/forecast_transfer/jumps/stocks/t2_etf.parquet": "4453543fc8be0062d71dcf3f11a0a7583c07f509d33a53849f44ef06a8df8acd",
+    "outputs/forecast_transfer/jumps/stocks/t2_loo.parquet": "1b655ccb7bfc19571b89f9d2d76bb260061030e55fa0e1b1be38fd2857eea496",
+    "outputs/forecast_transfer/protected/t1_etf.parquet": "084477f3139949b3e7c00553cf8261e34dde98870c81b4a7a60226779b83c80d",
+    "outputs/forecast_transfer/protected/t1_loo.parquet": "5a4e5ca5deaaed243d14c647bf7b042162afceed05b45f2206dd62bba5ffd343",
+    "outputs/forecast_transfer/protected/t2_etf.parquet": "ebb61897f80dcfb5e521fce2ee70780691a766aca3d7fde631e1a8270a623d98",
+    "outputs/forecast_transfer/protected/t2_loo.parquet": "6ac74cf49df0861594320e5fb5732d8545c6dc10c779bdfa0226bcfff3fe0f63"
+  }
+}

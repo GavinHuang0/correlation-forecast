@@ -1,0 +1,50 @@
+{
+  "bar_starts_et": [
+    "08:00:00",
+    "08:15:00",
+    "08:30:00"
+  ],
+  "earliest": "2022-11-01",
+  "files_sha256": {
+    "config/price_universe.json": "05c0ed6b3cdab421f103f6846f1bb9706c33007e8c23799fd6e28bb2c6a85d46",
+    "data/prices/alpaca/calendar/2016-01-01_2026-06-30.json": "941056352b9ef21db689ea91787e6903f2ebb65017301ddfa1f518c6887c42e0",
+    "outputs/forecast_transfer/components/history.parquet": "7f7cbcf85fecae35345a45938c53dba9dafa4070917f36742dc3fca3a5306bed",
+    "outputs/forecast_transfer/jumps/response.parquet": "edb9903cb013a2f57dab4657471770c01cd043dd7c5887d76689e9764753a2e0"
+  },
+  "input_digests": {
+    "premarket": "66aac2bc9c921d18a277464bc84219222fab20bdab93c4c275073331b67e27c2",
+    "spy_regular": "4cd1285a44c4475c89b941e1d43eb761f2257ab7e7a2dbc9beab642f97ce4df1"
+  },
+  "latest": "2026-06-30",
+  "latest_close_et": "08:45",
+  "missing": {
+    "abs_overnight": 0,
+    "forecast_date": 0,
+    "pre_abs_spy": 0,
+    "pre_align": 0,
+    "pre_breadth": 0,
+    "pre_dispersion": 0,
+    "pre_down": 0,
+    "pre_n": 0,
+    "pre_sector_n": 0,
+    "pre_sectors": 1,
+    "pre_size": 0,
+    "pre_spy": 0,
+    "resp_abs_spy": 0,
+    "resp_align": 0,
+    "resp_breadth": 0,
+    "resp_dispersion": 0,
+    "resp_down": 0,
+    "resp_minus_pre": 0,
+    "resp_n": 0,
+    "resp_sector_n": 0,
+    "resp_sectors": 2,
+    "resp_size": 0,
+    "resp_spy": 0,
+    "spy_overnight": 0
+  },
+  "origins": 917,
+  "premarket_days": 917,
+  "prior_regular_through": "2026-06-29",
+  "prior_spy_files": 5
+}

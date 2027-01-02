@@ -1,0 +1,24 @@
+{
+  "files": {
+    "data/external/official-quant/macro_release_calendar.csv": "588e3dda63b6996a73dc2cd5091a105954b864c166bd8def37378ac5c97b9c64",
+    "experiments/forecast_transfer/macro/calendar/consensus.csv": "fcef55c29474903932192236d978a7f119353ccc0cfb0bdd1b2fa569de1302f5",
+    "experiments/forecast_transfer/macro/calendar/coverage.csv": "fca614ffe82c02764bffb6658be04954f0fafa8b5912d0b6f050d7fce01afbac",
+    "experiments/forecast_transfer/macro/calendar/forex.csv": "62e83971aaf03c22a31ca176eccd03167a35151c20b26a936c7821143c6b7e36",
+    "experiments/forecast_transfer/macro/calendar/investing.csv": "18eff18a0b25a4b2170e85212f89a9685b785d2bace8da419c95c7231630813c",
+    "experiments/forecast_transfer/macro/calendar/unsurveyed.csv": "962baf6267d9477134066a7146e81469131d231db2bf572926d8613da7a8651e",
+    "outputs/forecast_transfer/macro/calendar/raw/forex.zip": "a67d6bc93c5f6df5870164ec35ce384e4518a9a25ac3ac790feb47e48db1cd9b",
+    "outputs/forecast_transfer/macro/calendar/raw/investing.csv": "b81c0371c79457e0f24e4dc52b7fd3362ca1579693a3c287c50fed4da197af5d"
+  },
+  "sources": {
+    "forex": [
+      "forex.zip",
+      "https://www.kaggle.com/api/v1/datasets/download/seyyedalimajedi/forexfactory-news-csv?datasetVersionNumber=1",
+      "a67d6bc93c5f6df5870164ec35ce384e4518a9a25ac3ac790feb47e48db1cd9b"
+    ],
+    "investing": [
+      "investing.csv",
+      "https://huggingface.co/datasets/thomas819/eurusd-dax-calendar-data/resolve/bd0d806d09be1380fbac69cbbf3dac6119745168/calendar.csv",
+      "b81c0371c79457e0f24e4dc52b7fd3362ca1579693a3c287c50fed4da197af5d"
+    ]
+  }
+}

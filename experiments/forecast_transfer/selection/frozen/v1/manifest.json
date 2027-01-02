@@ -1,0 +1,77 @@
+{
+  "as_of": "09:00 America/New_York",
+  "first_forecast": "2024-07-01",
+  "key": [
+    "target",
+    "fold",
+    "forecast_date",
+    "sector",
+    "stock"
+  ],
+  "last_outcome": "2026-06-30",
+  "news_features": false,
+  "plan_digest": "c93ba69523f15f4b15c06d2902bf8745dbfe16041b8a64596bd8f0348531e3f1",
+  "prediction_scale": "Fisher z, arithmetic means before inverse transform",
+  "scope": "Retrospective news benchmark on 30 stocks. No registry change.",
+  "targets": {
+    "t1_etf": {
+      "dates": 501,
+      "equal_weight_components": [
+        "combined",
+        "path_quarter",
+        "hy_refit252"
+      ],
+      "file": "outputs/forecast_transfer/selection/frozen/v1/t1_etf.csv",
+      "model": "mix_three",
+      "previous_2c": "combined",
+      "protected": 1569,
+      "rows": 15030,
+      "sessions": 1,
+      "sha256": "ac5e5cc844909fcd30ba173d490e986ea29572d5f45c7583502ea11865c5471f"
+    },
+    "t1_loo": {
+      "dates": 501,
+      "equal_weight_components": [
+        "hy_path252"
+      ],
+      "file": "outputs/forecast_transfer/selection/frozen/v1/t1_loo.csv",
+      "model": "hy_path252",
+      "previous_2c": "combined",
+      "protected": 1569,
+      "rows": 15030,
+      "sessions": 1,
+      "sha256": "03c2c4d0b50234232c12752ea654e4616425e21a0a71f8bd5995e2b4e9e05fad"
+    },
+    "t2_etf": {
+      "dates": 485,
+      "equal_weight_components": [
+        "prior_only",
+        "path_quarter",
+        "hy_refit252",
+        "hy_refit63"
+      ],
+      "file": "outputs/forecast_transfer/selection/frozen/v1/t2_etf.csv",
+      "model": "mix_four",
+      "previous_2c": "prior_only",
+      "protected": 2803,
+      "rows": 14550,
+      "sessions": 5,
+      "sha256": "555fd502bf398a0752aa76a92bc2f2366b730aaee5f36a02974f27a23fde73ab"
+    },
+    "t2_loo": {
+      "dates": 485,
+      "equal_weight_components": [
+        "hy_path252"
+      ],
+      "file": "outputs/forecast_transfer/selection/frozen/v1/t2_loo.csv",
+      "model": "hy_path252",
+      "previous_2c": "prior_only",
+      "protected": 2803,
+      "rows": 14550,
+      "sessions": 5,
+      "sha256": "73e18d09b3d6593c8971f5cce0cc0181f5f90cfc8edec6d545185db6cde6be3f"
+    }
+  },
+  "timing": "Some legacy prices through 09:00. Overnight increments through 08:45. Live latency unverified.",
+  "version": "v1"
+}

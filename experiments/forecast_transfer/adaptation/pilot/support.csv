@@ -1,0 +1,17 @@
+block,sector,target,possible,observed,training,dates,first,last
+prior,Financials,t1_etf,1512,1512,1386,231,2015-02-03,2015-12-31
+prior,Industrials,t1_etf,1512,1512,1386,231,2015-02-03,2015-12-31
+crisis,Financials,t1_etf,636,636,510,85,2008-09-02,2008-12-31
+crisis,Industrials,t1_etf,636,636,510,85,2008-09-02,2008-12-31
+prior,Financials,t1_loo,1512,1512,1386,231,2015-02-03,2015-12-31
+prior,Industrials,t1_loo,1512,1512,1386,231,2015-02-03,2015-12-31
+crisis,Financials,t1_loo,636,636,510,85,2008-09-02,2008-12-31
+crisis,Industrials,t1_loo,636,636,510,85,2008-09-02,2008-12-31
+prior,Financials,t2_etf,1512,1488,1362,227,2015-02-03,2015-12-31
+prior,Industrials,t2_etf,1512,1488,1362,227,2015-02-03,2015-12-31
+crisis,Financials,t2_etf,636,612,486,81,2008-09-02,2008-12-31
+crisis,Industrials,t2_etf,636,612,486,81,2008-09-02,2008-12-31
+prior,Financials,t2_loo,1512,1488,1362,227,2015-02-03,2015-12-31
+prior,Industrials,t2_loo,1512,1488,1362,227,2015-02-03,2015-12-31
+crisis,Financials,t2_loo,636,612,486,81,2008-09-02,2008-12-31
+crisis,Industrials,t2_loo,636,612,486,81,2008-09-02,2008-12-31

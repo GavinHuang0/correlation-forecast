@@ -1,0 +1,62 @@
+{
+  "hashes": 375,
+  "original": 58500,
+  "scores": 1740,
+  "supplemental": 108,
+  "targets": {
+    "t1_etf": {
+      "additions": {
+        "all": 20280,
+        "four": 17928,
+        "short": 6048,
+        "warm": 12012
+      },
+      "base_rows": 44058,
+      "checks": 288,
+      "fit_records": 630,
+      "forecasts": 15030,
+      "protected": 1569
+    },
+    "t1_loo": {
+      "additions": {
+        "all": 20280,
+        "four": 17928,
+        "plus": 22068,
+        "short": 6048,
+        "warm": 12012
+      },
+      "base_rows": 44058,
+      "checks": 348,
+      "fit_records": 756,
+      "forecasts": 15030,
+      "protected": 1569
+    },
+    "t2_etf": {
+      "additions": {
+        "all": 20208,
+        "four": 17856,
+        "short": 6048,
+        "warm": 11964
+      },
+      "base_rows": 42030,
+      "checks": 504,
+      "fit_records": 1020,
+      "forecasts": 14550,
+      "protected": 2803
+    },
+    "t2_loo": {
+      "additions": {
+        "all": 20208,
+        "four": 17856,
+        "plus": 21636,
+        "short": 6048,
+        "warm": 11964
+      },
+      "base_rows": 42030,
+      "checks": 600,
+      "fit_records": 1224,
+      "forecasts": 14550,
+      "protected": 2803
+    }
+  }
+}

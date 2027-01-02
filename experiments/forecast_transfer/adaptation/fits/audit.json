@@ -1,0 +1,34 @@
+{
+  "files": {
+    "config/quant_training_protocol_v2.json": "fa0ab9ca6992f480d7e8c000644cc95c12cfabbc1c4d98bed90e381e5ec39014",
+    "data/features/quant/training_v2/modeling_panel.parquet": "e1fa58f54633a5fdff65ccd16a27f738b3b79451b35cf9cd66f4d0aeb898dc11",
+    "experiments/forecast_transfer/adaptation/fits/t1_etf.csv": "4b36bb30c82800dfb5a8ec201a13383e61f2e8c730af2b1a962fe481b65746cc",
+    "experiments/forecast_transfer/adaptation/fits/t1_loo.csv": "b95bb4ddcc1e5075e6c0cbcbcdbdfa94504123581e6183e61281160c87cfdbca",
+    "experiments/forecast_transfer/adaptation/fits/t2_etf.csv": "ea68338e80c9e9bf85958b7144bae395f949c6551482064bf20002edf84b2efa",
+    "experiments/forecast_transfer/adaptation/fits/t2_loo.csv": "b17a4798312b7b83431d5c4ed0703b929f05b374cf79ab09740a114d7c576039",
+    "outputs/forecast_transfer/adaptation/base/t1_etf.parquet": "507a00b382363836af345a29830e93f0d70bbeea9e1910472dd2243ab2da735b",
+    "outputs/forecast_transfer/adaptation/base/t1_loo.parquet": "885fb5ecda28de6ebf11994fd65fa7864b79db0aa4a31d40ee5d6eb075da2276",
+    "outputs/forecast_transfer/adaptation/base/t2_etf.parquet": "dfcbd769ccf54112c352700f358f69dc1832cca00fd53e622cde9f06010dce49",
+    "outputs/forecast_transfer/adaptation/base/t2_loo.parquet": "b6e75ed63e29d232ebc67afcd358894fa894f264521ce2e8ab393d3ceec6638f",
+    "outputs/forecast_transfer/history.parquet": "a5816177217f0a3b92078cec2bbee5e0564e67cb081109fe9de1c70c034f3305",
+    "outputs/forecast_transfer/learning/native/t1_etf.parquet": "b6432efbaad0f5f03fff34cf085ad306dca3bbb21203e59fd3fee687640917aa",
+    "outputs/forecast_transfer/learning/native/t1_loo.parquet": "fb3398b74ee72202d96a393daabceaa425f78cf9fe3101411ae0488fb8bf727c",
+    "outputs/forecast_transfer/learning/native/t2_etf.parquet": "7ad48773fa94568ce4c5dfadcd5ad42e3aea941663241f18cc5b2b3c69391a9f",
+    "outputs/forecast_transfer/learning/native/t2_loo.parquet": "cdbbda9399085b269202198381f43caf1517eb837410034e7d56a804d296b6d2"
+  },
+  "models": [
+    "full",
+    "roll3",
+    "roll5",
+    "h126",
+    "h252",
+    "h504",
+    "h1008",
+    "floor",
+    "mix",
+    "stress",
+    "match",
+    "smooth",
+    "joint"
+  ]
+}

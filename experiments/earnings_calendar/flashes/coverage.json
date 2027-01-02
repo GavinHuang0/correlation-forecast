@@ -1,0 +1,21 @@
+{
+  "all_reference_reports": 1260,
+  "covered_report_windows": 17,
+  "earliest_supported_newsflash_per_report": 14,
+  "feed_names": [
+    "fiscal.ai"
+  ],
+  "flash_session_agreements": 14,
+  "minute_source_counts": {
+    "issuer": 63,
+    "wire": 9
+  },
+  "no_feed_before_first_available_day": 1243,
+  "primary_source_minutes": 72,
+  "primary_source_session_discrepancies": [
+    {
+      "reported_date": "2024-04-26",
+      "stock": "XOM"
+    }
+  ]
+}

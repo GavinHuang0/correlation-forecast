@@ -1,0 +1,6 @@
+target,fold,rule,train_rows,test_rows,last_train_label,first_forecast
+t2_loo,fold_09,anchor_joint,7800,3600,2023-12-29,2024-01-02
+t2_loo,fold_10,anchor_joint,11400,3720,2024-06-28,2024-07-01
+t2_loo,fold_11,anchor_joint,15120,3540,2024-12-31,2025-01-02
+t2_loo,fold_12,anchor_joint,18660,3720,2025-06-30,2025-07-01
+t2_loo,fold_13,anchor_joint,22380,3570,2025-12-31,2026-01-02

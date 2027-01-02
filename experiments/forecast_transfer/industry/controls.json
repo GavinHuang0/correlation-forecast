@@ -1,0 +1,14 @@
+{
+  "outputs/forecast_transfer/industry/controls/t1_etf.parquet": "fdaaf8f8d373f9934ff7c313a7b217038ed7bdff348a19afe36f2ffc448c7b09",
+  "outputs/forecast_transfer/industry/controls/t1_loo.parquet": "f0cea51bcbf7ad493f57d9d23c6e1393c5dee941eb31ca49fd58a5f87e56a811",
+  "outputs/forecast_transfer/industry/controls/t2_etf.parquet": "ca8298f452c5bb3eb7668be7650502a56e28632e4280588da208cbd1191a26a9",
+  "outputs/forecast_transfer/industry/controls/t2_loo.parquet": "f58ad9c161b364d5ebb2f0cfe0bff5c5ae5200c0d25435b3459f2ebe5a10a58d",
+  "outputs/forecast_transfer/industry/placebo/t1_etf.parquet": "6dad5df94963d19c0697dd6b5a66b31df5c0bd65576b3044fc8220e2c615f77b",
+  "outputs/forecast_transfer/industry/placebo/t1_loo.parquet": "310cdf909867bb21d4734b6a04966de2cc50cc0ea334127d01cddbc72e13ca18",
+  "outputs/forecast_transfer/industry/placebo/t2_etf.parquet": "4fab61084fcf89f763a7f7ac852279dcb0466ea0ddbc040968a797c8452c164e",
+  "outputs/forecast_transfer/industry/placebo/t2_loo.parquet": "46502f62e7e8918705e759509510c2b96d50172e7b6739577e78f3eae0ce65e6",
+  "outputs/forecast_transfer/industry/t1_etf.parquet": "d50d7244db05d604b032cc1e14892393586b2dda07a1634a48d11628cfcdb5cc",
+  "outputs/forecast_transfer/industry/t1_loo.parquet": "9332f141471b99167bc6685a8ed3f8883dbe4f16c27674bbea55fb7c77fd476b",
+  "outputs/forecast_transfer/industry/t2_etf.parquet": "0fecbca08c5d02952c848028222f36c887a620949b225e1cb556b4c425e4466a",
+  "outputs/forecast_transfer/industry/t2_loo.parquet": "8d9924ef74dce3f5616530e78e3f5d7249183b7abe8aee80187cbb85b27a2b49"
+}

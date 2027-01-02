@@ -1,0 +1,134 @@
+{
+  "files": {
+    "experiments/forecast_transfer/selection/PLAN.md": "c93ba69523f15f4b15c06d2902bf8745dbfe16041b8a64596bd8f0348531e3f1",
+    "experiments/forecast_transfer/selection/weights.csv": "9310b498fa6a8d38c21c83b1c09a723ace011455f7af5a5d17fe977c635c06aa",
+    "outputs/forecast_transfer/adaptation/final/t1_etf.parquet": "0e6921c7d4835f00493c69e3df0b95c90dba32ee47037f66978333c02cb00949",
+    "outputs/forecast_transfer/adaptation/final/t1_loo.parquet": "2493de8ee564cc9e218c55c8fc0a8e70c3358ecd1273b1864dcd34a151b6c80f",
+    "outputs/forecast_transfer/adaptation/final/t2_etf.parquet": "ad4c7f863148e3679464e49cc9c2d2efa098926811a183f37908cf80c6ff2d5a",
+    "outputs/forecast_transfer/adaptation/final/t2_loo.parquet": "f633b0ee75755e16129241f149835d9f56f9b9123c4671fb867c807c986831d7",
+    "outputs/forecast_transfer/industry/t1_etf.parquet": "d50d7244db05d604b032cc1e14892393586b2dda07a1634a48d11628cfcdb5cc",
+    "outputs/forecast_transfer/industry/t1_loo.parquet": "9332f141471b99167bc6685a8ed3f8883dbe4f16c27674bbea55fb7c77fd476b",
+    "outputs/forecast_transfer/industry/t2_etf.parquet": "0fecbca08c5d02952c848028222f36c887a620949b225e1cb556b4c425e4466a",
+    "outputs/forecast_transfer/industry/t2_loo.parquet": "8d9924ef74dce3f5616530e78e3f5d7249183b7abe8aee80187cbb85b27a2b49",
+    "outputs/forecast_transfer/macro/enhanced/daily.parquet": "da6923c3f487e27bb3043b9e3684abc5d0c1c36b78d2670ff97cc6d09197e11d",
+    "outputs/forecast_transfer/macro/enhanced/t1_etf.parquet": "22ba69a291247b748e9bf1dc594230cacd907b36f27f05a6ff328f9bf2b7a7af",
+    "outputs/forecast_transfer/macro/enhanced/t1_loo.parquet": "f81568726b8007d916f7e4f7fb69772d9a5bf5f2f68fff02314c5ccd6ff87332",
+    "outputs/forecast_transfer/macro/enhanced/t2_etf.parquet": "7628bc6a41e88216ec3390b360bb2f0c41579a398c91e087343edb9ea3be91d2",
+    "outputs/forecast_transfer/macro/enhanced/t2_loo.parquet": "79029d2b85b35e055b3b9f6183b3801a87a7015e8d64508221c068f81ee9f3da",
+    "outputs/forecast_transfer/selection/hybrid/t1_etf.parquet": "0776d6cdbcfcfc9ce00c64017482d15fee7ed7e67e0455b4fcae99a247ade82b",
+    "outputs/forecast_transfer/selection/hybrid/t1_loo.parquet": "a3ade32b60617711a19fd15947672e9e2c002b08ce34b49d9d4672c886ed389a",
+    "outputs/forecast_transfer/selection/hybrid/t2_etf.parquet": "4f642bda0cd0b0bd9ae4ec1bf46fe74f00fd7627b5cd35de34e47976508d2d6b",
+    "outputs/forecast_transfer/selection/hybrid/t2_loo.parquet": "181b14700b357ae141f18607e0f9db4db4eb7c95317a26cc760ae15eae6df54d",
+    "outputs/forecast_transfer/selection/panel/t1_etf.parquet": "de44ff7093431be7ffdc5174a6f1286554abc7e38dce46ecdd7d2ee6d80d851f",
+    "outputs/forecast_transfer/selection/panel/t1_loo.parquet": "5e52fd65b9e61747a20840ee6e4f09d6a8da735cb7465ab99fa8c9b4381202b8",
+    "outputs/forecast_transfer/selection/panel/t2_etf.parquet": "5da98b47b408c55b5b4fd95909c0c1e907872f2b703c8cd243bbd9540739faf3",
+    "outputs/forecast_transfer/selection/panel/t2_loo.parquet": "369c87a9c40dd352b05284c825b4d38ad627b46482ad2b42b20a5153e5cb2afe",
+    "outputs/forecast_transfer/shocks/adjust/t1_etf.parquet": "cee32db0f647a7c942d65e09a62920e01051c008e81b664c125cd33111f29206",
+    "outputs/forecast_transfer/shocks/adjust/t1_loo.parquet": "f1b920507078f19f4357e0bf0698bf20834925ec17a4ad98920edde9c19ee341",
+    "outputs/forecast_transfer/shocks/adjust/t2_etf.parquet": "b0f9645ab7714fc5020c51d783e1a970001fa9879476a6e2f12a55c457f4787d",
+    "outputs/forecast_transfer/shocks/adjust/t2_loo.parquet": "e2cf97e6826cc3dbdda02bf6e27b468a8afcaa8200df516a857810b4cd538a8f",
+    "outputs/forecast_transfer/shocks/blend/t1_etf.parquet": "15a14a75d9b3ee9e10f2efd01f63071a589e696a27cd1ba35873ffc78e2eeb5a",
+    "outputs/forecast_transfer/shocks/blend/t1_loo.parquet": "20e0a45c11a04bf54784f89b961d58333c15d5c0a596a7b9e3b71ccc85250b27",
+    "outputs/forecast_transfer/shocks/blend/t2_etf.parquet": "eda88b0586e1a61a2348e451d1bf22ab9a3cd9f37c98488a9ee1ceb3ed232f8b",
+    "outputs/forecast_transfer/shocks/blend/t2_loo.parquet": "b2b701a77f963774489ae8296267adc8c7ddc82de21a69af077defd83a9d1dd7",
+    "outputs/forecast_transfer/shocks/checks/t1_etf.parquet": "a58476f102b1db9158783ee0822b5514aa88c806d16ba07ddc95a3b28447a1e5",
+    "outputs/forecast_transfer/shocks/checks/t1_loo.parquet": "263eab9ba77ffbbf33846593392545a1ac6b3eab457b04afc182e66e367c1111",
+    "outputs/forecast_transfer/shocks/checks/t2_etf.parquet": "5ace4e80ad4d6fc4ba19136052866cd4e47c15b8be0bcddc25e4af0be1ebf4b1",
+    "outputs/forecast_transfer/shocks/checks/t2_loo.parquet": "131ffbe85fafdea163fbeb59b167e5ebcce866ab06683ff34205b586457d89e5"
+  },
+  "menu": [
+    "current",
+    "path_quarter",
+    "hy_refit252",
+    "hy_refit63"
+  ],
+  "mixtures": {
+    "mix_252": [
+      "current",
+      "hy_refit252"
+    ],
+    "mix_63": [
+      "current",
+      "hy_refit63"
+    ],
+    "mix_four": [
+      "current",
+      "path_quarter",
+      "hy_refit252",
+      "hy_refit63"
+    ],
+    "mix_history": [
+      "prior_only",
+      "fixed25"
+    ],
+    "mix_split": [
+      "current",
+      "hy_refitsplit"
+    ],
+    "mix_three": [
+      "current",
+      "path_quarter",
+      "hy_refit252"
+    ]
+  },
+  "models": {
+    "4A": [
+      "pooled",
+      "match_online63",
+      "match_online252",
+      "smooth_online252",
+      "smooth",
+      "online63",
+      "joint_split",
+      "match",
+      "smooth_online63",
+      "online252",
+      "combined",
+      "path_local",
+      "both",
+      "prior_only",
+      "fixed25",
+      "fixed50",
+      "guarded_long"
+    ],
+    "4B_adaptive": [
+      "past_best",
+      "past_weights"
+    ],
+    "4B_fixed": [
+      "path_lag",
+      "path_quarter",
+      "mix_history",
+      "mix_63",
+      "mix_252",
+      "mix_split",
+      "mix_three",
+      "mix_four"
+    ],
+    "4B_hybrid": [
+      "hy_fixed63",
+      "hy_fixed252",
+      "hy_fixedsplit",
+      "hy_fixedsmooth",
+      "hy_refit63",
+      "hy_refit252",
+      "hy_refitsplit",
+      "hy_refitsmooth",
+      "hy_path252"
+    ],
+    "4B_macro": [
+      "ppi",
+      "report_prices",
+      "report_both",
+      "mix_ppi",
+      "mix_prices",
+      "mix_both"
+    ]
+  },
+  "reference": {
+    "t1_etf": "combined",
+    "t1_loo": "combined",
+    "t2_etf": "prior_only",
+    "t2_loo": "prior_only"
+  }
+}

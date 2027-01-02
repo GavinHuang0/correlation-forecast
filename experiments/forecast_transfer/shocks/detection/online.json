@@ -1,0 +1,13 @@
+{
+  "files": {
+    "experiments/forecast_transfer/shocks/detection/online.csv": "a3a7c90be3116bcbc09f9b653b341db91d115e3ad4d86ee3d0e7b45a33fe9609",
+    "outputs/forecast_transfer/shocks/detection/full1.parquet": "df16672f4b73c60e6e2475e84e17513e13fc02859fc179b44fecc97f16d02f4f",
+    "outputs/forecast_transfer/shocks/detection/full5.parquet": "5fb7841f60c279549aed9752d51f8ee85515e927374e11e816d1c51b5b6df72f",
+    "outputs/forecast_transfer/shocks/detection/history.parquet": "e39c0cdb119f98d3ebb1d9b9a57ab2bc14da6c5459165efe70581b013c15aded",
+    "outputs/forecast_transfer/shocks/detection/labels1.parquet": "01a5476cea76e2a4ad2a744966b001453f09f7614c9560c1bbdc3c22f62e44e1",
+    "outputs/forecast_transfer/shocks/detection/labels5.parquet": "a214a70c25e8a411f906f1a39eb01302c6a60c77c0494614fd4c6395f171df33",
+    "outputs/forecast_transfer/shocks/detection/online1.parquet": "51da431aa2ff1d15cdbcc0cc5e199fc8ba44ab37d515b98a4f4d74c088d389c3",
+    "outputs/forecast_transfer/shocks/detection/online5.parquet": "40ebc0b39eee2ef4cd76969efeccb683b4f14ee7b9732107ba7ea54a01548a2b",
+    "outputs/forecast_transfer/shocks/features/market.parquet": "35168307accc921894ca66cd3c0c9d30fc49e26dd897dc4b194c34c7809b90bc"
+  }
+}

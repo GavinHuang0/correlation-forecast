@@ -1,0 +1,38 @@
+{
+  "files": {
+    "experiments/forecast_transfer/shocks/detection/fits.csv": "87322b6aed9cf0565addeac93edeeb91c423d9b48e3321fe3b6ffc9ee938cec3",
+    "outputs/forecast_transfer/extension/final/t1_etf.parquet": "142007be4b430a7c5ae8f950d01c1599ea6a085ce16ef172af818ff8b808b7fb",
+    "outputs/forecast_transfer/extension/final/t2_etf.parquet": "9bda689539b8ebb4e0d405ca9e2b9d3ee9f699775315eaf793b566e71fb3d4ba",
+    "outputs/forecast_transfer/jumps/alarms1.parquet": "64c829bb897bfa4173c97ac3e4b6e59ae56e123d0c42008ffb64d31c134f4a6d",
+    "outputs/forecast_transfer/jumps/alarms5.parquet": "84c779f0b2c9817145f812d2f422fd61d268cfc995de1883c8d1e0fd9bca473d",
+    "outputs/forecast_transfer/shocks/detection/full1.parquet": "df16672f4b73c60e6e2475e84e17513e13fc02859fc179b44fecc97f16d02f4f",
+    "outputs/forecast_transfer/shocks/detection/full5.parquet": "5fb7841f60c279549aed9752d51f8ee85515e927374e11e816d1c51b5b6df72f",
+    "outputs/forecast_transfer/shocks/detection/h1.parquet": "07a00b8fc6632cc5734dbaf2ceac6459c95815125a38ce5d7890580309b5ad44",
+    "outputs/forecast_transfer/shocks/detection/h5.parquet": "c71aceeef6171e7be21c6d552f2bc35ae1e096bb0d3fdc5549db8bad5ae66255",
+    "outputs/forecast_transfer/shocks/detection/history.parquet": "e39c0cdb119f98d3ebb1d9b9a57ab2bc14da6c5459165efe70581b013c15aded",
+    "outputs/forecast_transfer/shocks/detection/labels1.parquet": "01a5476cea76e2a4ad2a744966b001453f09f7614c9560c1bbdc3c22f62e44e1",
+    "outputs/forecast_transfer/shocks/detection/labels5.parquet": "a214a70c25e8a411f906f1a39eb01302c6a60c77c0494614fd4c6395f171df33",
+    "outputs/forecast_transfer/shocks/features/market.parquet": "35168307accc921894ca66cd3c0c9d30fc49e26dd897dc4b194c34c7809b90bc"
+  },
+  "night": [
+    "m_abs",
+    "m_down",
+    "m_resp_abs",
+    "m_path",
+    "m_breadth",
+    "m_common",
+    "m_disp",
+    "m_fund_disp",
+    "m_align"
+  ],
+  "price": [
+    "prior5",
+    "prior21",
+    "prior1",
+    "market_move",
+    "market_abs",
+    "relative_vol",
+    "vix",
+    "vix_change"
+  ]
+}

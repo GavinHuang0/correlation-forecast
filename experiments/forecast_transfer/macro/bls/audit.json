@@ -1,0 +1,24 @@
+{
+  "checks": {
+    "household_table": 53,
+    "payroll_table": 53,
+    "repeat_table_1_FD49104": 53,
+    "summary": 157
+  },
+  "counts": {
+    "core_cpi": 52,
+    "core_ppi": 53,
+    "cpi": 52,
+    "nfp": 53,
+    "ppi": 53,
+    "unemployment": 53
+  },
+  "files": {
+    "data/external/official-quant/macro_release_calendar.csv": "588e3dda63b6996a73dc2cd5091a105954b864c166bd8def37378ac5c97b9c64",
+    "experiments/forecast_transfer/macro/bls/annual.csv": "cb3ce2e560f6ea6c15ba8bc55a56198431d79cd7a38259ce50aa0d8462ba15cb",
+    "experiments/forecast_transfer/macro/bls/prints.csv": "027e51c8985065c57b40227abcd4515371e8a701da716612e4505467761df83c",
+    "experiments/forecast_transfer/macro/bls/releases.csv": "b83283ba8f40dcea216a102911285cc3379fd3c8c7ff4e0049b00d0c53deaf73",
+    "experiments/forecast_transfer/macro/bls/validation.csv": "98eeeee72142106ca73b8b7ca4f1a4278019e1874c1e8bc14b0b54b3226914b9"
+  },
+  "releases": 159
+}

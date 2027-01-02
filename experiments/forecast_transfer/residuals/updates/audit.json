@@ -1,0 +1,32 @@
+{
+  "baselines": {
+    "t1_etf": "extended_recent126",
+    "t1_loo": "anchor_joint",
+    "t2_etf": "extended_both_recent",
+    "t2_loo": "anchor_joint"
+  },
+  "burn_in": 63,
+  "calendar_sha256": "941056352b9ef21db689ea91787e6903f2ebb65017301ddfa1f518c6887c42e0",
+  "control_delay": 20,
+  "half_lives": [
+    63,
+    21
+  ],
+  "input_sha256": {
+    "outputs/forecast_transfer/protected/t1_etf.parquet": "084477f3139949b3e7c00553cf8261e34dde98870c81b4a7a60226779b83c80d",
+    "outputs/forecast_transfer/protected/t1_loo.parquet": "5a4e5ca5deaaed243d14c647bf7b042162afceed05b45f2206dd62bba5ffd343",
+    "outputs/forecast_transfer/protected/t2_etf.parquet": "ebb61897f80dcfb5e521fce2ee70780691a766aca3d7fde631e1a8270a623d98",
+    "outputs/forecast_transfer/protected/t2_loo.parquet": "6ac74cf49df0861594320e5fb5732d8545c6dc10c779bdfa0226bcfff3fe0f63"
+  },
+  "output_sha256": {
+    "outputs/forecast_transfer/residuals/updates/t1_etf.parquet": "208d50332da812f706512da025fa717a99ea2702c34c5d1dd6a672947e1e829d",
+    "outputs/forecast_transfer/residuals/updates/t1_loo.parquet": "a7bcc04fa7354e91feb4170a520f4b0343ae8b2519927083ade83346b64b5675",
+    "outputs/forecast_transfer/residuals/updates/t2_etf.parquet": "a840f7f0d7aed462733192e43ac40cbb8eb1ada3f4749924e34079d0b7b10502",
+    "outputs/forecast_transfer/residuals/updates/t2_loo.parquet": "669e4fb1e5bced57dd49a6633baf942700a9a1ae4802d07533cff88d6644328f"
+  },
+  "shrink": [
+    0.35,
+    0.25,
+    0.15
+  ]
+}

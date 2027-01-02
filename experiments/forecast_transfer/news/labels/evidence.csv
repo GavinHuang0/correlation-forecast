@@ -1,0 +1,13 @@
+split,field,rows,with_quote,exact,median_chars,mean_token_recall,recall_defined,zero_token_recall
+development,shock_scope,72,63,1,71.0000000000,0.4910150424,63,1
+development,event_family,72,71,5,73.0000000000,0.5561647211,71,1
+development,information_status,72,72,1,67.0000000000,0.4458934391,72,3
+development,directional_alignment,72,32,1,69.0000000000,0.3623701773,32,4
+evaluation,shock_scope,228,211,6,78.0000000000,0.4504198282,211,3
+evaluation,event_family,228,220,8,77.5000000000,0.5042165815,220,7
+evaluation,information_status,228,227,2,70.0000000000,0.4432363769,227,13
+evaluation,directional_alignment,228,117,4,78.0000000000,0.4136777738,117,5
+all,shock_scope,300,274,7,76.0000000000,0.4597537643,274,4
+all,event_family,300,291,13,77.0000000000,0.5168912135,291,8
+all,information_status,300,299,3,69.0000000000,0.4438762046,299,16
+all,directional_alignment,300,149,5,78.0000000000,0.4026586927,149,9

@@ -1,0 +1,14 @@
+{
+  "files": {
+    "experiments/forecast_transfer/adaptation/stress/ridge/coverage.csv": "df587be7f65fc07ab36c71ed8cb04dd59fc42498ab5ac31bdef3238be21ca446",
+    "experiments/forecast_transfer/adaptation/stress/ridge/episodes.csv": "4252b90f28a6512a65722a6c665be2c1c7c53a9240df5dde2a07c2b2c17d94a7",
+    "experiments/forecast_transfer/adaptation/stress/ridge/scores.csv": "f739c64fdd87b784ace26d3d12684fa67f66090182585d951f0dc3d0b357ebb9",
+    "experiments/forecast_transfer/adaptation/stress/ridge/segments.csv": "c4538b4915c926e64f8ae688062001cfabb46a5568b6714d3d0a9de1b8860536",
+    "outputs/forecast_transfer/adaptation/stress/market1.parquet": "6352cde7a0b228997b4f623cc65eddbaa8fcdb4c88c59b0687ea8fb80a24d5fa",
+    "outputs/forecast_transfer/adaptation/stress/market5.parquet": "9e58aff23e1e87c32df9666f930c327a62f7083e3e450914a4bab14993a6a13b",
+    "outputs/forecast_transfer/adaptation/stress/ridge/t1_etf.parquet": "e60f9ce52dd6e80e7145da03b0c8fd3c2a40ccbf5f0fdb83332ea25c5cf3c6e3",
+    "outputs/forecast_transfer/adaptation/stress/ridge/t1_loo.parquet": "27690b20525b94ba17f164d9d740ce673d1eae70fa76a2b8bc11c54bdab3328f",
+    "outputs/forecast_transfer/adaptation/stress/ridge/t2_etf.parquet": "5070a1e9020bf69385e1fc0a8ea8d3885e52983bb52fc4016b03fc0c71b28c91",
+    "outputs/forecast_transfer/adaptation/stress/ridge/t2_loo.parquet": "bde144c99e1208495d152a7588cb70b44cec892d8c40cd600b4f1d4b49a90e3b"
+  }
+}

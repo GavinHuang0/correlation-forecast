@@ -1,0 +1,9 @@
+{
+  "data/features/quant/training_v2/modeling_panel.parquet": "e1fa58f54633a5fdff65ccd16a27f738b3b79451b35cf9cd66f4d0aeb898dc11",
+  "outputs/earnings_calendar/peer_bias/core/predictions.parquet": "0453cbb3e4c553931c0a8b5e1c28be369165d0633417771cfef6e21f7912ffdd",
+  "outputs/forecast_transfer/components/history.parquet": "7f7cbcf85fecae35345a45938c53dba9dafa4070917f36742dc3fca3a5306bed",
+  "outputs/forecast_transfer/regimes/history.parquet": "bc7c1db0f4a2fb5063e51194820be6d97acfffaebf37e4c7f9a0938715dd2d7e",
+  "outputs/forecast_transfer/transfer/t1_etf.parquet": "fdb0ee2d8a7ff46e66ffe77d5ef2a89e5231b850e2d88a2e08c61468cc46bf93",
+  "outputs/forecast_transfer/transfer/t1_loo.parquet": "068869fe31b19dfddb52ca761a7cc5ff94aa3663ca84a370bf9a8fbfe5cb10ea",
+  "outputs/forecast_transfer/transfer/t2_etf.parquet": "4051b4ad0faf74232a0b54c3ff84db316f0f31d7648a5610967a0579e20801d7"
+}

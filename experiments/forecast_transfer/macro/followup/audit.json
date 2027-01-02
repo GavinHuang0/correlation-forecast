@@ -1,0 +1,21 @@
+{
+  "files": {
+    "experiments/forecast_transfer/macro/followup/fits.csv": "2cf9cf89a8574e7a713f85acc94d0ac1cc26d6af211b66426965a9c542345bb6",
+    "experiments/forecast_transfer/macro/followup/scores.csv": "18d472342ce8e153d4fefff69cec6d79410fd98cc95c9297babd814d6d3cf462",
+    "experiments/forecast_transfer/macro/inputs/fed.csv": "811b45f5f67a66a3514150d5a2ec7dbc18df685ce4025cf3ab01e06b50c8a1a6",
+    "experiments/forecast_transfer/macro/inputs/prints.csv": "b9c2a3f7fca13018ad64073bbac6546f6e342d1c359566b132fe8c8db94b38e2",
+    "experiments/forecast_transfer/macro/supplement/ledger.csv": "785ecaba1cbf4ce150bf63c84effe34bc692c26209d0bc7ca2fa73988aa03daf",
+    "outputs/forecast_transfer/macro/daily.parquet": "3738ad821c5e4bc09851cf0122ec4fa45dde73b4da710959ed033788025cc21e",
+    "outputs/forecast_transfer/macro/followup/t1_etf.parquet": "f481aea9f87c070d36652fb4cb9936e5883d24b8b51fd011da4d0e23bc6a8cf1",
+    "outputs/forecast_transfer/macro/followup/t1_loo.parquet": "61f7aaf95e1d7edf44adeb2114e58c5ed72de1f8c192b34db3ea4e6684fa7f4d",
+    "outputs/forecast_transfer/macro/followup/t2_etf.parquet": "61ab3f2ce1f5191bd1dd456ba9a270e8ad488c61153c298bde5d5e34d9b27fce",
+    "outputs/forecast_transfer/macro/followup/t2_loo.parquet": "6c7ab9a1a2776cab4bb6b27f44b2c54e2e77b193898e75bff2b2729a3e3b86e4",
+    "outputs/forecast_transfer/macro/inputs/forex.parquet": "93799d3416203b511aea2ae60e2490c1483e6ed339f9181abcb0bdc492e1a301",
+    "outputs/forecast_transfer/macro/inputs/investing.parquet": "90346a5b9aa8f8680adab672e204110a0b72bdac8b3af4b2ace6965b8734e4e8",
+    "outputs/forecast_transfer/macro/stock/t1_etf.parquet": "8e5bb934128424ad8514d72ef1e553a50988aa2584e3be46447b5b80d643cce6",
+    "outputs/forecast_transfer/macro/stock/t1_loo.parquet": "71f97ec5f33daec5d3f961678d3fdc62da0e0c916ceafdcccc41c926b37adebf",
+    "outputs/forecast_transfer/macro/stock/t2_etf.parquet": "ff901ef54b587f9ab3f29122a40db6a66e256f04b0a49993263b264df865bfad",
+    "outputs/forecast_transfer/macro/stock/t2_loo.parquet": "e28643cd1e276103958a00a2abfe94549cd41655cd446e375ae693a7b5032045",
+    "outputs/forecast_transfer/shocks/features/market.parquet": "35168307accc921894ca66cd3c0c9d30fc49e26dd897dc4b194c34c7809b90bc"
+  }
+}

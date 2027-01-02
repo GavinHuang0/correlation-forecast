@@ -1,0 +1,5 @@
+# Does the industry grouping itself matter?
+
+The first tests found small gains from mixing 25% of the local forecast into the pooled forecast on every target. One possible explanation is simply averaging two models trained on different samples. To test it, replace the five industry training groups with five mixed groups, still six companies each. Use three fixed seeds (101, 202 and 303) and distribute each industry across all groups. Keep ETF and LOO targets, forecast-time inputs and downstream industry controls unchanged. Tune blend weights or Lasso penalties on prior validation rows using the same procedure as the main separate fit. Retain the same protected forecasts.
+
+Compare both local-only fits and 25% blends against the true industry grouping. Report each seed and mean **loss** over seeds. Do not average the forecasts, which would give the mixed control extra ensembling. Retain the main estimates regardless of this check. Three deliberately mixed groupings are a diagnostic, not an exact randomization test.

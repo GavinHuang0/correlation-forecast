@@ -1,0 +1,5 @@
+target,fold,method,chosen,prior_rows,last_label,first_test
+t2_etf,fold_10,selected,regular_lasso_joint,3600,2024-06-28,2024-07-01
+t2_etf,fold_11,selected,brief_lasso_joint,7320,2024-12-31,2025-01-02
+t2_etf,fold_12,selected,brief_lasso_joint,10860,2025-06-30,2025-07-01
+t2_etf,fold_13,selected,brief_lasso_joint,14580,2025-12-31,2026-01-02

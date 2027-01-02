@@ -1,0 +1,16 @@
+{
+  "files": {
+    "outputs/forecast_transfer/expansion/final/t1_etf.parquet": "1c30bc76b6011906d6b81e5a1037fae0035428910cca4ab7abf65eacc727cf31",
+    "outputs/forecast_transfer/expansion/final/t1_loo.parquet": "193e7b1ab0c14b78d867375816b8c11368d32f3fc6da369fdf90bceb62ad3707",
+    "outputs/forecast_transfer/expansion/final/t2_etf.parquet": "ed9530bca962ee328f9c2f2fbf412dd4ae7b6c17089743c6ab87c09129790724",
+    "outputs/forecast_transfer/expansion/final/t2_loo.parquet": "83b6767446b32c4da761953153d536a42ce04e68869e25acba2a16b10820dccf",
+    "outputs/forecast_transfer/weighting/uniform/base/t1_etf.parquet": "9ec7a86fce15e0aa1f7de1982063526615f3b8e05d6f3f314cf4442f98309615",
+    "outputs/forecast_transfer/weighting/uniform/base/t1_loo.parquet": "fc489fcb33f49b7192b1c56f872eb5a47ce69b2cfb3a9c9a7b924ac8966d16cc",
+    "outputs/forecast_transfer/weighting/uniform/base/t2_etf.parquet": "5dc7d161131ae77e166b415be95f7fb02055d4643ed88574cd046017070d45ef",
+    "outputs/forecast_transfer/weighting/uniform/base/t2_loo.parquet": "64f232cca9edc895fca1fae4b8b098ce714cd75edf9b3f275f2f061f54ac60c0",
+    "outputs/forecast_transfer/weighting/uniform/final/t1_etf.parquet": "2d3da546907bb27c75abfff713a71afbce507dfb268cbfa4d84dc8b88026e5c3",
+    "outputs/forecast_transfer/weighting/uniform/final/t1_loo.parquet": "1e968a0bf988ce1e1e50d0bb87c2b44bf967a0bfdeaca005d7c2fd4e39777ff0",
+    "outputs/forecast_transfer/weighting/uniform/final/t2_etf.parquet": "30618ada74c80d5167ef5761d544c4f21dc35e39c31484de96715022991fb2b7",
+    "outputs/forecast_transfer/weighting/uniform/final/t2_loo.parquet": "06deb4d3030346f80cd385025c7c726fafda47683d463fbc9545152519c239cd"
+  }
+}

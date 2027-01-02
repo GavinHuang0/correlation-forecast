@@ -1,0 +1,5 @@
+fold,selection,earlier_rows,last_label,first_test
+fold_10,relative,3600,2024-06-28,2024-07-01
+fold_11,relative_common,7320,2024-12-31,2025-01-02
+fold_12,fisher_rth_joint,10860,2025-06-30,2025-07-01
+fold_13,fisher_rth_joint,14580,2025-12-31,2026-01-02

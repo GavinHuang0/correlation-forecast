@@ -1,0 +1,8 @@
+stock,notice_date,scheduled_date,release_session,source_url,kind,detail
+ABBV,2024-01-04,2024-02-02,pre-market,https://news.abbvie.com/2024-01-04-AbbVie-to-Host-Full-Year-and-Fourth-Quarter-2023-Earnings-Conference-Call,issuer,AbbVie scheduled Q4 and full-year 2023 results before the opening bell.
+ABBV,2024-04-04,2024-04-26,pre-market,https://news.abbvie.com/2024-04-04-AbbVie-to-Host-First-Quarter-2024-Earnings-Conference-Call,issuer,AbbVie scheduled Q1 2024 results before the opening bell.
+ABBV,2024-07-02,2024-07-25,pre-market,https://news.abbvie.com/2024-07-02-AbbVie-to-Host-Second-Quarter-2024-Earnings-Conference-Call,issuer,AbbVie scheduled Q2 2024 results before the opening bell.
+ABBV,2024-10-01,2024-10-30,pre-market,https://news.abbvie.com/2024-10-01-AbbVie-to-Host-Third-Quarter-2024-Earnings-Conference-Call,issuer,AbbVie scheduled Q3 2024 results before the opening bell.
+GILD,2024-04-08,2024-04-25,post-market,https://investors.gilead.com/news/news-details/2024/Gilead-Sciences-to-Release-First-Quarter-2024-Financial-Results-on-Thursday-April-25-2024/default.aspx,issuer,Gilead scheduled Q1 2024 results and guidance after the closing bell.
+GILD,2025-04-10,2025-04-24,post-market,https://investors.gilead.com/news/news-details/2025/Gilead-Sciences-to-Release-First-Quarter-2025-Financial-Results-on-Thursday-April-24-2025/default.aspx,issuer,Gilead scheduled Q1 2025 results and guidance after the closing bell.
+GILD,2025-10-09,2025-10-30,post-market,https://investors.gilead.com/news/news-details/2025/Gilead-Sciences-to-Release-Third-Quarter-2025-Financial-Results-on-Thursday-October-30-2025/default.aspx,issuer,Gilead scheduled Q3 2025 results and guidance after the closing bell.

@@ -1,0 +1,4 @@
+ticker,url,rows,status,regular_days,full_5m_days,full_15m_days
+IBM,https://www.alphavantage.co/query?function=TIME_SERIES_INTRADAY&symbol=IBM&interval=5min&month=2009-01&outputsize=full&apikey=demo,2088,ok,20,20,20
+JPM,https://www.alphavantage.co/query?function=TIME_SERIES_INTRADAY&symbol=JPM&interval=5min&month=2009-01&outputsize=full&apikey=demo,0,no data returned,,,
+XLF,https://www.alphavantage.co/query?function=TIME_SERIES_INTRADAY&symbol=XLF&interval=5min&month=2009-01&outputsize=full&apikey=demo,0,no data returned,,,

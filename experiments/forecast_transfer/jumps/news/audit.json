@@ -1,0 +1,31 @@
+{
+  "buffer_minutes": 15,
+  "complete_ticker_queries": 36,
+  "dates": 917,
+  "half_life_hours": 12,
+  "inputs": {
+    "data/features/news_deterministic/massive_v1/manifest.json": "01f3d16df1ed7caf9ba582ad489b366e17aed89df1689e626ae22a0e32fa1a52",
+    "data/features/news_deterministic/massive_v1/normalized_articles.csv.gz": "9d20803816f8cf63fe02b0b4d6e95ce3f3df735f3ef71a930904e80c6928d220",
+    "data/prices/alpaca/calendar/2016-01-01_2026-06-30.json": "941056352b9ef21db689ea91787e6903f2ebb65017301ddfa1f518c6887c42e0"
+  },
+  "output": "7a28756ee2297d5cb19711e02acff2993616bed6097d710e23ccbb4810a43a66",
+  "primary_min_age_hours": 0.2511111111111111,
+  "raw_query_rows": 80677,
+  "retained": 56006,
+  "topics": {
+    "economy": 3619,
+    "fed": 3070,
+    "fresh": 3277,
+    "macro": 4973,
+    "preview": 2176,
+    "riskoff": 2841,
+    "routine": 2420,
+    "stress": 2052,
+    "surprise": 736,
+    "title": 3745,
+    "trade": 1622
+  },
+  "unavailable": [],
+  "unique_ids": 57181,
+  "version_safe": false
+}

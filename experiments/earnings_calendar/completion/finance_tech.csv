@@ -1,0 +1,6 @@
+stock,notice_date,scheduled_date,release_session,source_url,kind,detail
+AMD,2024-10-16,2024-10-29,post-market,https://ir.amd.com/news-events/press-releases/detail/1223/amd-to-report-fiscal-third-quarter-2024-financial-results,issuer,AMD specifies results after the close. The call is a separate event.
+AMD,2025-10-06,2025-11-04,post-market,https://www.sec.gov/Archives/edgar/data/2488/000119312525230895/d28189dex991.htm,issuer,The release announcing the OpenAI partnership also schedules quarterly results after the market closes.
+MS,2024-01-25,2024-04-16,pre-market,https://www.morganstanley.com/press-releases/morgan-stanley-schedules-quarterly-investor-conference-call36,issuer,Issuer expects publication around 07:30 ET and gives a separate conference time.
+MU,2025-02-20,2025-03-20,unknown,https://www.nasdaq.com/press-release/micron-technology-report-fiscal-second-quarter-results-march-20-2025-2025-02-20,issuer,Micron names the results date in its headline. The only clock time is for the call.
+MU,2025-03-18,2025-03-20,post-market,https://www.zacks.com/stock/news/2431736/micron-stock-before-q2-earnings-a-smart-buy-or-risky-investment,preview,Zacks places the release after the close on the same date as the issuer.

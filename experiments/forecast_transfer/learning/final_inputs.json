@@ -1,0 +1,14 @@
+{
+  "outputs/forecast_transfer/industry/t1_etf.parquet": "d50d7244db05d604b032cc1e14892393586b2dda07a1634a48d11628cfcdb5cc",
+  "outputs/forecast_transfer/industry/t1_loo.parquet": "9332f141471b99167bc6685a8ed3f8883dbe4f16c27674bbea55fb7c77fd476b",
+  "outputs/forecast_transfer/industry/t2_etf.parquet": "0fecbca08c5d02952c848028222f36c887a620949b225e1cb556b4c425e4466a",
+  "outputs/forecast_transfer/industry/t2_loo.parquet": "8d9924ef74dce3f5616530e78e3f5d7249183b7abe8aee80187cbb85b27a2b49",
+  "outputs/forecast_transfer/learning/final/t1_etf.parquet": "d2f3140fcf8cb2f39bd0fbc9c0a11e3ba10b3ee01056f8b21198b017aa297ac4",
+  "outputs/forecast_transfer/learning/final/t1_loo.parquet": "3175e4ea2d708469ffdcb98dd37138e0554d8e069fd11676131d811e9a24266b",
+  "outputs/forecast_transfer/learning/final/t2_etf.parquet": "307e83c209ad3c46445b8bc49306ea637c60bbcd419182e569c10aa6b8fca254",
+  "outputs/forecast_transfer/learning/final/t2_loo.parquet": "7ba3407fffc8748685a51ac625a30dbc1d6201b144c481f21918e24e7313b046",
+  "outputs/forecast_transfer/learning/native/t1_etf.parquet": "b6432efbaad0f5f03fff34cf085ad306dca3bbb21203e59fd3fee687640917aa",
+  "outputs/forecast_transfer/learning/native/t1_loo.parquet": "fb3398b74ee72202d96a393daabceaa425f78cf9fe3101411ae0488fb8bf727c",
+  "outputs/forecast_transfer/learning/native/t2_etf.parquet": "7ad48773fa94568ce4c5dfadcd5ad42e3aea941663241f18cc5b2b3c69391a9f",
+  "outputs/forecast_transfer/learning/native/t2_loo.parquet": "cdbbda9399085b269202198381f43caf1517eb837410034e7d56a804d296b6d2"
+}

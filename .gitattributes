@@ -13,3 +13,25 @@ config/spread_return_v12*membership.csv text eol=lf
 # The frozen active extractor records this calibration's original CRLF bytes.
 # Preserve them on checkout so its SHA-256 contract survives a fresh clone.
 experiments/flan_t5_xl/v1_1/calibration.json text eol=crlf
+
+# Forecast audit manifests hash the bytes read from disk. Keep those bytes
+# stable on both Windows and Unix when checking out the research snapshot.
+experiments/earnings_calendar/**/*.csv text eol=lf
+experiments/forecast_review/**/*.csv text eol=lf
+experiments/forecast_transfer/**/*.csv text eol=lf
+experiments/forecast_review/sensitivity.csv text eol=crlf
+experiments/forecast_review/quant/*.csv text eol=crlf
+experiments/forecast_review/quant/inputs.json text eol=crlf
+experiments/forecast_review/qwen/*.csv text eol=crlf
+experiments/forecast_review/qwen/*.json text eol=crlf
+experiments/forecast_transfer/adaptation/pilot/*.csv text eol=crlf
+experiments/forecast_transfer/adaptation/pilot/*.json text eol=crlf
+experiments/forecast_transfer/adaptation/sources/*.csv text eol=crlf
+experiments/forecast_transfer/extension/prices/*.csv text eol=crlf
+experiments/forecast_transfer/extension/prices/audit.json text eol=crlf
+experiments/forecast_transfer/learning/source/*.csv text eol=crlf
+experiments/forecast_transfer/macro/input_audit/*.csv text eol=crlf
+experiments/forecast_transfer/macro/input_audit/verification.json text eol=crlf
+experiments/forecast_transfer/news/benchmark/weights.json text eol=crlf
+experiments/forecast_transfer/shocks/audit/verification.json text eol=crlf
+experiments/forecast_transfer/weighting/history/sources/*.csv text eol=crlf

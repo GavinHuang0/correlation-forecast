@@ -1,0 +1,301 @@
+article_id,split,publisher,date,ticker,sector,description_chars,fulltext_chars,target_visible,target_in_body,target_bounded,target_tagged,peer_visible,peer_tagged,abstained,cluster,spans_splits,shared_day,chronological,evidence_present,evidence_exact
+massive_6dd2e08f3b049f98af62606f,evaluation,The Motley Fool,2026-07-16,AMD,Semiconductors,539,3584,False,False,False,False,False,True,False,0,False,False,evaluation,4,0
+massive_0fc8eb91feff2d795570b49f,evaluation,The Motley Fool,2026-06-30,AMD,Semiconductors,390,3236,False,False,False,False,False,True,False,1,False,True,evaluation,4,0
+massive_2de345b22da8c1622ac3d684,development,Benzinga,2026-05-08,AMD,Semiconductors,472,3088,False,False,False,False,True,True,False,2,False,True,development,4,0
+massive_49d1a51f89ce73df3dba59a9,evaluation,The Motley Fool,2026-07-05,AMD,Semiconductors,482,3456,False,False,False,False,False,True,False,3,False,False,evaluation,4,0
+massive_54990713e9d62f2e1deff8d5,development,The Motley Fool,2026-04-27,AMD,Semiconductors,396,2783,False,False,False,False,True,True,False,4,False,True,development,4,0
+massive_1f075d46b56b0a5d93850489,evaluation,The Motley Fool,2026-04-08,AMD,Semiconductors,528,5259,False,False,False,False,True,True,True,5,False,True,exclude,3,0
+massive_88103241a2b254f4062cb4ac,development,The Motley Fool,2026-03-05,AMD,Semiconductors,502,2795,False,False,False,False,True,True,True,6,False,True,development,3,0
+massive_3f1257fa443fd28410834519,evaluation,Benzinga,2026-06-09,AMD,Semiconductors,407,4353,False,True,False,False,False,True,True,7,False,False,evaluation,3,0
+massive_f76038eb0bc4c2e1b65b6b09,evaluation,The Motley Fool,2026-05-21,AMD,Semiconductors,328,2566,False,True,False,True,False,True,False,8,False,True,exclude,4,0
+massive_ddffa075c7112a91a6102288,evaluation,The Motley Fool,2026-05-29,AMD,Semiconductors,453,3373,False,False,False,True,True,True,True,9,False,True,exclude,3,0
+massive_9ae79747c2c3fe25a1dde55c,development,The Motley Fool,2026-05-19,NVDA,Semiconductors,418,1582,True,True,True,True,False,True,False,10,False,True,development,4,0
+massive_1fba9591013925c0b90017e7,evaluation,The Motley Fool,2026-03-13,NVDA,Semiconductors,483,4999,False,True,False,True,False,True,True,11,False,True,exclude,3,0
+massive_ec4dd3a11721cd7babc38cdc,evaluation,The Motley Fool,2026-07-13,NVDA,Semiconductors,438,4424,False,True,False,True,True,True,False,12,False,False,evaluation,4,0
+massive_48c8c5b5e41d46319d0fd294,evaluation,The Motley Fool,2026-03-04,NVDA,Semiconductors,378,2049,True,True,True,True,False,False,False,13,False,False,exclude,4,0
+massive_2bf7c490f108af9fb0fcd9e8,development,The Motley Fool,2026-06-05,NVDA,Semiconductors,458,1629,False,True,False,True,False,True,False,14,False,True,exclude,4,0
+massive_2d45224abc1c0afdbf97446d,evaluation,The Motley Fool,2026-07-04,NVDA,Semiconductors,541,2888,True,True,True,True,False,False,False,15,False,False,evaluation,4,0
+massive_fae933b1a0b69759b6534129,evaluation,The Motley Fool,2026-06-30,NVDA,Semiconductors,492,5111,False,True,False,True,False,False,True,16,False,True,evaluation,3,0
+massive_0b07cc2facb52586c661ea98,evaluation,Benzinga,2026-05-08,NVDA,Semiconductors,371,2778,False,True,False,False,False,True,True,17,False,True,exclude,3,0
+massive_ed05bb984d81c02322ea2847,evaluation,The Motley Fool,2026-03-14,NVDA,Semiconductors,490,3840,True,True,True,True,True,True,False,18,False,False,exclude,4,1
+massive_e6e6048718c9fe43b9a97a09,evaluation,The Motley Fool,2026-03-08,NVDA,Semiconductors,476,3918,False,True,False,True,False,False,False,19,False,False,exclude,4,0
+massive_30758d484994d0d30d425cc5,development,The Motley Fool,2026-05-29,INTC,Semiconductors,427,5447,True,True,True,True,True,True,False,20,False,True,development,3,0
+massive_2e7a09218869d0ab5c3f82b9,development,The Motley Fool,2026-05-07,INTC,Semiconductors,465,2062,False,False,False,False,False,True,True,21,False,True,development,3,0
+massive_761f558fcfac5d297618bf68,evaluation,The Motley Fool,2026-05-12,INTC,Semiconductors,512,5709,True,True,True,True,True,True,False,22,False,True,exclude,4,0
+massive_71eab94da291aeb0cd5326e0,evaluation,The Motley Fool,2026-05-14,INTC,Semiconductors,363,1775,False,False,False,False,True,True,False,23,False,False,exclude,4,0
+massive_07488beb97cd6ad947179b54,evaluation,The Motley Fool,2026-04-15,INTC,Semiconductors,504,4343,False,False,False,False,False,True,True,24,False,True,exclude,3,0
+massive_73075c73b48d5024792b0f94,evaluation,The Motley Fool,2026-05-07,INTC,Semiconductors,361,1684,False,False,False,False,False,True,False,25,False,True,exclude,3,0
+massive_98a66a702766bc86e95a5645,evaluation,Benzinga,2026-05-04,INTC,Semiconductors,422,3886,True,True,True,True,False,False,False,26,False,True,exclude,4,2
+massive_245f4f41d468694c005cba38,evaluation,The Motley Fool,2026-07-08,INTC,Semiconductors,590,3047,False,False,False,False,False,True,False,27,False,True,evaluation,3,0
+massive_db9df63e4cc7f4803921d1de,evaluation,The Motley Fool,2026-07-09,INTC,Semiconductors,501,2748,False,True,False,True,False,True,False,28,False,False,evaluation,4,0
+massive_1ea2e5199b3288e8cc611bdc,evaluation,The Motley Fool,2026-07-12,INTC,Semiconductors,425,4708,False,False,False,False,False,True,False,29,False,False,evaluation,3,0
+massive_eadd9487283ae6794f74c4d0,evaluation,The Motley Fool,2026-06-27,MU,Semiconductors,560,4790,False,False,False,False,True,True,False,30,False,False,evaluation,3,0
+massive_e0e625df035c4a69d83b54e0,development,The Motley Fool,2026-06-22,MU,Semiconductors,473,3566,False,False,False,False,True,True,True,31,False,False,exclude,3,0
+massive_9de79b935332fccb6883e1f8,evaluation,The Motley Fool,2026-04-08,MU,Semiconductors,356,6344,True,True,True,True,True,True,False,32,False,True,exclude,4,0
+massive_547cbb5f9f00f22695fd2a5a,evaluation,Benzinga,2026-05-22,MU,Semiconductors,581,4339,True,True,True,True,False,False,False,33,False,False,exclude,4,0
+massive_5cfd6aa9d58f06636438c92f,evaluation,The Motley Fool,2026-04-27,MU,Semiconductors,346,2010,False,False,False,False,True,True,False,34,False,True,exclude,4,0
+massive_806c08308c33e1072b6b11a9,evaluation,The Motley Fool,2026-03-26,MU,Semiconductors,452,4760,True,True,True,True,False,False,False,35,False,False,exclude,4,0
+massive_896632e0f3ee9ecb265edbee,development,Benzinga,2026-05-04,MU,Semiconductors,502,7296,False,False,False,False,False,True,False,36,False,True,development,3,1
+massive_ef415fe935849584548897c8,evaluation,The Motley Fool,2026-04-23,MU,Semiconductors,467,3060,False,False,False,False,True,True,False,37,False,False,exclude,4,0
+massive_fd7d6dbb5dfe4414fcc2e145,development,The Motley Fool,2026-07-22,MU,Semiconductors,432,2605,True,True,True,True,False,False,False,38,False,False,exclude,4,0
+massive_da4f53bc76257a2987cee7af,evaluation,Benzinga,2026-03-08,MU,Semiconductors,439,9763,False,False,False,False,True,True,True,39,False,False,exclude,1,1
+massive_48c65a82824bad317490b049,evaluation,Benzinga,2026-06-03,AVGO,Semiconductors,652,6269,True,True,True,True,True,True,False,40,False,True,evaluation,4,0
+massive_3f40b8155760472d62e59b86,evaluation,The Motley Fool,2026-03-16,AVGO,Semiconductors,436,3436,False,False,False,False,True,True,False,41,False,True,exclude,4,0
+massive_97544a46b5d178f179adee2a,evaluation,The Motley Fool,2026-04-06,AVGO,Semiconductors,471,1648,False,False,False,False,True,True,False,42,False,True,exclude,4,0
+massive_abe700392d40a3902351e9ab,evaluation,Benzinga,2026-03-02,AVGO,Semiconductors,443,6670,False,False,False,False,False,False,False,43,False,True,exclude,4,0
+massive_ac5d7136b28bb032a3109148,evaluation,The Motley Fool,2026-06-11,AVGO,Semiconductors,566,4999,True,True,True,True,True,True,False,44,False,True,evaluation,4,0
+massive_da0a2ded0347e98345110565,evaluation,The Motley Fool,2026-03-26,AVGO,Semiconductors,455,1915,False,False,False,False,False,True,False,45,False,False,exclude,4,0
+massive_b790c642825a8f937f39e6a6,development,The Motley Fool,2026-07-22,AVGO,Semiconductors,457,1461,False,False,False,False,True,True,False,46,False,False,exclude,4,0
+massive_6173ad5b986b467ffed480b2,evaluation,The Motley Fool,2026-03-01,AVGO,Semiconductors,318,4322,False,True,False,True,False,True,False,47,False,True,exclude,4,0
+massive_19dca08bd4554fa98ea72e2c,evaluation,Benzinga,2026-04-27,AVGO,Semiconductors,438,9361,False,False,False,False,True,True,False,48,False,True,exclude,4,0
+massive_53ce549e07c0aae6c9818c12,development,Benzinga,2026-05-21,AVGO,Semiconductors,403,3996,False,False,False,False,True,True,False,49,False,True,development,4,0
+massive_f355ee4ab10004fee493801d,evaluation,Benzinga,2026-04-01,QCOM,Semiconductors,465,2887,False,False,False,False,False,True,False,50,False,False,exclude,4,0
+massive_9f2aa4d0e1ed34d13572845e,evaluation,Benzinga,2026-03-26,QCOM,Semiconductors,578,3456,False,False,False,False,True,True,False,51,False,False,exclude,4,0
+massive_9d5617ec2a13ee69150086db,evaluation,Benzinga,2026-03-06,QCOM,Semiconductors,452,3036,False,True,False,True,True,True,False,52,False,False,exclude,4,0
+massive_671f7e741977c633c9095e8c,evaluation,The Motley Fool,2026-04-30,QCOM,Semiconductors,403,5025,False,False,False,False,True,True,False,53,False,False,exclude,4,1
+massive_b8343ecff40d386aa92c08a2,evaluation,Benzinga,2026-05-12,QCOM,Semiconductors,433,2343,False,False,False,False,False,True,False,54,False,True,exclude,4,0
+massive_b8f92a5962935ffe7a27b0b9,evaluation,The Motley Fool,2026-06-05,QCOM,Semiconductors,366,6228,False,False,False,False,True,True,False,55,False,True,evaluation,4,0
+massive_5bd871d3cbb97128e8ac57da,development,The Motley Fool,2026-05-12,QCOM,Semiconductors,506,2841,False,False,False,False,False,True,True,56,False,True,development,2,0
+massive_e14dece2759e2bcadc2a9e6c,evaluation,The Motley Fool,2026-05-18,QCOM,Semiconductors,492,4669,False,False,False,False,False,True,True,57,False,False,exclude,2,0
+massive_234880abbceb1d71acab4bd0,evaluation,The Motley Fool,2026-04-24,QCOM,Semiconductors,372,2751,False,False,False,False,True,True,False,58,False,False,exclude,4,0
+massive_11819e26f3ecfb21c387471a,development,The Motley Fool,2026-05-20,QCOM,Semiconductors,464,2384,False,False,False,False,False,True,True,59,False,True,development,2,0
+massive_5406cb33401f63745fbd3b2c,evaluation,Benzinga,2026-04-17,JPM,Financials,366,3292,False,False,False,False,False,False,True,60,False,False,exclude,3,0
+massive_641d7633cc2e50331c7461fb,evaluation,Benzinga,2026-06-04,JPM,Financials,485,1904,False,False,False,False,False,True,True,61,False,True,evaluation,3,0
+massive_041a384aa33bc6a6036cb834,evaluation,Benzinga,2026-04-15,JPM,Financials,454,2577,False,False,False,False,True,True,True,62,False,True,exclude,3,0
+massive_b9efeb50a5585e8ebcc693bd,evaluation,Benzinga,2026-03-12,JPM,Financials,477,6715,False,False,False,False,True,True,True,63,False,False,exclude,3,0
+massive_6e6e6eb948ac4669a5d12a64,development,The Motley Fool,2026-04-15,JPM,Financials,413,1698,False,False,False,False,True,True,False,64,False,True,development,4,0
+massive_77641dc88ec2dfffb1ac47fa,evaluation,Benzinga,2026-04-19,JPM,Financials,477,2303,False,False,False,False,False,True,True,65,False,True,exclude,2,0
+massive_aa0f92c14c6b2fc969b8f797,evaluation,The Motley Fool,2026-03-09,JPM,Financials,532,3025,True,True,True,True,False,False,True,66,False,False,exclude,3,0
+massive_3e2e012e38119046c45902d2,development,The Motley Fool,2026-03-30,JPM,Financials,377,1889,False,False,False,False,False,True,False,67,False,True,development,4,0
+massive_166a9c0989b22b97a5688d2b,evaluation,Benzinga,2026-03-02,JPM,Financials,458,6184,False,True,False,True,False,True,False,68,False,True,exclude,4,0
+massive_d32e1a3cc49304be8d55c7ad,evaluation,Benzinga,2026-04-13,JPM,Financials,406,3044,True,True,True,True,True,True,True,69,False,True,exclude,3,0
+massive_b2da352ef043d48a96403eb4,evaluation,The Motley Fool,2026-07-01,BAC,Financials,423,3250,False,False,False,False,True,True,True,70,False,False,evaluation,3,0
+massive_a203d1c1701631b1e99f96cb,evaluation,The Motley Fool,2026-04-15,BAC,Financials,414,2482,False,True,False,True,False,True,False,71,False,True,exclude,4,0
+massive_bd8d22f59817d51e83d73f07,development,Benzinga,2026-05-04,BAC,Financials,405,3769,False,False,False,False,False,False,True,72,False,True,development,3,0
+massive_a666f5dec21811b6e823b656,evaluation,The Motley Fool,2026-06-25,BAC,Financials,499,4512,True,True,True,True,True,True,False,73,False,False,evaluation,4,0
+massive_ca74e0d10e1799307a0da228,evaluation,The Motley Fool,2026-05-05,BAC,Financials,429,2334,False,False,False,False,True,True,True,74,False,False,exclude,3,0
+massive_03a4d32a25c24d5600316976,evaluation,The Motley Fool,2026-03-18,BAC,Financials,415,2533,False,False,False,False,False,False,True,75,False,False,exclude,3,0
+massive_244e299d6880f168450ed6bf,development,The Motley Fool,2026-06-04,BAC,Financials,446,3795,False,False,False,False,False,False,True,76,False,True,exclude,3,0
+massive_bf68685647a230e03e41cc34,evaluation,Benzinga,2026-05-01,BAC,Financials,569,5665,False,False,False,False,False,False,True,77,False,False,exclude,3,0
+massive_ef11fe68b092ca4d543c74a4,evaluation,The Motley Fool,2026-06-08,BAC,Financials,471,2775,False,False,False,False,False,True,False,78,False,False,evaluation,4,0
+massive_59117f059d8e33954ad7317d,evaluation,The Motley Fool,2026-06-30,BAC,Financials,508,4171,False,False,False,False,True,True,True,73,False,True,evaluation,3,0
+massive_ddf9a6a831c50e4635f4c3a0,evaluation,The Motley Fool,2026-03-07,WFC,Financials,496,5044,False,False,False,False,False,True,True,79,False,True,exclude,3,0
+massive_d81d2b83bbc55cbd2fd80d00,evaluation,Benzinga,2026-06-04,WFC,Financials,368,2339,False,False,False,False,False,True,True,80,False,True,evaluation,3,0
+massive_232e9cef3609529fb7558ad4,evaluation,The Motley Fool,2026-05-29,WFC,Financials,407,3244,False,False,False,False,False,False,True,81,False,True,exclude,3,0
+massive_09da89aaa5a2c62521594c4d,evaluation,The Motley Fool,2026-07-13,WFC,Financials,392,4632,True,True,True,True,True,True,False,82,False,False,evaluation,3,0
+massive_bbdadee36d6ebfd1e360a0bf,development,The Motley Fool,2026-04-20,WFC,Financials,573,5591,False,False,False,False,False,True,False,83,False,True,development,3,1
+massive_1bec6b280a05ad94c17975ce,evaluation,The Motley Fool,2026-06-29,WFC,Financials,419,3034,False,True,False,True,False,False,True,84,False,True,evaluation,3,0
+massive_9519744f5cc363bf46082adf,evaluation,The Motley Fool,2026-04-20,WFC,Financials,334,2933,False,False,False,False,True,True,False,85,False,True,exclude,3,0
+massive_a73535931b60d1b10f1a5ec0,development,The Motley Fool,2026-07-03,WFC,Financials,421,4557,False,True,False,True,False,True,False,86,False,False,exclude,4,0
+massive_116957f85968949aeca3af31,evaluation,The Motley Fool,2026-07-21,WFC,Financials,425,3719,False,False,False,False,False,True,True,87,False,True,evaluation,3,1
+massive_890fe710a4c6a67193f67de7,evaluation,Benzinga,2026-04-14,WFC,Financials,491,3206,False,False,False,False,True,True,False,88,False,False,exclude,4,0
+massive_c2c8bb4f385dd8a90fa00e93,evaluation,The Motley Fool,2026-04-14,C,Financials,329,1637,False,True,False,True,False,True,False,89,False,False,exclude,4,0
+massive_37d04abba82ce8ce3d9ef38e,development,The Motley Fool,2026-07-23,C,Financials,387,3900,False,False,False,False,True,True,True,90,False,False,exclude,3,0
+massive_e64337f6d9e70b4d5432b5db,evaluation,Benzinga,2026-06-05,C,Financials,439,2230,False,False,False,False,True,True,False,91,False,True,evaluation,4,0
+massive_5e18eb2ec1d83cb6d20751bf,evaluation,Benzinga,2026-06-11,C,Financials,378,3292,False,False,False,False,False,True,True,92,False,True,evaluation,3,0
+massive_922a30982e88e5dd2f7776a5,evaluation,The Motley Fool,2026-05-03,C,Financials,431,2741,False,False,False,False,False,True,True,93,False,False,exclude,3,0
+massive_a7ab135de6ba71ccc8facf6f,evaluation,The Motley Fool,2026-06-05,C,Financials,477,3383,False,False,False,False,False,True,False,94,False,True,evaluation,3,0
+massive_4a13501641ddfdc9382849c5,development,The Motley Fool,2026-05-28,C,Financials,380,2117,False,False,False,False,False,True,True,95,False,False,development,3,0
+massive_0f4fdfa5498575aef086dd53,evaluation,The Motley Fool,2026-04-20,C,Financials,423,4012,False,False,False,False,True,True,False,96,False,True,exclude,3,0
+massive_f14c7f420ad6f75073cfc04b,evaluation,The Motley Fool,2026-06-16,C,Financials,405,3767,False,True,False,True,False,True,False,97,False,True,evaluation,3,1
+massive_eb54e8af1d82c5a1b8e4f9e3,development,The Motley Fool,2026-05-11,C,Financials,614,4301,False,False,False,False,False,True,False,98,False,False,development,3,0
+massive_1ab9e5ddad32aa37266c40df,evaluation,The Motley Fool,2026-03-07,GS,Financials,524,3010,False,False,False,False,True,True,True,99,False,True,exclude,2,0
+massive_e4ba485551d3ae051752e4fe,evaluation,The Motley Fool,2026-06-06,GS,Financials,429,4130,False,False,False,False,False,True,False,100,False,False,evaluation,4,0
+massive_49424e3d492e992a585832e5,development,The Motley Fool,2026-04-06,GS,Financials,407,4240,False,True,False,True,False,False,False,101,False,True,development,4,0
+massive_507fb2ba1965ec1c27811d1d,evaluation,The Motley Fool,2026-07-13,GS,Financials,458,4513,False,False,False,False,True,True,False,82,False,False,evaluation,4,0
+massive_1a2c217a0c0da7f26fc15f9e,evaluation,The Motley Fool,2026-07-17,GS,Financials,524,4433,False,False,False,False,False,True,True,102,False,False,evaluation,1,0
+massive_b714bcbafa88d53ba456ae38,development,Benzinga,2026-06-11,GS,Financials,362,3157,False,False,False,False,True,True,True,103,False,True,exclude,2,0
+massive_6896759ed56808ef34ad9ef9,development,The Motley Fool,2026-06-30,GS,Financials,516,1947,False,False,False,False,True,True,False,104,False,True,exclude,4,0
+massive_782c071c5567746c7ba31472,evaluation,The Motley Fool,2026-05-17,GS,Financials,396,2449,False,False,False,False,True,True,False,105,False,False,exclude,4,0
+massive_cb578469bfd6765710ef64fd,evaluation,Benzinga,2026-03-12,GS,Financials,601,6067,False,False,False,False,False,True,False,106,False,False,exclude,4,0
+massive_aefce7ba6527667468d85fe9,evaluation,The Motley Fool,2026-07-02,GS,Financials,539,4889,False,False,False,False,True,True,False,107,False,False,evaluation,4,0
+massive_c82ee9ea8386222408b4508a,evaluation,Benzinga,2026-04-15,MS,Financials,379,3248,False,False,False,False,False,False,False,108,False,True,exclude,4,0
+massive_9d71fd099907e5f33f371c82,development,The Motley Fool,2026-05-15,MS,Financials,426,2139,False,False,False,False,True,True,True,109,False,True,development,2,0
+massive_108baafa34e70629ccff4dbe,development,The Motley Fool,2026-07-22,MS,Financials,448,3710,False,False,False,False,False,True,True,110,False,False,exclude,2,0
+massive_756b29e147ef302eb3e0dc4d,evaluation,The Motley Fool,2026-07-14,MS,Financials,414,3394,False,False,False,False,False,True,True,111,False,False,evaluation,1,0
+massive_046348fd78098f9a72637f6f,evaluation,The Motley Fool,2026-07-09,MS,Financials,494,4066,True,True,True,True,True,True,False,112,False,False,evaluation,4,0
+massive_4ed35027b0883fe2a02c4f83,development,The Motley Fool,2026-03-15,MS,Financials,549,2855,False,False,False,False,True,True,True,113,False,True,development,2,0
+massive_34d02ea25e6056f33b93ed13,evaluation,The Motley Fool,2026-07-02,MS,Financials,482,2525,False,False,False,False,True,True,False,114,False,False,evaluation,4,0
+massive_5a249405fbe224a7381a48f9,evaluation,Benzinga,2026-04-10,MS,Financials,482,2211,True,True,True,True,True,True,False,115,False,False,exclude,4,0
+massive_6c4c6ad6a07f2f2ac69393d2,evaluation,Benzinga,2026-03-27,MS,Financials,360,2513,False,False,False,False,True,True,False,116,False,False,exclude,4,0
+massive_2b70f0c222b05aaa48322ceb,evaluation,The Motley Fool,2026-07-02,MS,Financials,451,4044,False,False,False,False,False,False,False,117,False,False,evaluation,4,0
+massive_237e5ed23ea6598a4efd95e4,development,Benzinga,2026-04-29,XOM,Energy,383,2037,False,False,False,False,True,True,True,118,False,True,development,3,0
+massive_511ce94680880d1c9a79e8a6,evaluation,Benzinga,2026-04-17,XOM,Energy,364,3427,False,True,False,True,False,True,False,119,False,False,exclude,4,0
+massive_a65201762faf8e3b07cd4697,development,The Motley Fool,2026-03-02,XOM,Energy,400,2066,False,False,False,False,True,True,True,120,False,True,development,3,0
+massive_99a8c6e5d950171a1eedaf6a,evaluation,The Motley Fool,2026-03-31,XOM,Energy,482,2843,False,False,False,False,False,True,True,121,False,True,exclude,3,0
+massive_ad56d8e14bf7669b07ff4775,evaluation,The Motley Fool,2026-03-20,XOM,Energy,586,4266,False,True,False,True,False,True,False,122,False,False,exclude,4,0
+massive_f7620b575b4445558e5d5cd3,development,The Motley Fool,2026-05-04,XOM,Energy,376,4029,False,True,False,True,True,True,True,123,False,True,development,3,0
+massive_78d03ac2cb297de28d4ba425,evaluation,The Motley Fool,2026-05-04,XOM,Energy,351,2161,False,False,False,False,False,False,True,124,False,True,exclude,3,0
+massive_80e49e901ae3122ab592eb8c,evaluation,The Motley Fool,2026-05-20,XOM,Energy,431,2820,False,False,False,False,True,True,True,125,False,True,exclude,3,0
+massive_309e7a2cf17ac3327e249126,evaluation,The Motley Fool,2026-04-03,XOM,Energy,444,1280,False,False,False,False,False,True,True,126,False,False,exclude,3,0
+massive_0d828d7fa4ada0da27de8cbd,evaluation,The Motley Fool,2026-06-30,XOM,Energy,340,4351,True,True,True,True,True,True,False,127,False,True,evaluation,4,0
+massive_ae03083c5da7695c8bd404dd,evaluation,The Motley Fool,2026-04-27,CVX,Energy,476,4195,True,True,True,True,True,True,False,128,False,True,exclude,4,0
+massive_af62f8a76b7cd87a6d276629,development,The Motley Fool,2026-04-27,CVX,Energy,368,4871,False,False,False,False,False,True,True,129,False,True,development,3,0
+massive_09ed8711194dc9a153815737,evaluation,Benzinga,2026-04-30,CVX,Energy,536,3217,False,False,False,False,True,True,True,130,False,False,exclude,3,0
+massive_e2919ad56e9de0f125322fa3,evaluation,The Motley Fool,2026-07-21,CVX,Energy,413,4317,False,True,False,True,False,False,False,131,False,True,evaluation,4,0
+massive_51ecde35e94a1af5e645baab,evaluation,The Motley Fool,2026-03-29,CVX,Energy,407,3881,False,False,False,False,True,True,False,132,False,False,exclude,4,0
+massive_60cb0fa5b202377556ac7aca,evaluation,The Motley Fool,2026-07-01,CVX,Energy,413,4015,False,False,False,False,False,True,True,133,False,False,evaluation,3,0
+massive_360cbdcc17741fb364630ab7,evaluation,The Motley Fool,2026-06-16,CVX,Energy,406,3352,False,False,False,False,True,True,False,134,False,True,evaluation,4,0
+massive_030911667f2d5ae2eb97103e,development,Benzinga,2026-03-31,CVX,Energy,550,6853,False,False,False,False,False,True,True,135,False,True,development,3,0
+massive_fc8808f8e730ad7a7b977b64,evaluation,The Motley Fool,2026-03-25,CVX,Energy,393,2892,True,True,True,True,True,True,False,136,False,False,exclude,4,0
+massive_d556645669e3f367e5905786,evaluation,The Motley Fool,2026-07-25,CVX,Energy,546,4180,False,True,False,True,False,True,False,137,False,False,evaluation,4,0
+massive_8707d72a7ba69cf8118ae463,evaluation,Benzinga,2026-04-10,COP,Energy,474,7173,False,False,False,False,False,True,False,138,False,False,exclude,3,0
+massive_5593714954a1315d3ecb71bb,evaluation,The Motley Fool,2026-05-23,COP,Energy,483,5084,False,False,False,False,True,True,False,139,False,True,exclude,3,0
+massive_e4aaa3015b757f9166b12214,evaluation,Benzinga,2026-05-25,COP,Energy,414,3075,False,False,False,False,False,False,False,140,False,False,exclude,3,0
+massive_0d22282e124d7c66d2fab5a3,development,Benzinga,2026-05-26,COP,Energy,602,4191,False,False,False,False,False,False,False,141,False,True,development,3,0
+massive_041bd218eef48a52872d6526,evaluation,The Motley Fool,2026-03-17,COP,Energy,410,4323,True,True,True,True,True,True,False,142,False,True,exclude,4,0
+massive_44b5141ec4dad5bdf1cd85af,evaluation,The Motley Fool,2026-04-24,COP,Energy,466,2961,False,False,False,False,False,True,True,143,False,False,exclude,3,0
+massive_ac85948319f667350bcdcf4d,evaluation,Benzinga,2026-03-19,COP,Energy,387,6473,False,False,False,False,False,False,False,144,False,False,exclude,3,0
+massive_ede68b4d040253e2a41bc4ed,development,The Motley Fool,2026-05-16,COP,Energy,608,4533,False,False,False,False,True,True,False,145,False,False,development,3,1
+massive_b00ba8437cc20790bd93797e,evaluation,The Motley Fool,2026-04-01,COP,Energy,486,4441,False,True,False,True,False,False,False,146,False,False,exclude,3,0
+massive_d0ae352a070349d5d0d76402,evaluation,The Motley Fool,2026-03-02,COP,Energy,357,3465,False,False,False,False,False,True,True,147,False,True,exclude,3,0
+massive_9c46495c9f324e304e6a307e,evaluation,The Motley Fool,2026-03-24,EOG,Energy,363,3346,True,True,True,True,True,True,False,148,False,False,exclude,4,0
+massive_12376b075c19875053075940,development,Benzinga,2026-05-20,EOG,Energy,387,6154,False,False,False,False,False,True,False,149,False,True,development,3,0
+massive_742ad9bbea048c2a871e344c,evaluation,The Motley Fool,2026-05-24,EOG,Energy,477,3540,False,False,False,False,False,False,False,150,False,False,exclude,3,0
+massive_d1a3ee4fe1b2f993c6d21ce5,evaluation,The Motley Fool,2026-06-09,EOG,Energy,484,1817,False,False,False,False,True,True,False,151,False,False,evaluation,3,0
+massive_ccdb43b35711a83e4074ac18,evaluation,Benzinga,2026-04-23,EOG,Energy,456,6129,False,False,False,False,False,False,False,152,False,False,exclude,3,0
+massive_0b5d4f897ae38f9b64544127,development,The Motley Fool,2026-04-19,EOG,Energy,461,4530,True,True,True,True,False,False,False,153,False,True,development,4,1
+massive_617bcc265da259fdf75783e5,evaluation,The Motley Fool,2026-07-12,EOG,Energy,478,3034,False,False,False,False,True,True,False,154,False,False,evaluation,4,0
+massive_46a5a3292816ed52ab3d519e,development,The Motley Fool,2026-04-16,EOG,Energy,534,5611,False,False,False,False,False,True,True,155,False,False,development,3,0
+massive_240fad447140a4f1ceeef07e,evaluation,The Motley Fool,2026-03-12,EOG,Energy,573,3435,False,False,False,False,False,True,True,156,False,False,exclude,3,0
+massive_fcc2ae28f3904a47ad8f380b,evaluation,Benzinga,2026-04-20,EOG,Energy,432,3608,False,False,False,False,True,True,False,157,False,True,exclude,3,0
+massive_9ae8d08faca41003784e8c56,evaluation,Benzinga,2026-05-27,SLB,Energy,445,4328,False,False,False,False,False,False,False,158,False,False,exclude,4,0
+massive_2d981adb3a87790c8f4bae44,evaluation,The Motley Fool,2026-06-29,SLB,Energy,464,3788,False,False,False,False,False,True,True,159,False,True,evaluation,1,0
+massive_dad350e769d8b950abeb7aa9,evaluation,Benzinga,2026-06-05,SLB,Energy,458,4783,False,False,False,False,False,False,False,160,False,True,evaluation,4,0
+massive_9b682d164337d555af3f5d1a,evaluation,The Motley Fool,2026-05-02,SLB,Energy,400,3306,False,False,False,False,True,True,False,161,False,True,exclude,4,0
+massive_64e5e3fcc5e16835bf6fa804,development,Benzinga,2026-03-02,SLB,Energy,339,3004,False,False,False,False,False,True,False,162,False,True,development,4,0
+massive_f1041c1655dd1a00857b55ef,evaluation,Benzinga,2026-03-31,SLB,Energy,389,2756,False,False,False,False,False,True,False,163,False,True,exclude,4,0
+massive_af9fde3567bcff883915c60c,evaluation,The Motley Fool,2026-07-06,SLB,Energy,506,3979,False,False,False,False,True,True,True,164,False,False,evaluation,1,0
+massive_6d68b4a0387a20c145220922,evaluation,The Motley Fool,2026-03-02,SLB,Energy,503,3223,False,False,False,False,True,True,False,165,False,True,exclude,4,0
+massive_31bcfa6122237b78c99df54b,evaluation,The Motley Fool,2026-05-17,SLB,Energy,423,2108,False,False,False,False,False,True,True,166,False,False,exclude,2,0
+massive_3603868adbe034901386c0bf,development,The Motley Fool,2026-05-02,SLB,Energy,457,4349,False,False,False,False,True,True,False,167,False,True,development,4,0
+massive_0773b08890b170cbc3fd667c,development,Benzinga,2026-05-07,MPC,Energy,416,4424,False,True,False,True,False,False,False,168,False,True,development,4,0
+massive_373941b3613822d29da13127,evaluation,The Motley Fool,2026-07-24,MPC,Energy,448,2999,False,True,False,True,False,False,False,169,False,False,evaluation,4,0
+massive_2d7b06a7aedb403af4679d8c,evaluation,The Motley Fool,2026-03-28,MPC,Energy,495,3074,False,False,False,False,False,True,False,170,False,False,exclude,4,0
+massive_07e44dd2ecec4e6c70ef93bf,evaluation,Benzinga,2026-03-27,MPC,Energy,443,2494,True,True,True,True,True,True,False,171,False,False,exclude,4,0
+massive_b5aa24837f38b9dfeeead61a,evaluation,The Motley Fool,2026-06-18,MPC,Energy,417,3928,False,False,False,False,False,True,False,172,False,False,evaluation,4,0
+massive_c0d039489d15c9ed41d2695a,development,The Motley Fool,2026-03-23,MPC,Energy,356,3534,False,True,False,True,False,True,False,173,False,False,development,4,0
+massive_c7ad5c78cdab29b478d8ae9c,development,Benzinga,2026-03-17,MPC,Energy,413,3998,False,True,False,True,False,False,False,174,False,True,development,4,0
+massive_94e0277ba4a1b95d470a854d,evaluation,The Motley Fool,2026-04-22,MPC,Energy,350,4258,False,False,False,False,True,True,False,175,False,False,exclude,4,0
+massive_e1ca9b3ec0a7069f60d2cca3,evaluation,The Motley Fool,2026-06-01,MPC,Energy,399,1569,False,False,False,False,False,True,False,176,False,False,evaluation,4,0
+massive_9de69f562dddbbd38fcfcfa2,evaluation,The Motley Fool,2026-04-23,MPC,Energy,454,3193,False,True,False,True,False,True,False,177,False,False,exclude,4,0
+massive_8276919a9213df29128e46ac,development,Benzinga,2026-06-12,JNJ,Health Care,394,2356,False,False,False,False,True,True,False,178,False,False,exclude,4,0
+massive_6b881fa3c1cdc3bea62e3b9d,development,The Motley Fool,2026-07-20,JNJ,Health Care,603,4486,False,False,False,False,True,True,True,179,False,False,exclude,3,0
+massive_9b7a3ef52763ff6d6849444e,evaluation,The Motley Fool,2026-04-02,JNJ,Health Care,466,3898,True,True,True,True,False,False,False,180,False,False,exclude,4,0
+massive_b8d1d8237ccaadfdb633ee88,evaluation,The Motley Fool,2026-07-09,JNJ,Health Care,425,2696,False,True,False,True,False,True,True,181,False,False,evaluation,3,0
+massive_10d2d4e97889183b3ad0e1f3,development,The Motley Fool,2026-07-18,JNJ,Health Care,432,3974,False,False,False,False,True,True,False,182,False,False,exclude,4,0
+massive_f769e2a55eb44bd4e41dbc55,evaluation,The Motley Fool,2026-03-12,JNJ,Health Care,409,3011,False,True,False,True,False,False,True,183,True,False,exclude,3,0
+massive_43d4078364a2555d671d29e9,evaluation,The Motley Fool,2026-03-01,JNJ,Health Care,470,4077,False,False,False,False,True,True,True,184,False,True,exclude,3,0
+massive_a61d831d3a765bf4abe03b1d,evaluation,Benzinga,2026-04-30,JNJ,Health Care,400,7120,False,False,False,False,False,False,True,185,False,False,exclude,3,0
+massive_f8c1b2c2c4770e93a9ddf1c4,evaluation,The Motley Fool,2026-03-08,JNJ,Health Care,506,3511,False,False,False,False,True,True,True,186,False,False,exclude,3,0
+massive_11a9f4cc51790ee10dd0f0b9,evaluation,Benzinga,2026-06-09,JNJ,Health Care,475,2756,False,False,False,False,True,True,True,187,False,False,evaluation,3,0
+massive_f22a41ed8032062a4e9cf004,evaluation,The Motley Fool,2026-07-17,MRK,Health Care,417,2867,False,False,False,False,False,False,False,188,False,False,evaluation,4,0
+massive_55572dc29aa006b02c30924e,evaluation,Benzinga,2026-06-01,MRK,Health Care,422,2922,False,True,False,True,False,False,False,189,False,False,evaluation,4,0
+massive_38259012118eccc74a7f6e9f,evaluation,The Motley Fool,2026-03-29,MRK,Health Care,360,3166,False,False,False,False,False,True,True,190,False,False,exclude,3,0
+massive_4fca417e864df0deee79b837,development,The Motley Fool,2026-05-30,MRK,Health Care,420,2265,False,False,False,False,False,True,False,191,False,False,development,4,0
+massive_855a8cf4af8267ac44522193,development,The Motley Fool,2026-03-30,MRK,Health Care,417,2452,False,False,False,False,True,True,False,192,False,True,development,4,0
+massive_525251038329300d658a89ac,evaluation,Benzinga,2026-03-18,MRK,Health Care,405,2509,False,False,False,False,False,False,True,193,False,False,exclude,3,1
+massive_19951ca123c26ed14f2df4df,evaluation,Benzinga,2026-03-24,MRK,Health Care,480,2287,False,False,False,False,True,True,False,194,False,False,exclude,4,1
+massive_cff6f054f5032f59ec059121,evaluation,Benzinga,2026-04-14,MRK,Health Care,551,6063,False,False,False,False,False,False,True,195,False,False,exclude,3,0
+massive_f05c12dccfb87bdc20641cc7,development,The Motley Fool,2026-04-13,MRK,Health Care,524,3741,False,True,False,True,False,True,False,196,True,True,development,4,0
+massive_eff48daadb38b5bd2f613493,evaluation,Benzinga,2026-04-29,MRK,Health Care,504,1880,False,False,False,False,False,False,True,197,False,True,exclude,3,0
+massive_e51bf7d4b022836cc165e29c,evaluation,Benzinga,2026-03-24,PFE,Health Care,459,4058,False,False,False,False,False,False,False,198,False,False,exclude,3,0
+massive_f5ca1d1a35d5ec3b6a6c2f01,evaluation,Benzinga,2026-05-08,PFE,Health Care,507,6728,False,False,False,False,False,False,False,199,False,True,exclude,3,0
+massive_7cf8e47cb6c3b4050e6085ea,development,Benzinga,2026-03-31,PFE,Health Care,421,2568,False,False,False,False,True,True,False,200,False,True,development,4,1
+massive_016ad55fd560d7b8a077a5bd,evaluation,The Motley Fool,2026-04-07,PFE,Health Care,421,2039,False,False,False,False,True,True,True,201,False,False,exclude,3,0
+massive_4d5a15e45db3a406fd9a3c90,evaluation,The Motley Fool,2026-06-04,PFE,Health Care,391,3682,True,True,True,True,False,False,False,202,False,True,evaluation,4,0
+massive_737315f03eb7005eaeaa5a95,development,The Motley Fool,2026-07-08,PFE,Health Care,441,5300,False,False,False,False,False,True,True,203,False,True,exclude,3,0
+massive_3df9acf66f252947ff96375c,development,The Motley Fool,2026-07-08,PFE,Health Care,424,3013,False,True,False,True,False,True,False,204,False,True,exclude,3,1
+massive_aa71932641c1a8128e98ad56,evaluation,The Motley Fool,2026-06-26,PFE,Health Care,661,4766,False,True,False,False,True,True,False,205,False,False,evaluation,3,1
+massive_9a27c7fe7fbde2ca1e7975be,evaluation,The Motley Fool,2026-03-20,PFE,Health Care,445,3989,False,False,False,False,False,True,False,206,False,False,exclude,3,1
+massive_2d3ec835f532ddf7396ebad3,evaluation,Benzinga,2026-03-03,PFE,Health Care,406,2780,False,False,False,False,True,True,False,207,False,False,exclude,4,2
+massive_2127b0045f832b54393f8c62,development,The Motley Fool,2026-03-15,ABBV,Health Care,463,1988,False,False,False,False,False,True,True,208,False,True,development,3,0
+massive_cf2b8be03c5e41e7af408cd3,evaluation,Benzinga,2026-05-19,ABBV,Health Care,509,5961,False,False,False,False,False,False,False,209,False,True,exclude,3,0
+massive_c63b7a31b27cf7b20b3c8024,evaluation,The Motley Fool,2026-04-09,ABBV,Health Care,393,2297,False,False,False,True,False,False,True,210,False,False,exclude,3,0
+massive_74187a3b7b9ffcdb0dccff22,evaluation,The Motley Fool,2026-07-24,ABBV,Health Care,509,2677,False,False,False,False,True,True,False,211,False,False,evaluation,4,0
+massive_92cfea6d0778b67f1bc0b7cf,evaluation,The Motley Fool,2026-05-13,ABBV,Health Care,495,4277,False,False,False,False,False,True,False,212,False,False,exclude,3,0
+massive_d33dad11a0b31a521f5dc29c,evaluation,The Motley Fool,2026-03-18,ABBV,Health Care,420,3393,False,False,False,False,True,True,False,206,False,False,exclude,3,0
+massive_19ea41f2799f5e1397f37913,evaluation,The Motley Fool,2026-04-10,ABBV,Health Care,405,2601,False,True,False,True,True,True,False,196,True,False,exclude,4,1
+massive_b6b051ffad4730c6a58d3fb6,evaluation,Benzinga,2026-06-17,ABBV,Health Care,464,3470,False,False,False,False,False,False,False,213,False,False,evaluation,3,0
+massive_96b09893e5b1168b409adbb6,evaluation,The Motley Fool,2026-06-07,ABBV,Health Care,396,3225,False,False,False,False,True,True,True,214,False,False,evaluation,3,1
+massive_9aa2668f4680b86dafbc9677,development,The Motley Fool,2026-06-03,ABBV,Health Care,468,4336,False,False,False,False,True,True,False,215,False,True,exclude,3,0
+massive_11a9959b661881e06367051f,evaluation,The Motley Fool,2026-07-12,AMGN,Health Care,446,4127,False,False,False,False,True,True,False,216,False,False,evaluation,4,0
+massive_50d079d44057c272e555db1a,evaluation,The Motley Fool,2026-06-01,AMGN,Health Care,407,3245,False,False,False,False,False,True,True,217,False,False,evaluation,2,0
+massive_47352c9d25536f639e3cfe4e,development,The Motley Fool,2026-06-29,AMGN,Health Care,441,2356,False,False,False,False,True,True,False,218,False,True,exclude,4,0
+massive_95a238ab4b720ff4fc9a26b4,development,The Motley Fool,2026-05-23,AMGN,Health Care,346,1968,False,False,False,False,False,True,True,219,False,True,development,2,0
+massive_3ba3dcb0ad4ed4f90c247ce0,evaluation,The Motley Fool,2026-03-27,AMGN,Health Care,507,21845,False,False,False,False,False,True,True,220,False,False,exclude,2,0
+massive_ace53a8ae187af948fd5b9dc,evaluation,The Motley Fool,2026-03-12,AMGN,Health Care,495,3399,False,False,False,False,True,True,True,221,False,False,exclude,1,0
+massive_15072ed26f6eb490dd70bf0f,evaluation,Benzinga,2026-03-18,AMGN,Health Care,516,3841,False,False,False,False,False,False,False,222,False,False,exclude,4,0
+massive_d2d4c8f3da687b0bf3b27938,evaluation,The Motley Fool,2026-06-18,AMGN,Health Care,339,1650,False,False,False,False,True,True,False,223,False,False,evaluation,4,0
+massive_0cc056aec148333ee75754d0,evaluation,Benzinga,2026-04-13,AMGN,Health Care,501,2909,False,False,False,False,True,True,False,224,False,True,exclude,4,0
+massive_87b78ff4a5675df7cb91e198,evaluation,Benzinga,2026-05-15,AMGN,Health Care,476,2806,False,False,False,False,False,True,True,225,False,True,exclude,2,0
+massive_c47530bdedebe9ef1c1e17d9,evaluation,The Motley Fool,2026-05-05,GILD,Health Care,413,3322,False,False,False,False,False,True,False,226,False,False,exclude,4,0
+massive_3ad067d954702095dc5323d0,evaluation,The Motley Fool,2026-06-02,GILD,Health Care,375,2715,False,False,False,False,False,True,False,227,False,False,evaluation,4,0
+massive_f42fd62aae83725b8de6a3a5,evaluation,The Motley Fool,2026-07-04,GILD,Health Care,425,2775,False,False,False,False,True,True,False,228,False,False,evaluation,4,0
+massive_f79ca94d2170fe91e2c5e3f9,evaluation,The Motley Fool,2026-07-09,GILD,Health Care,498,3648,False,False,False,False,False,True,True,229,False,False,evaluation,1,0
+massive_e944baea489f76b0dab54f82,evaluation,The Motley Fool,2026-03-13,GILD,Health Care,464,3565,False,False,False,False,False,True,True,230,False,True,exclude,2,0
+massive_09ea7630ee547350a5e594ab,evaluation,Benzinga,2026-04-24,GILD,Health Care,583,4519,False,False,False,False,False,True,False,231,False,False,exclude,4,0
+massive_f40e5c71f04a0a0a685722f8,development,Benzinga,2026-06-12,GILD,Health Care,391,3775,False,False,False,False,False,True,True,232,False,False,exclude,2,0
+massive_34bfe0065cfd78b3e6257a55,evaluation,Benzinga,2026-04-01,GILD,Health Care,410,6514,False,False,False,False,False,False,False,233,False,False,exclude,4,0
+massive_81b298216e1332d799c8ec6d,development,The Motley Fool,2026-03-13,GILD,Health Care,463,2792,False,False,False,False,False,True,True,183,True,True,development,1,0
+massive_ce5ab3cba211d61211a24e9d,evaluation,Benzinga,2026-04-22,GILD,Health Care,387,3198,False,False,False,False,True,True,False,234,False,False,exclude,4,0
+massive_edd22959f3ad6edd029449d1,evaluation,The Motley Fool,2026-05-26,CAT,Industrials,429,4319,False,False,False,False,True,True,True,235,True,True,exclude,3,0
+massive_36e6c3117e2ab068e6b546e3,evaluation,The Motley Fool,2026-04-21,CAT,Industrials,504,2659,False,False,False,False,True,True,False,236,False,True,exclude,4,0
+massive_4738d5f800c8ac719bd81f13,evaluation,Benzinga,2026-03-30,CAT,Industrials,498,7374,False,False,False,False,False,False,True,233,False,True,exclude,3,0
+massive_c91bc37d586e12cb2f56e17a,development,The Motley Fool,2026-04-21,CAT,Industrials,431,3874,False,False,False,False,True,True,False,237,False,True,development,4,0
+massive_8da18996a8c67321ac4af815,evaluation,Benzinga,2026-05-13,CAT,Industrials,432,2163,False,False,False,False,True,True,False,238,False,False,exclude,4,0
+massive_c175dcc3248d5b881507a01a,evaluation,Benzinga,2026-05-27,CAT,Industrials,566,2714,False,False,False,False,True,True,True,239,False,False,exclude,3,0
+massive_4df5765ce163d732b8055c96,evaluation,Benzinga,2026-05-22,CAT,Industrials,352,2986,False,False,False,False,True,True,False,240,False,False,exclude,4,0
+massive_d0512cfb86e8dc6c4063a9ca,evaluation,The Motley Fool,2026-05-15,CAT,Industrials,555,2710,False,False,False,False,True,True,True,241,False,True,exclude,3,0
+massive_564f7537ba3a3381d8ed07dc,evaluation,The Motley Fool,2026-05-22,CAT,Industrials,429,3405,False,True,False,True,False,False,False,242,False,False,exclude,4,0
+massive_eaca6571f5e2f8b697804733,development,The Motley Fool,2026-03-07,CAT,Industrials,375,5105,False,False,False,False,True,True,True,6,False,True,development,3,0
+massive_7e5bde1e3e55769cdb4a7fb6,evaluation,Benzinga,2026-03-08,DE,Industrials,415,1764,False,False,False,False,False,True,True,243,False,False,exclude,2,0
+massive_1fdf16fecef4ef7e2c985b10,evaluation,The Motley Fool,2026-05-31,DE,Industrials,553,3391,False,True,False,True,False,True,False,244,False,False,exclude,4,0
+massive_28c07dc7bfedac0b18e5a280,evaluation,The Motley Fool,2026-06-29,DE,Industrials,611,4248,False,False,False,False,True,True,True,245,False,True,evaluation,3,0
+massive_eeefca8d31f9eb900f84428c,development,The Motley Fool,2026-07-21,DE,Industrials,455,3142,False,False,False,False,True,True,True,246,False,True,exclude,3,0
+massive_d560c8a3cacda2ae9e89a6a3,development,The Motley Fool,2026-04-20,DE,Industrials,424,3869,False,False,False,False,True,True,True,247,False,True,development,3,0
+massive_0f0958627b47a462a1fd5aa0,evaluation,The Motley Fool,2026-04-26,DE,Industrials,513,2637,False,False,False,False,True,True,False,236,False,False,exclude,4,0
+massive_5100fbfafeb10876e05c6181,evaluation,The Motley Fool,2026-03-20,DE,Industrials,404,3017,False,False,False,False,True,True,False,248,False,False,exclude,4,0
+massive_dcd1e35620b284478c152d09,evaluation,The Motley Fool,2026-03-22,DE,Industrials,470,3599,False,False,False,False,True,True,True,249,False,False,exclude,3,0
+massive_02774c67fb8b0ddedd12cbc5,evaluation,The Motley Fool,2026-03-14,DE,Industrials,511,3649,False,False,False,False,True,True,True,250,False,False,exclude,3,0
+massive_5f8e37704ecc7f1acac81191,evaluation,The Motley Fool,2026-03-15,DE,Industrials,453,3226,False,False,False,False,False,True,True,251,False,True,exclude,3,1
+massive_3b8b2b38874bafc7f2cf8f5b,evaluation,Benzinga,2026-06-05,UNP,Industrials,492,3665,False,False,False,False,True,True,False,252,False,True,evaluation,3,0
+massive_4edeeb880f4d8cec99170fa2,development,The Motley Fool,2026-04-29,UNP,Industrials,622,3685,False,False,False,False,False,True,True,253,False,True,development,3,1
+massive_e05d6afba593bf6d6cbd03df,evaluation,Benzinga,2026-03-27,UNP,Industrials,465,3471,False,False,False,False,True,True,True,254,False,False,exclude,3,0
+massive_539023bf4aff1a6049fa9db8,development,Benzinga,2026-04-08,UNP,Industrials,480,5991,False,False,False,False,False,True,False,255,False,True,development,3,0
+massive_2e6eba3acec06d811e0b3507,evaluation,The Motley Fool,2026-07-17,UNP,Industrials,610,6499,False,False,False,False,False,True,False,256,False,False,evaluation,3,1
+massive_262cf7ae5c93f5cbf11a208d,evaluation,The Motley Fool,2026-04-09,UNP,Industrials,464,3119,False,False,False,False,True,True,False,257,False,False,exclude,4,0
+massive_a20ff913cacd65d5a8ed05a8,evaluation,The Motley Fool,2026-07-08,UNP,Industrials,439,2290,False,False,False,False,True,True,False,258,False,True,evaluation,3,1
+massive_64956d2aac4013ef754e0718,evaluation,The Motley Fool,2026-03-14,UNP,Industrials,330,2897,False,False,False,False,True,True,False,259,False,False,exclude,3,0
+massive_3ea1024280f3969ae5ac7dcf,evaluation,The Motley Fool,2026-07-08,UNP,Industrials,538,2777,False,False,False,False,False,True,False,260,False,True,evaluation,3,0
+massive_e4ff2661fd95f63882d7f1e4,evaluation,Benzinga,2026-03-20,UNP,Industrials,465,3289,False,False,False,False,False,False,False,261,False,False,exclude,3,0
+massive_f115bf8cd34c717645580b00,evaluation,Benzinga,2026-04-15,BA,Industrials,427,3747,False,False,False,False,True,True,False,262,False,True,exclude,4,0
+massive_8fbfe4ce2a4ad77583e7c33a,evaluation,Benzinga,2026-05-14,BA,Industrials,580,3062,True,True,True,True,False,False,False,263,False,False,exclude,4,0
+massive_e2df548f6d78e3ebae165c2b,evaluation,Benzinga,2026-04-14,BA,Industrials,447,5244,False,False,False,False,True,True,False,264,False,False,exclude,3,0
+massive_09588439ca30478327626eb8,evaluation,Benzinga,2026-05-18,BA,Industrials,393,1784,False,False,False,False,True,True,False,265,False,False,exclude,3,1
+massive_a94485b2d24c802bf4b9f450,evaluation,The Motley Fool,2026-06-10,BA,Industrials,392,3257,False,False,False,False,False,True,False,266,False,False,evaluation,3,0
+massive_1211b03ba7093f17d446d93f,development,Benzinga,2026-06-16,BA,Industrials,483,3950,False,False,False,False,False,False,False,267,False,True,exclude,3,1
+massive_c9be95dde6d16fee02a001ea,evaluation,The Motley Fool,2026-04-02,BA,Industrials,438,3222,False,False,False,False,False,True,False,268,False,False,exclude,3,0
+massive_2120ceb8df998f3f3cadecf0,evaluation,The Motley Fool,2026-06-11,BA,Industrials,393,3616,False,True,False,True,False,False,False,269,False,True,evaluation,3,1
+massive_1a1278de1e5f8d15b0b7eead,evaluation,The Motley Fool,2026-03-05,BA,Industrials,485,1895,False,False,False,False,True,True,False,270,False,True,exclude,4,0
+massive_83ca16aa4adda6c241ffa3f9,development,The Motley Fool,2026-03-05,BA,Industrials,498,4159,False,True,False,True,False,False,False,271,False,True,development,4,0
+massive_4502fd18d7efc77577293aae,evaluation,Benzinga,2026-05-20,UPS,Industrials,472,3704,False,False,False,False,False,True,False,272,False,True,exclude,4,0
+massive_f71cac53fcd3d93b126f29cc,evaluation,Benzinga,2026-04-10,UPS,Industrials,404,2776,False,False,False,False,True,True,False,273,False,False,exclude,4,0
+massive_316ce438e86ea3dd87ae47c2,evaluation,Benzinga,2026-03-27,UPS,Industrials,372,5897,False,False,False,False,False,False,False,274,False,False,exclude,4,0
+massive_071df4130a44cee7b00b7143,evaluation,The Motley Fool,2026-07-16,UPS,Industrials,475,2701,False,False,False,False,True,True,False,275,False,False,evaluation,4,0
+massive_5d223870ee5760fc5e8fc978,evaluation,The Motley Fool,2026-05-04,UPS,Industrials,389,3319,False,False,False,False,False,True,True,276,False,True,exclude,2,0
+massive_3bed4283c2a662ca64a033f3,evaluation,The Motley Fool,2026-07-16,UPS,Industrials,464,3819,False,False,False,False,False,True,False,277,False,False,evaluation,4,0
+massive_a3e017e9c229dac572229699,development,Benzinga,2026-05-11,UPS,Industrials,365,3223,False,False,False,False,False,False,False,278,False,False,development,4,0
+massive_21cec6ad7522a4eca4cb02dc,development,Benzinga,2026-03-17,UPS,Industrials,510,6117,False,True,False,True,False,False,False,279,False,True,development,4,0
+massive_b8f3b78aa28fc99f04d7db52,evaluation,The Motley Fool,2026-03-19,UPS,Industrials,410,3941,False,False,False,False,True,True,False,280,False,False,exclude,4,0
+massive_372ee45e80b77e1335fcb03f,evaluation,Benzinga,2026-04-21,UPS,Industrials,620,2898,False,False,False,False,True,True,False,264,False,True,exclude,4,0
+massive_0d84e3429ae34a2ce5d66830,development,The Motley Fool,2026-05-04,LMT,Industrials,518,2623,False,False,False,False,True,True,False,281,False,True,development,4,0
+massive_a30988235f931b6171b54807,evaluation,Benzinga,2026-03-18,LMT,Industrials,464,6414,False,False,False,False,False,False,False,282,False,False,exclude,4,0
+massive_42e3ef6331a629df2fb9116d,evaluation,Benzinga,2026-03-05,LMT,Industrials,416,3468,False,False,False,False,True,True,False,283,False,True,exclude,4,0
+massive_0fb826c24c2fc7848101cea5,evaluation,The Motley Fool,2026-04-02,LMT,Industrials,417,3861,True,True,True,True,False,False,False,284,False,False,exclude,4,0
+massive_80151d04e6fe54cc3e841255,evaluation,Benzinga,2026-03-31,LMT,Industrials,537,3133,False,True,False,True,False,False,False,285,False,True,exclude,4,0
+massive_d85eb0dd6e4c44d6e6f2b3eb,evaluation,Benzinga,2026-03-24,LMT,Industrials,450,3848,False,False,False,False,True,True,False,286,False,False,exclude,4,0
+massive_ec57e85a57209a5d9aea2ff3,evaluation,The Motley Fool,2026-03-20,LMT,Industrials,461,2730,False,True,False,True,False,False,True,287,False,False,exclude,1,0
+massive_71d60d59b6bb511f7d5360b7,development,The Motley Fool,2026-03-16,LMT,Industrials,593,2392,False,False,False,False,True,True,False,288,False,True,development,4,0
+massive_eb774c656a53a4c7b5b5ecdf,evaluation,The Motley Fool,2026-04-17,LMT,Industrials,395,4852,False,True,False,True,False,False,False,289,False,False,exclude,4,0
+massive_9b25bc732ad7c6b50339dc85,development,The Motley Fool,2026-03-01,LMT,Industrials,396,3519,False,False,False,False,True,True,False,235,True,True,development,4,0

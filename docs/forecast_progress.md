@@ -1,0 +1,30 @@
+# Correlation forecast research through 5B
+
+**The largest gains came at five sessions.** The frozen v1 forecasts cut mean squared error on Fisher-transformed correlations by 14–17% at five sessions and 4–5% at one session. They still underestimate sharp market-wide increases. The news experiments have identified better article classifiers. Their effect on forecast error remains untested.
+
+## Four benchmarks for the next experiments
+
+Each number is a percentage reduction in mean squared error against the original registered quantitative forecast, before any news adjustment. ETF measures a stock against its industry fund. Leave-one-out (LOO) measures it against an equal-weighted basket of its other five industry peers.
+
+| Forecast | Frozen v1 model | Fisher z | Raw correlation |
+|---|---|---:|---:|
+| One session, ETF | Three equally weighted forecasts | 4.14% | 5.82% |
+| One session, LOO | Risk-based selection with daily calibration and overnight adjustment | 5.14% | 6.32% |
+| Five sessions, ETF | Four equally weighted forecasts | 14.47% | 17.40% |
+| Five sessions, LOO | Risk-based selection fitted separately for five sessions | 17.16% | 16.56% |
+
+The [matched comparisons](../experiments/forecast_transfer/selection/chosen.csv) cover 30 stocks, 501 one-session dates and 485 five-session starts from July 2024 through June 2026. We reused these dates for development. The [selection study](../experiments/forecast_transfer/selection/README.md) found that the last improvements over 2C were small enough that all four simultaneous 95% intervals included zero.
+
+## What changed
+
+- **Earnings and bias.** We recovered [advance dates and release sessions](../experiments/earnings_calendar/README.md) for 300 reports. Recent regular-session correlations and a post-earnings adjustment reduced [five-session LOO bias](../experiments/earnings_calendar/peer_bias/README.md). We [protected earnings windows](../experiments/forecast_transfer/protected/README.md) when updating calibration on ordinary days.
+- **Industries and history.** The base forecasts blend [75% pooled and 25% industry estimates](../experiments/forecast_transfer/industry/README.md). Adding [20 training stocks](../experiments/forecast_transfer/weighting/README.md) gave inconsistent results. The [2013 price extension](../experiments/forecast_transfer/extension/README.md) supplied longer-history alternatives for four industries. Gaps in SOXX coverage kept semiconductors on the original history.
+- **Market shocks.** [Overnight prices](../experiments/forecast_transfer/shocks/README.md) through 08:45 Eastern helped all four forecasts. [Macroeconomic surprises](../experiments/forecast_transfer/macro/README.md) added little beyond those prices. On [jump dates](../experiments/forecast_transfer/selection/robustness/README.md), five-session v1 forecasts still underestimated raw correlation by 0.081 for ETF and 0.097 for LOO. The 23 five-session starts cover only eight episodes.
+
+## What the news can tell us
+
+**5A.** The [coverage audit](../experiments/forecast_transfer/news/coverage/README.md) found selected stories on 98.6% of one-session stock-days, but only 36.2% had a visible company mention. On 1,601 stock-days the sole evidence came through shared stories. Routing also omitted 291 SPY-only articles. [Publication timestamps](../experiments/forecast_transfer/news/events/README.md) cannot establish when a provider first delivered a story or which version existed at 09:00.
+
+**5B.** On [158 matched evaluation articles](../experiments/forecast_transfer/news/README.md), four-group macro-F1 rose from 0.388 for FLAN to 0.620 for Qwen3 4B and 0.631 for Qwen3-Embedding-0.6B. Both used classifiers trained on 50 examples. The 4B model had lower probability error and the small encoder was faster. The references came from full-text GPT labels across only two publishers. No model met all four broader extraction thresholds.
+
+The [frozen research benchmarks](../experiments/forecast_transfer/selection/frozen/v1/manifest.json) remain separate from the [active registry](../models/active/registry.json). [Trading](trading_checkpoint.md) remains paused and the independent 2027 holdout remains sealed. See the [research roadmap](forecast_roadmap.md) for the next tests.

@@ -1,0 +1,9 @@
+{
+  "extra_stock_dates": 39000,
+  "hashes_checked": 757,
+  "original_stocks": 30,
+  "primary_scores_checked": 96,
+  "protected": 8744,
+  "test_stock_forecasts": 59160,
+  "training_stocks": 50
+}

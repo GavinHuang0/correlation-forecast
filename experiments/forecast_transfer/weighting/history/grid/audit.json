@@ -1,0 +1,60 @@
+{
+  "checks": {
+    "t1_etf": {
+      "dates": 501,
+      "jumps": 40,
+      "max_error_1A": 1.2135847882177586e-12,
+      "rows": 15030
+    },
+    "t1_loo": {
+      "dates": 501,
+      "jumps": 40,
+      "max_error_1A": 4.873879078104437e-13,
+      "rows": 15030
+    },
+    "t2_etf": {
+      "dates": 485,
+      "jumps": 23,
+      "max_error_1A": 4.0215053509484733e-13,
+      "rows": 14550
+    },
+    "t2_loo": {
+      "dates": 485,
+      "jumps": 23,
+      "max_error_1A": 4.4797499043625066e-13,
+      "rows": 14550
+    }
+  },
+  "files": {
+    "config/price_expansion.json": "0083e321b76ffe92e7ee5011219ddcaf3d9df506e868f87b41fb859673b457eb",
+    "config/quant_training_protocol_v2.json": "fa0ab9ca6992f480d7e8c000644cc95c12cfabbc1c4d98bed90e381e5ec39014",
+    "data/features/quant/training_v2/modeling_panel.parquet": "e1fa58f54633a5fdff65ccd16a27f738b3b79451b35cf9cd66f4d0aeb898dc11",
+    "experiments/forecast_transfer/expansion/sensitivity/scores.csv": "429dbefdd8c31c6963ed60673effff8225ede8c07c07a06480f8853accb7c732",
+    "experiments/forecast_transfer/weighting/history/grid/fits.csv": "fbcc5470348ac77f2fe3563a337b57e208d3bd551dd359a2dcd417aab3fe8e3b",
+    "experiments/forecast_transfer/weighting/history/grid/grid.csv": "644ff1db9063b2977349197b7532ad90da37350b0722eb0174d3fc1ae1aa5d07",
+    "experiments/forecast_transfer/weighting/history/grid/interactions.csv": "1479fb504c5a467c529810148eda53dd3ea5b909babe04f83cd2476a5c011be1",
+    "experiments/forecast_transfer/weighting/history/grid/scores.csv": "0eda8bce90eb0cd2c3e9346a39c25b6dfcee0b29af8a7834261d21458a6130c9",
+    "experiments/forecast_transfer/weighting/history/grid/segments.csv": "c155aae55c8f5a3fcbfebd1d670f961f1c546296b94f048095bc055e07500ecc",
+    "outputs/forecast_transfer/expansion/context.parquet": "558439e849e13f04f5ebb965b6b58a94366bace14d11d55cbd16ea1b3311ddd9",
+    "outputs/forecast_transfer/expansion/core.parquet": "d1b7d05ac9e7aae57f4b6fe05cbe582a14558f1d83234099c47f4b37d082196e",
+    "outputs/forecast_transfer/expansion/final/t1_etf.parquet": "1c30bc76b6011906d6b81e5a1037fae0035428910cca4ab7abf65eacc727cf31",
+    "outputs/forecast_transfer/expansion/final/t1_loo.parquet": "193e7b1ab0c14b78d867375816b8c11368d32f3fc6da369fdf90bceb62ad3707",
+    "outputs/forecast_transfer/expansion/final/t2_etf.parquet": "ed9530bca962ee328f9c2f2fbf412dd4ae7b6c17089743c6ab87c09129790724",
+    "outputs/forecast_transfer/expansion/final/t2_loo.parquet": "83b6767446b32c4da761953153d536a42ce04e68869e25acba2a16b10820dccf",
+    "outputs/forecast_transfer/history.parquet": "a5816177217f0a3b92078cec2bbee5e0564e67cb081109fe9de1c70c034f3305",
+    "outputs/forecast_transfer/learning/grid/t1_etf.parquet": "c86021e8cf2a92eda6afdf470f50349f9f41e83624326c8d32f120806d3347b4",
+    "outputs/forecast_transfer/learning/grid/t1_loo.parquet": "f7d031691ce3149a591a15c1758a4ed147130ca5f70463f310c6b07bd397ab1e",
+    "outputs/forecast_transfer/learning/grid/t2_etf.parquet": "c727c492273d9d5736c260cf13fa402207264d1310186d760c60c43eb5f188a4",
+    "outputs/forecast_transfer/learning/grid/t2_loo.parquet": "210127c24faa1eea86c55eae34bd04fb0e3483964216fa7b150b1230ffcead96",
+    "outputs/forecast_transfer/weighting/history/grid/t1_etf.parquet": "6787d416de671104759dfc5a7ea444779a71085a647d96903a28dc35d926bf3b",
+    "outputs/forecast_transfer/weighting/history/grid/t1_loo.parquet": "84501c28e6428146ff0aa589dbefea13fd3cf0427802c67d6a6fde6b58865431",
+    "outputs/forecast_transfer/weighting/history/grid/t2_etf.parquet": "636cbed835eefe51a8b14ddd5ddd8c45eb5f584aec57a97ba391169621172307",
+    "outputs/forecast_transfer/weighting/history/grid/t2_loo.parquet": "087b815c5501880ae1430c31c8e849aab96da029b260aa1fccbb2abed96d985c",
+    "scripts/expansion_fit.py": "5a8090d45acde1d430b172b8ebecd67a9a008b2a00897ba8c1e2b00cf1497a9f",
+    "scripts/expansion_sensitivity.py": "edd7aaa7ab4c5b62d31cc97233644477e95cc701907d31b32b4947c0e6c9484e",
+    "scripts/learning_evidence.py": "1d6c9668ec08994f23e950dd4ff76c5de395d367450259b6fced6075364ffa9b",
+    "scripts/learning_grid.py": "d36634dbef877e3d9125e82ba663ba56cdbd37b24c81a5b3c7ff42a871958676",
+    "scripts/weight_history_grid.py": "d6180c68d6f84a296a1410c50b3d7cc61a4f52a6bd5503d8e6f16515b7419fed"
+  },
+  "max_difference_1B1": 5.05504093445408e-11
+}

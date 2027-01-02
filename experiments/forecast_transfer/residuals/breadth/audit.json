@@ -1,0 +1,21 @@
+{
+  "inputs": {
+    "data/features/quant/training_v2/modeling_panel.parquet": "e1fa58f54633a5fdff65ccd16a27f738b3b79451b35cf9cd66f4d0aeb898dc11",
+    "data/prices/alpaca/calendar/2016-01-01_2026-06-30.json": "941056352b9ef21db689ea91787e6903f2ebb65017301ddfa1f518c6887c42e0",
+    "outputs/forecast_transfer/components/history.parquet": "7f7cbcf85fecae35345a45938c53dba9dafa4070917f36742dc3fca3a5306bed",
+    "outputs/forecast_transfer/protected/t1_etf.parquet": "084477f3139949b3e7c00553cf8261e34dde98870c81b4a7a60226779b83c80d",
+    "outputs/forecast_transfer/protected/t1_loo.parquet": "5a4e5ca5deaaed243d14c647bf7b042162afceed05b45f2206dd62bba5ffd343",
+    "outputs/forecast_transfer/protected/t2_etf.parquet": "ebb61897f80dcfb5e521fce2ee70780691a766aca3d7fde631e1a8270a623d98",
+    "outputs/forecast_transfer/protected/t2_loo.parquet": "6ac74cf49df0861594320e5fb5732d8545c6dc10c779bdfa0226bcfff3fe0f63"
+  },
+  "latest_close_et": "08:45",
+  "max_abs_reconciliation_error": 0.0,
+  "min_available": 21,
+  "missing_0845": 1409,
+  "penalty": 0.1,
+  "premarket_days": 645,
+  "premarket_digest": "98e0c5c2282b6b997c195657bc5f605822ca36b4ef2f678c917d04a885bafb31",
+  "regular_digest": "ecbf2a200c30f63012a24a1a8e3be101e442c67ed9e67b660d012e20e4c939e2",
+  "rows": 18750,
+  "stale_sessions": 20
+}

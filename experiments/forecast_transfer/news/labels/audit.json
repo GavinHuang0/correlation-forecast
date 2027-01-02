@@ -1,0 +1,99 @@
+{
+  "alpha_matches": 1,
+  "chronological_publishers": {
+    "development": {
+      "Benzinga": 15,
+      "The Motley Fool": 37
+    },
+    "evaluation": {
+      "Benzinga": 11,
+      "The Motley Fool": 61
+    }
+  },
+  "chronological_split": {
+    "development": 52,
+    "evaluation": 72,
+    "exclude": 176
+  },
+  "clusters": 290,
+  "common_confirmed_macro_eval": 35,
+  "duplicate_full_bodies": 0,
+  "duplicate_title_descriptions": 0,
+  "duplicate_titles": 0,
+  "eval_after_all_dev": 3,
+  "files": {
+    "annotations/chatgpt_5_6_sol_reference_coarse_v0_2.jsonl": "d765d236c423a7f3ccebcc1c9b3336462458b40862c69f554e01a6fa4bd97ce1",
+    "annotations/news_provider_fulltext/v1_0/gpt_5_6_sol_silver.jsonl": "6536f25228706ce5d70c9556a266bdae74f21be613573c3fc2a2ba5a8bd0fb70",
+    "annotations/news_provider_fulltext/v1_0/gpt_5_6_sol_silver.manifest.json": "190f9b77ee8a67c8995bb5288ae63761d078e40a54cdbf4c576246eb7873845c",
+    "annotations/news_provider_fulltext/v1_0/parts/batch_001.jsonl": "eb6df5090668e9e68d32d211ad533a1a0c2403a50c87ca9265bfd87c04ae1820",
+    "annotations/news_provider_fulltext/v1_0/parts/batch_002.jsonl": "cca6dca5dcb7b8e92c8030ce2fe28fbc4966adc984cfd7905130680cae8f1b93",
+    "annotations/news_provider_fulltext/v1_0/parts/batch_003.jsonl": "219543b8a8fc865185519d7580bdc27c439e56fe9dca9cff82e74053fa80d046",
+    "annotations/news_provider_fulltext/v1_0/parts/batch_004.jsonl": "bbf3d4b11039d30df2ef34ee9cba390fdf69d2cfc9c495ecb281322e1e62e760",
+    "annotations/news_provider_fulltext/v1_0/parts/batch_005.jsonl": "3959d254dd9a6468056b7770528473209e2e814034d07cb13058d3bd10938a49",
+    "annotations/news_provider_fulltext/v1_0/parts/batch_006.jsonl": "8a824154570015a225a172398aee714ee6d96e62d0be1f0fa343a954e9fb2678",
+    "annotations/news_provider_fulltext/v1_0/parts/batch_007.jsonl": "c28d935858549d762649d7c2418d6d04151fa73df5ad8b064e5d43e728463de6",
+    "annotations/news_provider_fulltext/v1_0/parts/batch_008.jsonl": "b9cf62f6ffa8fbb6677792a39e4862efa6a54da2293151c287eb30537b963b27",
+    "annotations/news_provider_fulltext/v1_0/parts/batch_009.jsonl": "b98d05dec2c07c4ea6dc18e5a4ec473e5fac57c9b39dbddf58cc08f9749f6ef0",
+    "annotations/news_provider_fulltext/v1_0/parts/batch_010.jsonl": "4207a35587272bb69136826308ec0e64c9a7fd7b753fb685133288ff49f7f9d3",
+    "annotations/news_provider_fulltext/v1_0/parts/batch_011.jsonl": "98790faaa7b286204e9d9c9859e639eb609eecd11ba103989cc5a03f66bcc661",
+    "annotations/news_provider_fulltext/v1_0/parts/batch_012.jsonl": "e6706f29a8e141de58648fd02314dcaa272274da168c84c0c81bd44f89211dfe",
+    "annotations/news_provider_fulltext/v1_0/parts/batch_013.jsonl": "8f5ebf1a4d9bcb916f6d9b9fc8de6cff1f1e124713ba5618edaad2bedb0f08a1",
+    "annotations/news_provider_fulltext/v1_0/parts/batch_014.jsonl": "93ee04a50d08d812e4531d03004f29d94f02d539dbb46826fb21d58d904bc0c7",
+    "annotations/news_provider_fulltext/v1_0/parts/batch_015.jsonl": "fb347a96b8b0d432c4b9bbf47ff275eb8d1342dabb3cf9332c6bbec120cbe10e",
+    "config/news_deterministic_v2_static_rules.json": "3f507da8ebbee8c2237962ea24c6bb62c66050b0e11d1f0c3cc6a988adcccd66",
+    "config/news_feature_schema_coarse.json": "201e19a0f2b9723e690c3a62eb145213b7e6d8c106a09e0da7374b71830d05fa",
+    "config/news_target_universe_30.json": "18075f33e372e47cd4cddfc33936435797bff682bc55ad5ee927f50704b286c8",
+    "data/benchmarks/news_text_ablation_300/v1/alpha_summary.jsonl": "998f052fb77b178f10c3a4074140d673ee2a8727d564780b84e3a9ede0a1036f",
+    "data/benchmarks/news_text_ablation_300/v1/gpt_batches/batch_001.jsonl": "791adcc2da4d3cdaa783ee3ad93c700f6ebb6b65580539fc1290501ccd66c3e3",
+    "data/benchmarks/news_text_ablation_300/v1/gpt_batches/batch_002.jsonl": "657fee62b4c09024d4bf7749d27ee160a78019c306e325358464aa0533eb41ec",
+    "data/benchmarks/news_text_ablation_300/v1/gpt_batches/batch_003.jsonl": "c5d6384d38c7b0adc5252a8befb652bffc3df7628858cfd61629d784336c24cc",
+    "data/benchmarks/news_text_ablation_300/v1/gpt_batches/batch_004.jsonl": "71626504efacc9f1a2c5bbb13f9badb57a839dbc31a566d883ef0172fe5db09e",
+    "data/benchmarks/news_text_ablation_300/v1/gpt_batches/batch_005.jsonl": "8776dd81aa421eff939185dd862922dadca34562d69a25ef1d54d513b839ace1",
+    "data/benchmarks/news_text_ablation_300/v1/gpt_batches/batch_006.jsonl": "cd8ee5a2f8258b3cd8cb390c1b44f994fc7ea6cebea194649855ac0a284741ad",
+    "data/benchmarks/news_text_ablation_300/v1/gpt_batches/batch_007.jsonl": "0f8f0e8c8934411973ea4bbf6952df39b07003ea8ad2e2b20968e67acd0215c8",
+    "data/benchmarks/news_text_ablation_300/v1/gpt_batches/batch_008.jsonl": "e1f4ef33d0113c757a5acadbbb3cb0a4daa67486eae1d3d42255eb399d0bf591",
+    "data/benchmarks/news_text_ablation_300/v1/gpt_batches/batch_009.jsonl": "e399f96444f1651194851e51b5287fd485528093ab5f5bd2e9ccd4e31a2445ee",
+    "data/benchmarks/news_text_ablation_300/v1/gpt_batches/batch_010.jsonl": "84e9765b991ac4b0ab99d8aa4d1e6b1133d4d23262daf2e542685d5965d71c83",
+    "data/benchmarks/news_text_ablation_300/v1/gpt_batches/batch_011.jsonl": "722b23431bfcf0355cf46ceb5c3c5f804006976fbae9ca24fadb1dfb2c3040c0",
+    "data/benchmarks/news_text_ablation_300/v1/gpt_batches/batch_012.jsonl": "9b02e66ddbf33a15f04e6b2063852c2610d2366828e09c38c35554e0806dd490",
+    "data/benchmarks/news_text_ablation_300/v1/gpt_batches/batch_013.jsonl": "44d3bbb56a49a96c1cc9f33da5300e7e9dd60c4ca27bd4391f599dae6635f857",
+    "data/benchmarks/news_text_ablation_300/v1/gpt_batches/batch_014.jsonl": "86916c78faa56a62403773f8230a0be744a87a866b3b3c95668a3db1c2fc368d",
+    "data/benchmarks/news_text_ablation_300/v1/gpt_batches/batch_015.jsonl": "ce277cc46b84d396294fac1afcfdf9941951f489ccb78f248ba168f491fba898",
+    "data/benchmarks/news_text_ablation_300/v1/manifest.json": "dc3b8fcefe3c48effff901d3b1cfd2b461f1bd4db0b44f1bcc9ea2e367145857",
+    "data/benchmarks/news_text_ablation_300/v1/massive_description.jsonl": "24dc9de18dc6123ad26ad5fd21b4e46175b695a220fbd85a089d9394c74ce2a4",
+    "experiments/forecast_transfer/news/labels/coverage.csv": "5265f7611ebe213f0ad13d8d77d400292660a283038bddaa6edb8595f590d800",
+    "experiments/forecast_transfer/news/labels/evidence.csv": "275c13d88ed0946c31ea040346d96605b79513347c7abbaa995c61ddb26f3e7e",
+    "experiments/forecast_transfer/news/labels/shortcut_predictions.csv": "e88a910ed7e559bcf415d84839e02b95f96d8c7ff47705d58245115a2918b082",
+    "experiments/forecast_transfer/news/labels/shortcuts.csv": "c9783a6616902256e0e16117d236d0352e2f9fc0887423c2580b88a4a2e8169e",
+    "experiments/forecast_transfer/news/labels/splits.csv": "85579d7ed86e23149a7c635d68deaf84db8d48604a018eae32567474f77eafad",
+    "experiments/forecast_transfer/news/labels/support.csv": "c6394dae68a4d3140179d2747388d959f4314d1a1aa199cff34ade8201cc0f76",
+    "outputs/flan_t5/shared/benchmark_300/annotation_batches/all_inputs.jsonl": "7254ae0efc78e6698161f1b9a638c232c1f511a160492b77810fb8949b7842d6"
+  },
+  "july_evaluation_publishers": {
+    "The Motley Fool": 34
+  },
+  "largest_cluster": 2,
+  "macro_eval_scope": {
+    "common": 58,
+    "mixed": 9,
+    "unclear": 3
+  },
+  "macro_eval_status": {
+    "anticipated": 7,
+    "confirmed": 43,
+    "rumor_or_opinion": 20
+  },
+  "older_alpha": {
+    "first": "2024-01-02",
+    "last": "2024-12-27",
+    "publishers": 132,
+    "rows": 300
+  },
+  "selection_eligibility": {
+    "eligible": 399,
+    "missing_massive_description": 1840,
+    "no_fulltext_match": 4778,
+    "not_post_cutoff": 75614
+  },
+  "shared_clusters": 3
+}

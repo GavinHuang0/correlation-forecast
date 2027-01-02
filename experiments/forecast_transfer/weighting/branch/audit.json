@@ -1,0 +1,20 @@
+{
+  "files": {
+    "outputs/forecast_transfer/weighting/branch/base/t1_etf.parquet": "9bed5752cfcc0ba75c2b8e2d7639088a57751f10a7134c58d66e069163d3ce84",
+    "outputs/forecast_transfer/weighting/branch/base/t1_loo.parquet": "ce9b79477172609b623db53b38766fec5fcfc5a9b94f8ec9c888974ce7d69504",
+    "outputs/forecast_transfer/weighting/branch/base/t2_etf.parquet": "9dc4dcaba6542f17cdbbb0f19e15503480e2f1d695091785663bb127a9dc9579",
+    "outputs/forecast_transfer/weighting/branch/base/t2_loo.parquet": "8ddedeeef4d21cc13d53f50cb8f34c85aa89abf8b6c2d3e51eab5c674a6e0807",
+    "outputs/forecast_transfer/weighting/branch/final/t1_etf.parquet": "b825131ff56ebebed3890c647338d99c0c6965db016f2f4a282ee382d17064f1",
+    "outputs/forecast_transfer/weighting/branch/final/t1_loo.parquet": "d835921ad63a8df1821bb5d814462ab89667ce1b596e7595431cc56d59c32aad",
+    "outputs/forecast_transfer/weighting/branch/final/t2_etf.parquet": "ededf9463ed28a145ad12906575cd2d2b0129a28508b2dc9054ee0f0802464d1",
+    "outputs/forecast_transfer/weighting/branch/final/t2_loo.parquet": "f58b2d0644fd0d23965ac01ffda330cbaeda85f9b516c737f3c0d5a8c3c470b3",
+    "outputs/forecast_transfer/weighting/uniform/base/t1_etf.parquet": "9ec7a86fce15e0aa1f7de1982063526615f3b8e05d6f3f314cf4442f98309615",
+    "outputs/forecast_transfer/weighting/uniform/base/t1_loo.parquet": "fc489fcb33f49b7192b1c56f872eb5a47ce69b2cfb3a9c9a7b924ac8966d16cc",
+    "outputs/forecast_transfer/weighting/uniform/base/t2_etf.parquet": "5dc7d161131ae77e166b415be95f7fb02055d4643ed88574cd046017070d45ef",
+    "outputs/forecast_transfer/weighting/uniform/base/t2_loo.parquet": "64f232cca9edc895fca1fae4b8b098ce714cd75edf9b3f275f2f061f54ac60c0",
+    "outputs/forecast_transfer/weighting/uniform/final/t1_etf.parquet": "2d3da546907bb27c75abfff713a71afbce507dfb268cbfa4d84dc8b88026e5c3",
+    "outputs/forecast_transfer/weighting/uniform/final/t1_loo.parquet": "1e968a0bf988ce1e1e50d0bb87c2b44bf967a0bfdeaca005d7c2fd4e39777ff0",
+    "outputs/forecast_transfer/weighting/uniform/final/t2_etf.parquet": "30618ada74c80d5167ef5761d544c4f21dc35e39c31484de96715022991fb2b7",
+    "outputs/forecast_transfer/weighting/uniform/final/t2_loo.parquet": "06deb4d3030346f80cd385025c7c726fafda47683d463fbc9545152519c239cd"
+  }
+}

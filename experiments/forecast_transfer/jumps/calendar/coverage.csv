@@ -1,0 +1,6 @@
+year,cal_cpi,cal_jobs,cal_ppi,cal_other,cal_major,cal_fed_prev,cal_recent,lag_major,lag_fed,release_major_today,release_bls_today,sched_fed,sched_late,sched_major_next4,sched_fed_next4,sched_complete5
+2022,2,2,2,4,6,2,24,6,2,6,8,2,2,21,5,42
+2023,12,12,12,23,36,8,132,36,8,35,47,8,16,102,32,250
+2024,12,12,12,23,36,8,129,36,8,36,48,8,16,104,32,252
+2025,11,11,10,22,32,8,120,32,8,32,42,8,15,94,32,250
+2026,6,6,7,16,19,4,69,19,4,18,26,4,10,57,16,119

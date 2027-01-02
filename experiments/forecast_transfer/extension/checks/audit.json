@@ -1,0 +1,17 @@
+{
+  "files": {
+    "experiments/forecast_transfer/extension/checks/t1_loo.csv": "a1f544d9e1fe75c3d6dd9d82fdd0869b787ad2611378b15ce1bbd39c4a28e902",
+    "experiments/forecast_transfer/extension/checks/t2_etf.csv": "277b10cd7d312820d0ecee0b694314f32c64996cbe50a4030485f7a92d4acfe3",
+    "experiments/forecast_transfer/extension/checks/t2_loo.csv": "7f5c0d77040678e32eccb33569f4370ce7ec038e3139b4fbb6cf297e82bfffb4",
+    "outputs/forecast_transfer/adaptation/final/t1_loo.parquet": "2493de8ee564cc9e218c55c8fc0a8e70c3358ecd1273b1864dcd34a151b6c80f",
+    "outputs/forecast_transfer/adaptation/final/t2_etf.parquet": "ad4c7f863148e3679464e49cc9c2d2efa098926811a183f37908cf80c6ff2d5a",
+    "outputs/forecast_transfer/adaptation/final/t2_loo.parquet": "f633b0ee75755e16129241f149835d9f56f9b9123c4671fb867c807c986831d7",
+    "outputs/forecast_transfer/extension/checks/base/t1_loo.parquet": "718e02122344bf5d8df3d2bf30ba9335bc5f384d7880fcc294850c66a1236dfe",
+    "outputs/forecast_transfer/extension/checks/base/t2_etf.parquet": "c1cf7de9a899eccc0da7bf41aa15616cfb7bc95d4a271d7d35222c2abb8d0749",
+    "outputs/forecast_transfer/extension/checks/base/t2_loo.parquet": "30f2fcb16dc6d759e450e25f479eda28b3fa67faaef90a433760d3090ba07bb7",
+    "outputs/forecast_transfer/extension/checks/final/t1_loo.parquet": "11f82a79602f07214ff0bc5e0e76439fab96eedaf8ea2ea1c9cf89b40fce045a",
+    "outputs/forecast_transfer/extension/checks/final/t2_etf.parquet": "14f96cf3f65ebf0b4e28bd10ba37900b8d7b204415fdfc973c1f160d6bee04e4",
+    "outputs/forecast_transfer/extension/checks/final/t2_loo.parquet": "ec27111facd8525802dd1fbb624d72c0a01c7f2adedbf5ca3fddfab8f79ea0c4",
+    "outputs/forecast_transfer/extension/training.parquet": "97de383d6790325fe9ecff156891f21bd5ac7401ab6c3fa01918fa8c3d7b658f"
+  }
+}

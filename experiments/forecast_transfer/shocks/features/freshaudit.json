@@ -1,0 +1,25 @@
+{
+  "days": 917,
+  "digests": {
+    "premarket": "66aac2bc9c921d18a277464bc84219222fab20bdab93c4c275073331b67e27c2",
+    "regular": "1f204fd16938c9fcd4da4aeb138c79f01d28cabf9863d4fd3c21006b8a4c45ca"
+  },
+  "early_closes": 9,
+  "files": {
+    "config/price_universe.json": "05c0ed6b3cdab421f103f6846f1bb9706c33007e8c23799fd6e28bb2c6a85d46",
+    "data/prices/alpaca/calendar/2016-01-01_2026-06-30.json": "941056352b9ef21db689ea91787e6903f2ebb65017301ddfa1f518c6887c42e0",
+    "experiments/forecast_transfer/shocks/features/freshcalendar.csv": "c16843b6beb3fa49d78fc61b2852b4f92420c8e7ac79717d136ca468fd5a0321",
+    "experiments/forecast_transfer/shocks/features/freshcoverage.csv": "4f3a503d49be663772a75e46f609fff1f4d97e794b6900efcfa4f18bb51003dd",
+    "outputs/forecast_transfer/jumps/response.parquet": "edb9903cb013a2f57dab4657471770c01cd043dd7c5887d76689e9764753a2e0",
+    "outputs/forecast_transfer/shocks/features/freshmarket.parquet": "38432b5c8c84813762c4abcaf55b158675830acbe1b97734f38106f9cf9e7b3c",
+    "outputs/forecast_transfer/shocks/features/freshstocks.parquet": "fcb96d76d208d16cdabf7c1b1890bc8963bb0682788bd41beacaa2b42430336d"
+  },
+  "first": "2022-11-01",
+  "last": "2026-06-30",
+  "latest_close_et": "08:45",
+  "premarket_files": 917,
+  "prior_max": "2026-06-29",
+  "prior_min": "2022-10-31",
+  "regular_files": 180,
+  "rows": 27510
+}

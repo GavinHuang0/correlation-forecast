@@ -1,0 +1,15 @@
+{
+  "files": {
+    "config/quant_training_protocol_v2.json": "fa0ab9ca6992f480d7e8c000644cc95c12cfabbc1c4d98bed90e381e5ec39014",
+    "data/features/quant/training_v2/modeling_panel.parquet": "e1fa58f54633a5fdff65ccd16a27f738b3b79451b35cf9cd66f4d0aeb898dc11",
+    "experiments/forecast_transfer/adaptation/stress/omit/t1_etf.csv": "0aea9ceb440516c608d00fad18d82ec86d713f728c8144aa435d2816d282172f",
+    "experiments/forecast_transfer/adaptation/stress/omit/t1_loo.csv": "f17384a24f7a7aacd01f5b82b840187dbdb3f5c6c41acf20a95286a1f7a846ee",
+    "experiments/forecast_transfer/adaptation/stress/omit/t2_etf.csv": "6d472b4018be8d8079983ecaaae4d6533df77079df9475ad8a906c191a8a036c",
+    "experiments/forecast_transfer/adaptation/stress/omit/t2_loo.csv": "71d9b05500fd165400bf5d88e910e4c0e47eca1ff950a4d7b445ebdd395563b2",
+    "outputs/forecast_transfer/adaptation/stress/omit/t1_etf.parquet": "fa3388a4c2fd66bcb6a33ccb8e2ee562c64117b47bc5dc9905d414056f87453e",
+    "outputs/forecast_transfer/adaptation/stress/omit/t1_loo.parquet": "a4bb8c2b2422700035dff67fcf98f2c82ff87914f3d833bbaeb280957914eb35",
+    "outputs/forecast_transfer/adaptation/stress/omit/t2_etf.parquet": "fec0214b2e23a29ebc553f8ea90b669fa7dbb6acc578bb8633942b8f65faa157",
+    "outputs/forecast_transfer/adaptation/stress/omit/t2_loo.parquet": "a912f025c30947dd439264d06d005095ead51c9ca02a0e2787dfd2af5d115774",
+    "outputs/forecast_transfer/history.parquet": "a5816177217f0a3b92078cec2bbee5e0564e67cb081109fe9de1c70c034f3305"
+  }
+}

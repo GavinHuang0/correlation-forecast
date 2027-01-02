@@ -1,0 +1,37 @@
+{
+  "input_sha256": {
+    "data/external/earnings_calendar/edgar/quant500.csv": "a86f0cf091604048bf85072afbe5bebb93bbf8065b49b82d3aa1c2bf75ca03a7",
+    "data/external/earnings_calendar/events.csv": "2ca4ecd562b41e577041701103e877f083d32543d447d6f7d680eb950fc2fd81",
+    "data/external/earnings_calendar/release_sessions.csv": "b7620f43643ac1af90675a7673ac77b2482d1392f2cad45b090e878bbadd775e",
+    "data/features/quant/training_v2/modeling_panel.parquet": "e1fa58f54633a5fdff65ccd16a27f738b3b79451b35cf9cd66f4d0aeb898dc11",
+    "data/prices/alpaca/calendar/2016-01-01_2026-06-30.json": "941056352b9ef21db689ea91787e6903f2ebb65017301ddfa1f518c6887c42e0",
+    "experiments/earnings_calendar/persistence/inputs.json": "fc555b886e77f7b965b4d7ad069a24a6967f5f3d9590d56fdfc74c732a5491fb",
+    "experiments/forecast_transfer/protected/PLAN.md": "3848edec8f350a1ed97bc714d27e341e4fddfc9206cbc18f1b2f744ba234e90d",
+    "outputs/earnings_calendar/peer_bias/core/predictions.parquet": "0453cbb3e4c553931c0a8b5e1c28be369165d0633417771cfef6e21f7912ffdd",
+    "outputs/earnings_calendar/peer_bias/predictions.parquet": "6444dad12a0cdfe5fe292d65fdc28d9b0eaa9a7a2284a7205ae3c7439e3340e1",
+    "outputs/earnings_calendar/persistence/predictions.parquet": "4e85aaa45467a5c5af7e8799f9d8c29fe2090120a1155888001f2edc401a5f5b",
+    "outputs/forecast_transfer/protected/coefficients/t1_etf.parquet": "34aed4159c0f2ff8bfd64e95f705f5c865ce23f3603e2cd69a2dd8ec245cc465",
+    "outputs/forecast_transfer/protected/coefficients/t1_loo.parquet": "a5aedea386938a2f9a0b1b247fdb55f97a6207c1d2c6fb7fa1356241938ed86e",
+    "outputs/forecast_transfer/protected/coefficients/t2_etf.parquet": "ce4ca172d492d3f4a2501cee76e1c5762db655c93aa7b1bb44abf0bd0b700f4a",
+    "outputs/forecast_transfer/protected/coefficients/t2_loo.parquet": "3a890780f62bf09dd97a0d9d482e202c7adcbe0629a8f3ed45ca3ab837638afb",
+    "outputs/forecast_transfer/regimes/adaptive/t1_etf.parquet": "e49f3f415671327d6febcb4394760c9efc056a695b019cec8dc80becb27eeb6b",
+    "outputs/forecast_transfer/regimes/adaptive/t1_loo.parquet": "ea7d9c838bda598a22659fb6cacdd660267539a34cbe0b18cc79c23e73673a5b",
+    "outputs/forecast_transfer/regimes/adaptive/t2_etf.parquet": "178cfee55bbd571856dcc903626f9e02aca447bea8daea8df21c1b0c7921e771",
+    "outputs/forecast_transfer/regimes/adaptive/t2_loo.parquet": "93b8647a0e67b29c4c48d5570edb7007662efc17647ffa558ecb1c98c0d2844a",
+    "outputs/forecast_transfer/transfer/t1_etf.parquet": "fdb0ee2d8a7ff46e66ffe77d5ef2a89e5231b850e2d88a2e08c61468cc46bf93",
+    "outputs/forecast_transfer/transfer/t1_loo.parquet": "068869fe31b19dfddb52ca761a7cc5ff94aa3663ca84a370bf9a8fbfe5cb10ea",
+    "outputs/forecast_transfer/transfer/t2_etf.parquet": "4051b4ad0faf74232a0b54c3ff84db316f0f31d7648a5610967a0579e20801d7"
+  },
+  "max_replay_error": {
+    "t1_etf": 0.0,
+    "t1_loo": 0.0,
+    "t2_etf": 0.0,
+    "t2_loo": 0.0
+  },
+  "output_sha256": {
+    "outputs/forecast_transfer/protected/t1_etf.parquet": "084477f3139949b3e7c00553cf8261e34dde98870c81b4a7a60226779b83c80d",
+    "outputs/forecast_transfer/protected/t1_loo.parquet": "5a4e5ca5deaaed243d14c647bf7b042162afceed05b45f2206dd62bba5ffd343",
+    "outputs/forecast_transfer/protected/t2_etf.parquet": "ebb61897f80dcfb5e521fce2ee70780691a766aca3d7fde631e1a8270a623d98",
+    "outputs/forecast_transfer/protected/t2_loo.parquet": "6ac74cf49df0861594320e5fb5732d8545c6dc10c779bdfa0226bcfff3fe0f63"
+  }
+}

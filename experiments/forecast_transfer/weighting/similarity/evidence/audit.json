@@ -1,0 +1,42 @@
+{
+  "checks": {
+    "t1_etf": {
+      "dates": 501,
+      "protected": 1569,
+      "rows": 15030
+    },
+    "t1_loo": {
+      "dates": 501,
+      "protected": 1569,
+      "rows": 15030
+    },
+    "t2_etf": {
+      "dates": 485,
+      "protected": 2803,
+      "rows": 14550
+    },
+    "t2_loo": {
+      "dates": 485,
+      "protected": 2803,
+      "rows": 14550
+    }
+  },
+  "files": {
+    "outputs/forecast_transfer/expansion/final/t1_etf.parquet": "1c30bc76b6011906d6b81e5a1037fae0035428910cca4ab7abf65eacc727cf31",
+    "outputs/forecast_transfer/expansion/final/t1_loo.parquet": "193e7b1ab0c14b78d867375816b8c11368d32f3fc6da369fdf90bceb62ad3707",
+    "outputs/forecast_transfer/expansion/final/t2_etf.parquet": "ed9530bca962ee328f9c2f2fbf412dd4ae7b6c17089743c6ab87c09129790724",
+    "outputs/forecast_transfer/expansion/final/t2_loo.parquet": "83b6767446b32c4da761953153d536a42ce04e68869e25acba2a16b10820dccf",
+    "outputs/forecast_transfer/industry/t1_etf.parquet": "d50d7244db05d604b032cc1e14892393586b2dda07a1634a48d11628cfcdb5cc",
+    "outputs/forecast_transfer/industry/t1_loo.parquet": "9332f141471b99167bc6685a8ed3f8883dbe4f16c27674bbea55fb7c77fd476b",
+    "outputs/forecast_transfer/industry/t2_etf.parquet": "0fecbca08c5d02952c848028222f36c887a620949b225e1cb556b4c425e4466a",
+    "outputs/forecast_transfer/industry/t2_loo.parquet": "8d9924ef74dce3f5616530e78e3f5d7249183b7abe8aee80187cbb85b27a2b49",
+    "outputs/forecast_transfer/weighting/similarity/final/t1_etf.parquet": "bb108ea9429ff0c58c99e7bd8e282c7fb7783f324001202ceedeb0843236c461",
+    "outputs/forecast_transfer/weighting/similarity/final/t1_loo.parquet": "e80d110691c690ff5a384426335a5f1fb8f9bf10446c553e33ee16031ae44e35",
+    "outputs/forecast_transfer/weighting/similarity/final/t2_etf.parquet": "250c658083b8d42c23cd0c8c03f2b1b23cfebf28558871813d221fdb36245090",
+    "outputs/forecast_transfer/weighting/similarity/final/t2_loo.parquet": "37c1a3aa0f7f63c73cd82632a60d81a7bbdc47bf85c997fc4a5a25d9c64ab53d",
+    "outputs/forecast_transfer/weighting/uniform/final/t1_etf.parquet": "2d3da546907bb27c75abfff713a71afbce507dfb268cbfa4d84dc8b88026e5c3",
+    "outputs/forecast_transfer/weighting/uniform/final/t1_loo.parquet": "1e968a0bf988ce1e1e50d0bb87c2b44bf967a0bfdeaca005d7c2fd4e39777ff0",
+    "outputs/forecast_transfer/weighting/uniform/final/t2_etf.parquet": "30618ada74c80d5167ef5761d544c4f21dc35e39c31484de96715022991fb2b7",
+    "outputs/forecast_transfer/weighting/uniform/final/t2_loo.parquet": "06deb4d3030346f80cd385025c7c726fafda47683d463fbc9545152519c239cd"
+  }
+}

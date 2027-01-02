@@ -1,0 +1,5 @@
+# Regime test design
+
+The direct forecasts selected for the component comparison remain the reference. Each half-year fit uses outcomes ending before its first forecast. Keep the earnings, stock and sector corrections in both models. The primary comparison jointly adds continuous, standardized indicators of market co-movement, sector departures, firm-specific volatility and prior VIX. Use ridge shrinkage only on the new predictors, with penalty 0.1 times training rows. Compare against the direct reference and an identically fitted 20-session delay.
+
+Secondary questions cover hard training-relative volatility thresholds, common-factor concentration, slower or faster changes, nonlinear interactions between common and stock-specific risk, premarket information, and time or volatility similarity weights. Use partial controls and a wrong-sector test. Measure stress using prior VIX of at least 25 for reporting only. Evaluate all four targets, dependence on sectors and 2025 H1, raw and Fisher errors, and selection using only earlier test halves. A gain concentrated in a few shocks will need further validation.

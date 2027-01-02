@@ -1,0 +1,9 @@
+sample,source,observations,stocks,before_0900,before_0830,paired,filing_earlier_minute,filing_30m_later,median_sec_minus_publication_min,p90_sec_minus_publication_min
+all,all,479,30,479,478,474,70,58,3.092,50.797
+all,issuer,63,2,63,63,63,7,14,8.067,65.000
+all,syndicated,208,24,208,207,208,28,37,4.608,79.455
+all,wire,208,15,208,208,203,35,7,2.150,13.700
+2024_on,all,298,30,298,297,298,40,37,3.175,61.765
+2024_on,issuer,20,2,20,20,20,2,0,1.975,12.848
+2024_on,syndicated,208,24,208,207,208,28,37,4.608,79.455
+2024_on,wire,70,13,70,70,70,10,0,1.742,7.110

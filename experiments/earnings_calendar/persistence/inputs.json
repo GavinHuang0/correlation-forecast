@@ -1,0 +1,11 @@
+{
+  "data/external/earnings_calendar/edgar/quant500.csv": "a86f0cf091604048bf85072afbe5bebb93bbf8065b49b82d3aa1c2bf75ca03a7",
+  "data/external/earnings_calendar/events.csv": "2ca4ecd562b41e577041701103e877f083d32543d447d6f7d680eb950fc2fd81",
+  "data/external/earnings_calendar/release_sessions.csv": "b7620f43643ac1af90675a7673ac77b2482d1392f2cad45b090e878bbadd775e",
+  "data/prices/alpaca/calendar/2016-01-01_2026-06-30.json": "941056352b9ef21db689ea91787e6903f2ebb65017301ddfa1f518c6887c42e0",
+  "experiments/earnings_calendar/sessions/inputs.json": "4e4ad0b4c30a38c4fd53e46c66e9206949a77efbdab74d556f888a63856de5eb",
+  "models/active/registry.json": "d6fb67abd6fa15399ea8334f61b080c61775eb3d3b5705969f5e6efec8b1735e",
+  "outputs/earnings_calendar/sessions/predictions.parquet": "0537d3ebc36abeb9b2431c75f405df87ed451f957460453c5839adc139b6345e",
+  "outputs/quant_training/v2/rung_01/predictions.parquet": "aab5dbe930273bc30cf910413e42f16b8d38987691ef6aef63e7c4bce1af79e5",
+  "outputs/quant_training/v2/rung_03/predictions.parquet": "1b4a6c60ed6d673b8b4a6e1fdf39e32a2272f07849a1b07960f28dd6aaa6e87b"
+}

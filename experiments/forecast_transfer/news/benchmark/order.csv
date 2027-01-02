@@ -1,0 +1,17 @@
+model,field,agreement
+qwen_original,shock_scope,0.8289473684
+qwen_original,event_family,0.7412280702
+qwen_original,information_status,0.7061403509
+qwen_original,directional_alignment,0.5438596491
+qwen_compact,shock_scope,0.7236842105
+qwen_compact,event_family,0.8201754386
+qwen_compact,information_status,0.8684210526
+qwen_compact,directional_alignment,0.6184210526
+olmo_compact,shock_scope,0.9122807018
+olmo_compact,event_family,0.5614035088
+olmo_compact,information_status,0.8377192982
+olmo_compact,directional_alignment,0.3245614035
+olmo_original,shock_scope,0.9078947368
+olmo_original,event_family,0.6271929825
+olmo_original,information_status,0.9122807018
+olmo_original,directional_alignment,0.4605263158

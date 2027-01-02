@@ -1,0 +1,8 @@
+{
+  "config/quant_training_protocol_v2.json": "fa0ab9ca6992f480d7e8c000644cc95c12cfabbc1c4d98bed90e381e5ec39014",
+  "data/features/quant/training_v2/modeling_panel.parquet": "e1fa58f54633a5fdff65ccd16a27f738b3b79451b35cf9cd66f4d0aeb898dc11",
+  "outputs/forecast_transfer/history.parquet": "a5816177217f0a3b92078cec2bbee5e0564e67cb081109fe9de1c70c034f3305",
+  "outputs/quant_training/v2/rung_03/ensemble_diagnostics.json": "d33e1404bc4ccbccafa812335be7c01da0a34defb3ceb156d9a0640bd6c2a4a7",
+  "outputs/quant_training/v2/rung_03/fits.json": "a7fcb8722616b94b4d292b0c984e6aca9a3e3c84b3a38b9fb2e295275cae946e",
+  "outputs/quant_training/v2/rung_03/predictions.parquet": "1b4a6c60ed6d673b8b4a6e1fdf39e32a2272f07849a1b07960f28dd6aaa6e87b"
+}

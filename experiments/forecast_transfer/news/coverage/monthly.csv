@@ -1,0 +1,252 @@
+month,publisher,raw_ids,selected
+2022-11,Benzinga,269,254
+2022-11,GlobeNewswire Inc.,18,17
+2022-11,Investing.com,46,45
+2022-11,Invezz,2,2
+2022-11,MarketWatch,109,107
+2022-11,PennyStocks,1,1
+2022-11,Seeking Alpha,78,59
+2022-11,The Motley Fool,408,400
+2022-11,Zacks Investment Research,523,483
+2022-12,Benzinga,244,234
+2022-12,GlobeNewswire Inc.,8,8
+2022-12,Investing.com,45,37
+2022-12,MarketWatch,131,123
+2022-12,PennyStocks,1,1
+2022-12,Seeking Alpha,120,98
+2022-12,The Motley Fool,438,428
+2022-12,Zacks Investment Research,668,606
+2023-01,Benzinga,296,275
+2023-01,GlobeNewswire Inc.,15,15
+2023-01,Investing.com,48,39
+2023-01,MarketWatch,207,201
+2023-01,PennyStocks,2,2
+2023-01,Seeking Alpha,97,76
+2023-01,The Motley Fool,537,517
+2023-01,Zacks Investment Research,788,733
+2023-02,Benzinga,223,206
+2023-02,GlobeNewswire Inc.,7,6
+2023-02,Investing.com,43,34
+2023-02,MarketWatch,148,142
+2023-02,PennyStocks,1,1
+2023-02,Seeking Alpha,87,73
+2023-02,The Motley Fool,383,369
+2023-02,Zacks Investment Research,519,487
+2023-03,Benzinga,297,278
+2023-03,GlobeNewswire Inc.,22,9
+2023-03,Investing.com,48,39
+2023-03,MarketWatch,224,209
+2023-03,PennyStocks,3,2
+2023-03,Seeking Alpha,125,99
+2023-03,The Motley Fool,431,413
+2023-03,Zacks Investment Research,783,730
+2023-04,Benzinga,276,260
+2023-04,GlobeNewswire Inc.,11,11
+2023-04,Investing.com,46,41
+2023-04,MarketWatch,181,172
+2023-04,PennyStocks,1,1
+2023-04,Seeking Alpha,90,76
+2023-04,The Motley Fool,452,439
+2023-04,Zacks Investment Research,780,740
+2023-05,Benzinga,283,244
+2023-05,GlobeNewswire Inc.,29,19
+2023-05,Investing.com,43,37
+2023-05,MarketWatch,266,236
+2023-05,PennyStocks,2,2
+2023-05,Seeking Alpha,124,91
+2023-05,The Motley Fool,503,448
+2023-05,Zacks Investment Research,743,678
+2023-06,Benzinga,242,226
+2023-06,GlobeNewswire Inc.,17,16
+2023-06,Investing.com,52,45
+2023-06,MarketWatch,193,172
+2023-06,PennyStocks,1,1
+2023-06,Seeking Alpha,110,77
+2023-06,The Motley Fool,512,450
+2023-06,Zacks Investment Research,729,637
+2023-07,Benzinga,301,271
+2023-07,GlobeNewswire Inc.,10,10
+2023-07,Investing.com,60,53
+2023-07,MarketWatch,211,186
+2023-07,Seeking Alpha,97,78
+2023-07,The Motley Fool,464,429
+2023-07,Zacks Investment Research,771,701
+2023-08,Benzinga,280,244
+2023-08,GlobeNewswire Inc.,27,19
+2023-08,Investing.com,52,47
+2023-08,MarketWatch,238,210
+2023-08,PennyStocks,1,0
+2023-08,Seeking Alpha,93,57
+2023-08,The Motley Fool,432,378
+2023-08,Zacks Investment Research,838,698
+2023-09,Benzinga,262,247
+2023-09,GlobeNewswire Inc.,4,3
+2023-09,Investing.com,34,31
+2023-09,MarketWatch,180,160
+2023-09,Seeking Alpha,82,52
+2023-09,The Motley Fool,390,356
+2023-09,Zacks Investment Research,866,756
+2023-10,Benzinga,333,305
+2023-10,GlobeNewswire Inc.,13,13
+2023-10,Investing.com,44,44
+2023-10,MarketWatch,226,201
+2023-10,Seeking Alpha,107,73
+2023-10,The Motley Fool,484,453
+2023-10,Zacks Investment Research,1034,895
+2023-11,Benzinga,244,217
+2023-11,GlobeNewswire Inc.,24,18
+2023-11,Investing.com,48,42
+2023-11,MarketWatch,173,147
+2023-11,PennyStocks,2,1
+2023-11,Seeking Alpha,86,58
+2023-11,The Motley Fool,367,332
+2023-11,Zacks Investment Research,791,657
+2023-12,Benzinga,271,246
+2023-12,GlobeNewswire Inc.,7,7
+2023-12,Investing.com,47,42
+2023-12,MarketWatch,172,149
+2023-12,Seeking Alpha,107,84
+2023-12,The Motley Fool,448,393
+2023-12,Zacks Investment Research,743,649
+2024-01,Benzinga,360,331
+2024-01,GlobeNewswire Inc.,13,8
+2024-01,Investing.com,64,60
+2024-01,MarketWatch,226,184
+2024-01,Seeking Alpha,127,92
+2024-01,The Motley Fool,617,503
+2024-01,Zacks Investment Research,829,733
+2024-02,Benzinga,273,224
+2024-02,GlobeNewswire Inc.,19,16
+2024-02,Investing.com,73,54
+2024-02,MarketWatch,254,198
+2024-02,Seeking Alpha,100,64
+2024-02,The Motley Fool,515,389
+2024-02,Zacks Investment Research,660,515
+2024-03,Benzinga,298,265
+2024-03,GlobeNewswire Inc.,24,9
+2024-03,Investing.com,43,32
+2024-03,MarketWatch,169,131
+2024-03,Seeking Alpha,101,75
+2024-03,The Motley Fool,576,427
+2024-03,Zacks Investment Research,793,646
+2024-04,Benzinga,299,275
+2024-04,GlobeNewswire Inc.,12,12
+2024-04,Seeking Alpha,112,87
+2024-04,The Motley Fool,694,588
+2024-04,Zacks Investment Research,1149,1013
+2024-05,Benzinga,230,200
+2024-05,GlobeNewswire Inc.,21,18
+2024-05,Seeking Alpha,109,80
+2024-05,The Motley Fool,539,436
+2024-05,Zacks Investment Research,1006,809
+2024-06,Benzinga,173,147
+2024-06,GlobeNewswire Inc.,24,13
+2024-06,Seeking Alpha,103,72
+2024-06,The Motley Fool,631,474
+2024-06,Zacks Investment Research,842,672
+2024-07,Benzinga,220,192
+2024-07,GlobeNewswire Inc.,82,80
+2024-07,Investing.com,295,269
+2024-07,Invezz,12,10
+2024-07,MarketWatch,8,8
+2024-07,Seeking Alpha,17,16
+2024-07,The Motley Fool,479,402
+2024-07,Zacks Investment Research,164,139
+2024-08,Benzinga,19,18
+2024-08,GlobeNewswire Inc.,103,103
+2024-08,Investing.com,40,38
+2024-08,The Motley Fool,390,370
+2024-08,Zacks Investment Research,35,34
+2024-09,Benzinga,160,157
+2024-09,GlobeNewswire Inc.,114,113
+2024-09,Investing.com,24,22
+2024-09,MarketWatch,1,1
+2024-09,The Motley Fool,514,468
+2024-10,Benzinga,136,132
+2024-10,GlobeNewswire Inc.,121,121
+2024-10,Investing.com,50,50
+2024-10,The Motley Fool,402,389
+2024-11,Benzinga,69,62
+2024-11,GlobeNewswire Inc.,65,65
+2024-11,Investing.com,30,27
+2024-11,The Motley Fool,354,343
+2024-12,Benzinga,66,60
+2024-12,GlobeNewswire Inc.,92,92
+2024-12,Investing.com,33,30
+2024-12,The Motley Fool,431,405
+2025-01,Benzinga,95,89
+2025-01,GlobeNewswire Inc.,132,129
+2025-01,Investing.com,47,45
+2025-01,The Motley Fool,539,473
+2025-02,Benzinga,68,54
+2025-02,GlobeNewswire Inc.,142,136
+2025-02,Investing.com,27,26
+2025-02,The Motley Fool,417,367
+2025-03,Benzinga,84,80
+2025-03,GlobeNewswire Inc.,101,97
+2025-03,Investing.com,24,24
+2025-03,MarketWatch,8,8
+2025-03,The Motley Fool,406,385
+2025-04,Benzinga,105,93
+2025-04,GlobeNewswire Inc.,84,83
+2025-04,Investing.com,38,38
+2025-04,The Motley Fool,405,399
+2025-05,Benzinga,92,86
+2025-05,GlobeNewswire Inc.,87,86
+2025-05,Investing.com,67,66
+2025-05,The Motley Fool,288,280
+2025-05,Zacks Investment Research,1,1
+2025-06,Benzinga,49,45
+2025-06,GlobeNewswire Inc.,70,70
+2025-06,Investing.com,54,51
+2025-06,The Motley Fool,266,254
+2025-06,Zacks Investment Research,1,1
+2025-07,Benzinga,67,65
+2025-07,GlobeNewswire Inc.,113,112
+2025-07,Investing.com,126,108
+2025-07,The Motley Fool,323,300
+2025-08,Benzinga,76,74
+2025-08,GlobeNewswire Inc.,167,163
+2025-08,Investing.com,133,116
+2025-08,The Motley Fool,383,354
+2025-09,Benzinga,120,114
+2025-09,GlobeNewswire Inc.,179,174
+2025-09,Investing.com,128,110
+2025-09,The Motley Fool,322,274
+2025-10,Benzinga,180,162
+2025-10,GlobeNewswire Inc.,146,131
+2025-10,Investing.com,126,108
+2025-10,The Motley Fool,608,522
+2025-11,Benzinga,152,134
+2025-11,GlobeNewswire Inc.,119,114
+2025-11,Investing.com,131,102
+2025-11,The Motley Fool,432,348
+2025-12,Benzinga,153,139
+2025-12,GlobeNewswire Inc.,131,129
+2025-12,Investing.com,110,103
+2025-12,The Motley Fool,520,428
+2026-01,Benzinga,221,206
+2026-01,GlobeNewswire Inc.,146,131
+2026-01,Investing.com,138,126
+2026-01,The Motley Fool,521,447
+2026-02,Benzinga,154,139
+2026-02,GlobeNewswire Inc.,110,107
+2026-02,Investing.com,102,92
+2026-02,The Motley Fool,518,456
+2026-03,Benzinga,212,180
+2026-03,GlobeNewswire Inc.,126,114
+2026-03,Investing.com,102,89
+2026-03,The Motley Fool,660,570
+2026-04,Benzinga,241,225
+2026-04,GlobeNewswire Inc.,120,118
+2026-04,Investing.com,100,93
+2026-04,MarketWatch,1,0
+2026-04,The Motley Fool,581,530
+2026-05,Benzinga,263,233
+2026-05,GlobeNewswire Inc.,102,91
+2026-05,Investing.com,133,119
+2026-05,The Motley Fool,556,477
+2026-06,Benzinga,210,179
+2026-06,GlobeNewswire Inc.,120,96
+2026-06,Investing.com,161,135
+2026-06,The Motley Fool,744,628

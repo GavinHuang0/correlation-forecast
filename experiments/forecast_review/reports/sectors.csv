@@ -1,0 +1,61 @@
+target,model,reference,sector,covered,mse_gain_pct,contribution_pp,excluding_sector_pct
+t1_etf,reports,base,Energy,6,0.08086358,0.01612528,0.00893318
+t1_etf,reports,base,Financials,6,0.13772224,0.02719713,-0.00488469
+t1_etf,reports,base,Health Care,2,0.07243270,0.01382361,0.01168316
+t1_etf,reports,base,Industrials,0,0.00000000,0.00000000,0.02858409
+t1_etf,reports,base,Semiconductors,6,-0.14946774,-0.03386895,0.07388906
+t1_etf,joint,stock_lexical,Energy,6,0.04146122,0.00837490,-0.00480765
+t1_etf,joint,stock_lexical,Financials,6,0.11515744,0.02268751,-0.02260204
+t1_etf,joint,stock_lexical,Health Care,2,0.10807111,0.02065933,-0.01993107
+t1_etf,joint,stock_lexical,Industrials,0,-0.01409323,-0.00258086,0.00871522
+t1_etf,joint,stock_lexical,Semiconductors,6,-0.19674547,-0.04460252,0.06354712
+t1_etf,joint,base,Energy,6,-1.29263143,-0.25776797,0.27744649
+t1_etf,joint,base,Financials,6,0.31037628,0.06129252,-0.12079488
+t1_etf,joint,base,Health Care,2,-0.09787057,-0.01867836,-0.02097213
+t1_etf,joint,base,Industrials,0,1.31253973,0.24369120,-0.34302692
+t1_etf,joint,base,Semiconductors,6,-0.28325786,-0.06418540,0.03689848
+t1_loo,reports,base,Energy,6,0.27324567,0.05207455,-0.06778664
+t1_loo,reports,base,Financials,6,0.05367582,0.01073158,-0.01690488
+t1_loo,reports,base,Health Care,2,0.02702030,0.00528765,-0.01004727
+t1_loo,reports,base,Industrials,0,0.00000000,0.00000000,-0.00338494
+t1_loo,reports,base,Semiconductors,6,-0.29653012,-0.07088724,0.08948591
+t1_loo,joint,stock_lexical,Energy,6,0.22294671,0.04197082,-0.08122661
+t1_loo,joint,stock_lexical,Financials,6,0.03722169,0.00749017,-0.03937894
+t1_loo,joint,stock_lexical,Health Care,2,0.02400630,0.00473006,-0.03573570
+t1_loo,joint,stock_lexical,Industrials,0,-0.02427989,-0.00423697,-0.02389781
+t1_loo,joint,stock_lexical,Semiconductors,6,-0.30931634,-0.07391857,0.06564045
+t1_loo,joint,base,Energy,6,1.78984618,0.34110492,-0.01122683
+t1_loo,joint,base,Financials,6,-0.25377250,-0.05073756,0.47840414
+t1_loo,joint,base,Health Care,2,-0.30363350,-0.05941856,0.48667439
+t1_loo,joint,base,Industrials,0,0.46639318,0.08149822,0.30356481
+t1_loo,joint,base,Semiconductors,6,0.08186648,0.01957066,0.41060437
+t2_etf,reports,base,Energy,6,0.12800145,0.02728040,1.30647106
+t2_etf,reports,base,Financials,6,3.38817040,0.61610341,0.53682070
+t2_etf,reports,base,Health Care,2,0.63634606,0.10650450,1.13952541
+t2_etf,reports,base,Industrials,0,0.00000000,0.00000000,1.32543711
+t2_etf,reports,base,Semiconductors,6,1.30598210,0.30542056,0.97879108
+t2_etf,joint,stock_lexical,Energy,6,0.01950912,0.00399794,1.23613178
+t2_etf,joint,stock_lexical,Financials,6,3.40260576,0.61724295,0.45146759
+t2_etf,joint,stock_lexical,Health Care,2,1.07032991,0.18303270,0.96958498
+t2_etf,joint,stock_lexical,Industrials,0,-0.00055103,-0.00011354,1.24304463
+t2_etf,joint,stock_lexical,Semiconductors,6,0.77191479,0.18265289,1.05342472
+t2_etf,joint,base,Energy,6,4.80144552,1.02331157,1.17847517
+t2_etf,joint,base,Financials,6,4.57254329,0.83146925,1.36789076
+t2_etf,joint,base,Health Care,2,-0.09555623,-0.01599314,2.36192997
+t2_etf,joint,base,Industrials,0,-0.11449133,-0.02333369,2.47923239
+t2_etf,joint,base,Semiconductors,6,0.57798591,0.13516937,2.36961977
+t2_loo,reports,base,Energy,6,1.55515208,0.30397419,0.33561623
+t2_loo,reports,base,Financials,6,1.30476938,0.26342093,0.38913101
+t2_loo,reports,base,Health Care,2,0.37610551,0.06718147,0.61702374
+t2_loo,reports,base,Industrials,0,0.00000000,0.00000000,0.69626119
+t2_loo,reports,base,Semiconductors,6,-0.24389625,-0.06058661,0.84431374
+t2_loo,joint,stock_lexical,Energy,6,1.70209714,0.29400041,0.26487880
+t2_loo,joint,stock_lexical,Financials,6,1.38206265,0.28695436,0.28543747
+t2_loo,joint,stock_lexical,Health Care,2,0.45802807,0.08541167,0.52575702
+t2_loo,joint,stock_lexical,Industrials,0,-0.09879421,-0.01779848,0.64759438
+t2_loo,joint,stock_lexical,Semiconductors,6,-0.53531816,-0.13544083,0.86824178
+t2_loo,joint,base,Energy,6,15.69625492,3.06803201,0.47024352
+t2_loo,joint,base,Financials,6,1.57002671,0.31697394,3.92100042
+t2_loo,joint,base,Health Care,2,-0.85431225,-0.15260066,4.38162433
+t2_loo,joint,base,Industrials,0,0.33763787,0.05929297,4.10857989
+t2_loo,joint,base,Semiconductors,6,0.62260510,0.15466221,4.37965436

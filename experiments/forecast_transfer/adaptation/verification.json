@@ -1,0 +1,37 @@
+{
+  "hashes": 54,
+  "targets": {
+    "t1_etf": {
+      "base_rows": 44058,
+      "earnings": 1569,
+      "final_models": 47,
+      "fits": 870,
+      "predictions": 15030,
+      "scored": 236
+    },
+    "t1_loo": {
+      "base_rows": 44058,
+      "earnings": 1569,
+      "final_models": 47,
+      "fits": 870,
+      "predictions": 15030,
+      "scored": 236
+    },
+    "t2_etf": {
+      "base_rows": 42030,
+      "earnings": 2803,
+      "final_models": 47,
+      "fits": 870,
+      "predictions": 14550,
+      "scored": 280
+    },
+    "t2_loo": {
+      "base_rows": 42030,
+      "earnings": 2803,
+      "final_models": 47,
+      "fits": 870,
+      "predictions": 14550,
+      "scored": 280
+    }
+  }
+}

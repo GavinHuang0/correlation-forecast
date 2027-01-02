@@ -1,0 +1,10 @@
+{
+  "files": {
+    "experiments/forecast_transfer/macro/jump/alerts.csv": "6f503bc3a203a5c099c742b6c6945d14b30e7fc5687a0eb27aa02fb552394853",
+    "experiments/forecast_transfer/macro/jump/episodes.csv": "7da0d4506fa3da48ce010f402decf05a2b2eafa6115590ce31281c488ba7a7bc",
+    "experiments/forecast_transfer/macro/jump/metrics.csv": "2e55382cdbe79d6ace00132487fb2a8e0fed870bf94069ff8ab809dbff54cf88",
+    "experiments/forecast_transfer/macro/jump/scores.csv": "7c74501d7d641531677b2c95def6dff82979fcc17452e18b9dadc7a5bc6339ee",
+    "outputs/forecast_transfer/macro/jump/h1.parquet": "9eaa63fa518329db1208595bd406a3e72ea1269202af369dd481be0b4c3bd649",
+    "outputs/forecast_transfer/macro/jump/h5.parquet": "d12b451824ea324a3052d5bf4e68d12de844e82d38eb2b8186a4021085e1a564"
+  }
+}

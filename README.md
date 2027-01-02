@@ -25,6 +25,15 @@ auditable, chronological research pipeline.
 > matched XGBoost baseline. These are retrospective development results;
 > the exact comparisons are reported below.
 
+> **[Research progress](docs/forecast_progress.md) · [Roadmap](docs/forecast_roadmap.md)**
+>
+> On the matched July 2024–June 2026 sample, the [frozen v1 research
+> forecasts](experiments/forecast_transfer/selection/README.md) cut Fisher-z
+> MSE by 4–5% at one session and 14–17% at five sessions versus the
+> registered quantitative forecasts. The [news study](experiments/forecast_transfer/news/README.md)
+> found better local event classifiers. Their forecasting value is still open.
+> The registered models remain unchanged.
+
 ## Research design
 
 The prediction target is **realized correlation**: how closely a stock's
@@ -346,13 +355,13 @@ experiment paths remain stable so the evidence can be traced across versions.
 
 ## Next improvements
 
-- **Correlation forecasts** come first. Compare revisions against the
-  [current routes](models/active/README.md) on matched chronological folds.
-  Keep the frozen trading holdout out of model development.
+- Use the [research roadmap](docs/forecast_roadmap.md) to compare news
+  revisions against the four frozen v1 forecasts on matched dates.
 - **Prospective confirmation** needs fresh dates, versioned news,
   effective-dated universe membership and balanced coverage.
-- **News features** can add direction, surprise, materiality and novelty.
-  Complete C6-specific stale-news, wrong-stock, permutation and quality controls.
+- **News features** need to preserve company involvement in shared events,
+  distinguish new reports from repeats and pass the
+  [C6 controls](experiments/forecast_review/c6/README.md).
 - **Reusable inference** for the other forecasting routes requires saving
   their fitted preprocessing and model state alongside the existing manifests.
 - **Trading follow-up** stays on hold. Preserve the [independent test](docs/trading_checkpoint.md#pending-independent-test)

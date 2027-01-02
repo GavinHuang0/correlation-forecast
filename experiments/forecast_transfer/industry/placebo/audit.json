@@ -1,0 +1,15 @@
+{
+  "config/quant_training_protocol_v2.json": "fa0ab9ca6992f480d7e8c000644cc95c12cfabbc1c4d98bed90e381e5ec39014",
+  "data/features/quant/training_v2/modeling_panel.parquet": "e1fa58f54633a5fdff65ccd16a27f738b3b79451b35cf9cd66f4d0aeb898dc11",
+  "experiments/forecast_transfer/industry/placebo/assignments.csv": "3da6f644501dfc3e150656640b51f43090eec7130f7944c30f144f074bfd840f",
+  "outputs/forecast_transfer/history.parquet": "a5816177217f0a3b92078cec2bbee5e0564e67cb081109fe9de1c70c034f3305",
+  "outputs/forecast_transfer/industry/base/t1_etf.parquet": "b008db39f107f27abd98282ec3e099f7e4ee1d87e688f39ffdd23f542264eff2",
+  "outputs/forecast_transfer/industry/base/t1_loo.parquet": "34a8f1de8c54351df33433814338518af0e7044d912147e7dad59b724221a45d",
+  "outputs/forecast_transfer/industry/base/t2_etf.parquet": "995ab7111fb71074026725805a73937ca41cfb3270765b606383e17907d96f03",
+  "outputs/forecast_transfer/industry/base/t2_loo.parquet": "9b2e35b35904f8663b2fae3cf93154e803c28249cfa6e870b12969ac443ab9e3",
+  "outputs/forecast_transfer/industry/placebo/t1_etf.parquet": "6dad5df94963d19c0697dd6b5a66b31df5c0bd65576b3044fc8220e2c615f77b",
+  "outputs/forecast_transfer/industry/placebo/t1_loo.parquet": "310cdf909867bb21d4734b6a04966de2cc50cc0ea334127d01cddbc72e13ca18",
+  "outputs/forecast_transfer/industry/placebo/t2_etf.parquet": "4fab61084fcf89f763a7f7ac852279dcb0466ea0ddbc040968a797c8452c164e",
+  "outputs/forecast_transfer/industry/placebo/t2_loo.parquet": "46502f62e7e8918705e759509510c2b96d50172e7b6739577e78f3eae0ce65e6",
+  "outputs/quant_training/v2/rung_03/fits.json": "a7fcb8722616b94b4d292b0c984e6aca9a3e3c84b3a38b9fb2e295275cae946e"
+}

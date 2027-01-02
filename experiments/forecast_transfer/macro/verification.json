@@ -1,0 +1,50 @@
+{
+  "enhanced_market": 18,
+  "experiments": {
+    "t1_etf": {
+      "comparisons": 192,
+      "dates": 501,
+      "joint": 7,
+      "jump": 40,
+      "known": 81,
+      "protected": 1569,
+      "report": 85,
+      "rows": 15030,
+      "supplemented": 84
+    },
+    "t1_loo": {
+      "comparisons": 192,
+      "dates": 501,
+      "joint": 7,
+      "jump": 40,
+      "known": 81,
+      "protected": 1569,
+      "report": 85,
+      "rows": 15030,
+      "supplemented": 84
+    },
+    "t2_etf": {
+      "comparisons": 192,
+      "dates": 485,
+      "joint": 1,
+      "jump": 23,
+      "known": 81,
+      "protected": 2803,
+      "report": 85,
+      "rows": 14550,
+      "supplemented": 84
+    },
+    "t2_loo": {
+      "comparisons": 192,
+      "dates": 485,
+      "joint": 1,
+      "jump": 23,
+      "known": 81,
+      "protected": 2803,
+      "report": 85,
+      "rows": 14550,
+      "supplemented": 84
+    }
+  },
+  "hashes": 248
+}

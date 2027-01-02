@@ -1,0 +1,17 @@
+{
+  "files": {
+    "experiments/forecast_transfer/shocks/blend/episodes.csv": "3aa519af1c1b0543fb87303efc72c9e3dd324ef81cf66fde50ed067324469a30",
+    "experiments/forecast_transfer/shocks/blend/metrics.csv": "036fe8d522416ddf5f33f99622fd4a3dce3e3dd886febeaa947e057deb4f31b7",
+    "experiments/forecast_transfer/shocks/blend/scores.csv": "78bcdde9068d2df10c50d281d4ed2def7e07e21120a6ad20415a36e17796aa38",
+    "experiments/forecast_transfer/shocks/blend/segments.csv": "e57005489137fc1072805f579d563fec7314e8af74ad87920e9287cbcd4f79da",
+    "outputs/forecast_transfer/adaptation/stress/market1.parquet": "6352cde7a0b228997b4f623cc65eddbaa8fcdb4c88c59b0687ea8fb80a24d5fa",
+    "outputs/forecast_transfer/adaptation/stress/market5.parquet": "9e58aff23e1e87c32df9666f930c327a62f7083e3e450914a4bab14993a6a13b",
+    "outputs/forecast_transfer/shocks/blend/t1_etf.parquet": "15a14a75d9b3ee9e10f2efd01f63071a589e696a27cd1ba35873ffc78e2eeb5a",
+    "outputs/forecast_transfer/shocks/blend/t1_loo.parquet": "20e0a45c11a04bf54784f89b961d58333c15d5c0a596a7b9e3b71ccc85250b27",
+    "outputs/forecast_transfer/shocks/blend/t2_etf.parquet": "eda88b0586e1a61a2348e451d1bf22ab9a3cd9f37c98488a9ee1ceb3ed232f8b",
+    "outputs/forecast_transfer/shocks/blend/t2_loo.parquet": "b2b701a77f963774489ae8296267adc8c7ddc82de21a69af077defd83a9d1dd7",
+    "outputs/forecast_transfer/shocks/detection/h1.parquet": "07a00b8fc6632cc5734dbaf2ceac6459c95815125a38ce5d7890580309b5ad44",
+    "outputs/forecast_transfer/shocks/detection/h5.parquet": "c71aceeef6171e7be21c6d552f2bc35ae1e096bb0d3fdc5549db8bad5ae66255",
+    "outputs/forecast_transfer/shocks/features/market.parquet": "35168307accc921894ca66cd3c0c9d30fc49e26dd897dc4b194c34c7809b90bc"
+  }
+}

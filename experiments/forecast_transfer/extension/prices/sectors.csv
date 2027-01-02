@@ -1,0 +1,16 @@
+sector,year,dates,full,possible_windows,complete_windows
+Semiconductors,2013,252,75,248,9
+Semiconductors,2014,252,144,248,52
+Semiconductors,2015,252,237,248,200
+Financials,2013,252,252,248,248
+Financials,2014,252,251,248,243
+Financials,2015,252,252,248,248
+Energy,2013,252,252,248,248
+Energy,2014,252,251,248,243
+Energy,2015,252,252,248,248
+Health Care,2013,252,251,248,243
+Health Care,2014,252,249,248,235
+Health Care,2015,252,251,248,243
+Industrials,2013,252,252,248,248
+Industrials,2014,252,251,248,243
+Industrials,2015,252,252,248,248

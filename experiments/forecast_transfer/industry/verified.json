@@ -1,0 +1,27 @@
+{
+  "checked_files": 42,
+  "coverage": {
+    "t1_etf": {
+      "dates": 501,
+      "protected": 1569,
+      "rows": 15030
+    },
+    "t1_loo": {
+      "dates": 501,
+      "protected": 1569,
+      "rows": 15030
+    },
+    "t2_etf": {
+      "dates": 485,
+      "protected": 2803,
+      "rows": 14550
+    },
+    "t2_loo": {
+      "dates": 485,
+      "protected": 2803,
+      "rows": 14550
+    }
+  },
+  "protection_exact": true,
+  "scorecard_matched": true
+}

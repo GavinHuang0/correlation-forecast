@@ -1,0 +1,30 @@
+{
+  "excluded": [
+    "bea",
+    "nondecision"
+  ],
+  "first": "2022-11-01",
+  "inputs": {
+    "data/external/official-quant/macro_release_calendar.csv": "588e3dda63b6996a73dc2cd5091a105954b864c166bd8def37378ac5c97b9c64",
+    "data/external/official-quant/manifest.json": "58c1c4f43352dbe583f888b0725a335937cdbf713c1a82008d07b5f020ac498b",
+    "data/external/official-quant/raw/bea/release_dates.json": "a6541c6003af77ce6d151d97f1503475bf63caccc305bad7a9300f934a95c752",
+    "data/external/official-quant/raw/bls/2022.html": "12ed4a8940a6a6dee04e90eb73ae1d6e8d9d42425e090620d98a05dfb47dae3d",
+    "data/external/official-quant/raw/bls/2023.html": "6d1760861d47cc0f2e73e611985f47281ca9db2c5033d0da72eb7b6fcb0a1920",
+    "data/external/official-quant/raw/bls/2024.html": "e09a2837cebcff91f621f40758a31f61430888a5504be2cd5361d05f06e10054",
+    "data/external/official-quant/raw/bls/2025.html": "1d303c6d63df3346dcc50495589b509217cc00e1fc814e11c55386963b18ac31",
+    "data/external/official-quant/raw/bls/2026.html": "959fbf278b15a90ab2e1bf9eeed8b29b669b834390d615140cdc1a91b1d77d34",
+    "data/external/official-quant/raw/federal_reserve/fomc_current.html": "3a4befb4f3d0c95252ce05fa71ecf0bbcc31097eea39c1d3bbe5cf0812bdc35a",
+    "data/prices/alpaca/calendar/2016-01-01_2026-06-30.json": "941056352b9ef21db689ea91787e6903f2ebb65017301ddfa1f518c6887c42e0"
+  },
+  "last": "2026-06-30",
+  "output": "8525b2f09f703425d32f662750104d46a94fb3ba484377b360514f971d9617cd",
+  "release_delay_minutes": 15,
+  "schedule_only": [
+    "sched_fed",
+    "sched_late",
+    "sched_major_next4",
+    "sched_fed_next4",
+    "sched_complete5"
+  ],
+  "sessions": 917
+}

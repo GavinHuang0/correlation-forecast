@@ -1,0 +1,9 @@
+ticker,notice,dates,release,session,calls,url
+BAC,2022-05-20,2023-01-13 2023-04-18 2023-07-18 2023-10-17,06:45,BMO,09:30 08:30 08:30 08:30,https://newsroom.bankofamerica.com/content/newsroom/press-releases/2022/05/bank-of-america-announces-2023-financial-reporting-dates.html
+BAC,2023-06-08,2024-01-12 2024-04-16 2024-07-16 2024-10-15,06:45,BMO,11:00 08:30 08:30 08:30,https://newsroom.bankofamerica.com/content/newsroom/press-releases/2023/06/bank-of-america-announces-2024-financial-reporting-dates.html
+BAC,2024-06-10,2025-01-16 2025-04-15 2025-07-16 2025-10-15,06:45,BMO,11:00 08:30 08:00 08:30,https://newsroom.bankofamerica.com/content/newsroom/press-releases/2024/06/bank-of-america-announces-2025-financial-reporting-dates
+BAC,2025-05-07,2026-01-14 2026-04-15,06:45,BMO,08:30 08:30,https://newsroom.bankofamerica.com/content/newsroom/press-releases/2025/05/bank-of-america-announces-2026-financial-reporting-dates
+COP,2024-09-19,2024-10-31,,BMO,12:00,https://static.conocophillips.com/files/resources/407_nr-corp-3q-2024-earnings-call-advisory.pdf
+COP,2025-03-27,2025-05-08,,BMO,12:00,https://static.conocophillips.com/files/resources/693_nr-corp-1q-2025-earnings-call-advisory-final.pdf
+COP,2025-12-18,2026-02-05,,BMO,12:00,https://www.conocophillips.com/news-media/story/conocophillips-to-hold-fourth-quarter-earnings-conference-call-on-thursday-feb-5/
+COP,2026-03-19,2026-04-30,,BMO,12:00,https://www.conocophillips.com/news-media/story/conocophillips-to-hold-first-quarter-earnings-conference-call-on-thursday-april-30-2/

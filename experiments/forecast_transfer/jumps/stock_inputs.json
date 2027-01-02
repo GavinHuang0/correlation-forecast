@@ -1,0 +1,12 @@
+{
+  "outputs/forecast_transfer/jumps/alarms1.parquet": "64c829bb897bfa4173c97ac3e4b6e59ae56e123d0c42008ffb64d31c134f4a6d",
+  "outputs/forecast_transfer/jumps/alarms5.parquet": "84c779f0b2c9817145f812d2f422fd61d268cfc995de1883c8d1e0fd9bca473d",
+  "outputs/forecast_transfer/jumps/stocks/t1_etf.parquet": "b04d3d56df46908f14aea2e447fcf9619070e986c40b55ac1ced0c4e4c5f5d10",
+  "outputs/forecast_transfer/jumps/stocks/t1_loo.parquet": "7e88840208facd4b7a9030db623ea115f16dab9732188438924e158e8431c925",
+  "outputs/forecast_transfer/jumps/stocks/t2_etf.parquet": "4453543fc8be0062d71dcf3f11a0a7583c07f509d33a53849f44ef06a8df8acd",
+  "outputs/forecast_transfer/jumps/stocks/t2_loo.parquet": "1b655ccb7bfc19571b89f9d2d76bb260061030e55fa0e1b1be38fd2857eea496",
+  "outputs/forecast_transfer/residuals/t1_etf.parquet": "382660bd68d07e2b0b32f7f8976741653f3dd13e9063bdfbbd0a8523ac11217a",
+  "outputs/forecast_transfer/residuals/t1_loo.parquet": "25de358a30e5b7e386ccf1bb3553f431e7fd44258172311415446dbb108777fa",
+  "outputs/forecast_transfer/residuals/t2_etf.parquet": "bee313bdaf3bf5b9845b26d4740bd92b07c31b03d4a246bf1b6095fe4647a224",
+  "outputs/forecast_transfer/residuals/t2_loo.parquet": "e292cb5f92d2a789c552d6160f7d128b7d778daaf2da90d9d06d428bf7d46dfa"
+}

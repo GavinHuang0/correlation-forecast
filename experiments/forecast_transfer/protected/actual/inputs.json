@@ -1,0 +1,10 @@
+{
+  "data/external/earnings_calendar/events.csv": "2ca4ecd562b41e577041701103e877f083d32543d447d6f7d680eb950fc2fd81",
+  "data/prices/alpaca/calendar/2016-01-01_2026-06-30.json": "941056352b9ef21db689ea91787e6903f2ebb65017301ddfa1f518c6887c42e0",
+  "experiments/earnings_calendar/persistence/inputs.json": "fc555b886e77f7b965b4d7ad069a24a6967f5f3d9590d56fdfc74c732a5491fb",
+  "outputs/earnings_calendar/forecasts/oracle_ex_post_only.parquet": "f076a25ea44cfccba9b9cc0212a5e8858c0f6451b85fadf5f76bb5a98f8c1f00",
+  "outputs/forecast_transfer/regimes/adaptive/t1_etf.parquet": "e49f3f415671327d6febcb4394760c9efc056a695b019cec8dc80becb27eeb6b",
+  "outputs/forecast_transfer/regimes/adaptive/t1_loo.parquet": "ea7d9c838bda598a22659fb6cacdd660267539a34cbe0b18cc79c23e73673a5b",
+  "outputs/forecast_transfer/regimes/adaptive/t2_etf.parquet": "178cfee55bbd571856dcc903626f9e02aca447bea8daea8df21c1b0c7921e771",
+  "outputs/forecast_transfer/regimes/adaptive/t2_loo.parquet": "93b8647a0e67b29c4c48d5570edb7007662efc17647ffa558ecb1c98c0d2844a"
+}

@@ -1,0 +1,123 @@
+{
+  "ensemble": {
+    "dates": 605,
+    "max_wrong_stock_gap": 2.220446049250313e-16,
+    "rows": 18150
+  },
+  "features": {
+    "c6": [
+      "lsoft_coupling_firm_operating_financial_c_minus_i_minus_p",
+      "lsoft_coupling_firm_operating_financial_innovation_c_minus_i_minus_p",
+      "lsoft_coupling_policy_corporate_c_minus_i_minus_p",
+      "lsoft_coupling_policy_corporate_innovation_c_minus_i_minus_p",
+      "lsoft_coupling_macro_market_c_minus_i_minus_p",
+      "lsoft_coupling_macro_market_innovation_c_minus_i_minus_p"
+    ],
+    "calibration": [
+      "_base_fisher_z"
+    ],
+    "contrast": [
+      "contrast",
+      "dcontrast"
+    ],
+    "contrasts": [
+      "contrast",
+      "dcontrast",
+      "target_peer",
+      "dtarget_peer"
+    ],
+    "contrasts_c6": [
+      "contrast",
+      "dcontrast",
+      "target_peer",
+      "dtarget_peer",
+      "lsoft_coupling_firm_operating_financial_c_minus_i_minus_p",
+      "lsoft_coupling_firm_operating_financial_innovation_c_minus_i_minus_p",
+      "lsoft_coupling_policy_corporate_c_minus_i_minus_p",
+      "lsoft_coupling_policy_corporate_innovation_c_minus_i_minus_p",
+      "lsoft_coupling_macro_market_c_minus_i_minus_p",
+      "lsoft_coupling_macro_market_innovation_c_minus_i_minus_p"
+    ],
+    "date_mean": [
+      "date_mean_0",
+      "date_mean_1",
+      "date_mean_2",
+      "date_mean_3",
+      "date_mean_4",
+      "date_mean_5"
+    ],
+    "intercept": [
+      "constant"
+    ],
+    "permuted": [
+      "permuted_0",
+      "permuted_1",
+      "permuted_2",
+      "permuted_3",
+      "permuted_4",
+      "permuted_5"
+    ],
+    "quality": [
+      "lsoft_score_order_js_divergence_normalized",
+      "lsoft_score_consensus_entropy_normalized",
+      "lsoft_score_other_or_unclear_mass",
+      "lsoft_k16_selection_weight_coverage",
+      "lsoft_observed_no_selected_article"
+    ],
+    "roles": [
+      "I",
+      "P",
+      "C",
+      "dI",
+      "dP",
+      "dC"
+    ],
+    "roles_c6": [
+      "I",
+      "P",
+      "C",
+      "dI",
+      "dP",
+      "dC",
+      "lsoft_coupling_firm_operating_financial_c_minus_i_minus_p",
+      "lsoft_coupling_firm_operating_financial_innovation_c_minus_i_minus_p",
+      "lsoft_coupling_policy_corporate_c_minus_i_minus_p",
+      "lsoft_coupling_policy_corporate_innovation_c_minus_i_minus_p",
+      "lsoft_coupling_macro_market_c_minus_i_minus_p",
+      "lsoft_coupling_macro_market_innovation_c_minus_i_minus_p"
+    ],
+    "stale20": [
+      "stale20_0",
+      "stale20_1",
+      "stale20_2",
+      "stale20_3",
+      "stale20_4",
+      "stale20_5"
+    ],
+    "wrong_sector": [
+      "wrong_sector_0",
+      "wrong_sector_1",
+      "wrong_sector_2",
+      "wrong_sector_3",
+      "wrong_sector_4",
+      "wrong_sector_5"
+    ],
+    "wrong_stock": [
+      "wrong_stock_0",
+      "wrong_stock_1",
+      "wrong_stock_2",
+      "wrong_stock_3",
+      "wrong_stock_4",
+      "wrong_stock_5"
+    ]
+  },
+  "max_archived_xgb_gap": 0.0,
+  "max_c6_range_within_sector_date": 3.3306690738754696e-16,
+  "protocol_sha256": "361c235e46bd9322525534da20df98a2f72820670a027739465f620134bc63fe",
+  "seed": 2943,
+  "xgb": {
+    "dates": 605,
+    "max_wrong_stock_gap": 2.220446049250313e-16,
+    "rows": 18150
+  }
+}

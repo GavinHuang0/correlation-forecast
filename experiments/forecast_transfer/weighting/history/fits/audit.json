@@ -1,0 +1,31 @@
+{
+  "ages": [
+    2,
+    5
+  ],
+  "files": {
+    "config/price_expansion.json": "0083e321b76ffe92e7ee5011219ddcaf3d9df506e868f87b41fb859673b457eb",
+    "config/quant_training_protocol_v2.json": "fa0ab9ca6992f480d7e8c000644cc95c12cfabbc1c4d98bed90e381e5ec39014",
+    "data/features/quant/training_v2/modeling_panel.parquet": "e1fa58f54633a5fdff65ccd16a27f738b3b79451b35cf9cd66f4d0aeb898dc11",
+    "experiments/forecast_transfer/weighting/history/fits/t1_etf.csv": "a5f9b09392be467e95ac8482779478cf2d32cb474ce464979249754e990ca286",
+    "experiments/forecast_transfer/weighting/history/fits/t1_loo.csv": "0398942dbc3598df1dd0fa796be329aabebe70896778ba76d9cb5954a5c8cf83",
+    "experiments/forecast_transfer/weighting/history/fits/t2_etf.csv": "bac98bd5af8756a94985d7d974e7cd467003de1facf642cd1855f10ed3991f32",
+    "experiments/forecast_transfer/weighting/history/fits/t2_loo.csv": "0bb51a7ef67057b26c575de6374dfa63fe0073f5885b8d34f47962eb0f296ebc",
+    "outputs/forecast_transfer/expansion/base/t1_etf.parquet": "ee6c127bf104a8fbc31f01d6256ec9bc1d1c4a30b3a38a9ded61451e63cb23ec",
+    "outputs/forecast_transfer/expansion/base/t1_loo.parquet": "04ada2191f5a67e00cbf7ed5d004c7c0511cd658e3241f9d39881229bd2ed96a",
+    "outputs/forecast_transfer/expansion/base/t2_etf.parquet": "d463dda01e810583831454b474754aa492e728bfce57378743dc8bc61c84f80c",
+    "outputs/forecast_transfer/expansion/base/t2_loo.parquet": "4f859d2d800476f2ea8ebb32b3d03d7a56c94b174dd0236c803d3ab77273e23c",
+    "outputs/forecast_transfer/expansion/context.parquet": "558439e849e13f04f5ebb965b6b58a94366bace14d11d55cbd16ea1b3311ddd9",
+    "outputs/forecast_transfer/expansion/core.parquet": "d1b7d05ac9e7aae57f4b6fe05cbe582a14558f1d83234099c47f4b37d082196e",
+    "outputs/forecast_transfer/history.parquet": "a5816177217f0a3b92078cec2bbee5e0564e67cb081109fe9de1c70c034f3305",
+    "outputs/forecast_transfer/weighting/history/base/t1_etf.parquet": "e1080444171219ce14c39d16a84ef558b9c9c27f129b6ba9415dcf0e7d66ea9f",
+    "outputs/forecast_transfer/weighting/history/base/t1_loo.parquet": "eea7669d1dcde2d6d8cf3d26004965788c563a327725dfe62f1d663df47e678b",
+    "outputs/forecast_transfer/weighting/history/base/t2_etf.parquet": "8367add6ddf432cb16008960d6aa2fb642232b3dfc78b7a72bf561621fc3c7dc",
+    "outputs/forecast_transfer/weighting/history/base/t2_loo.parquet": "87859eb29571d7e95ad98bd01ac43304f6da0a3eb5e2d914732f55708d6191ce"
+  },
+  "widths": [
+    "8a",
+    "8b",
+    "10"
+  ]
+}

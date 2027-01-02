@@ -1,0 +1,14 @@
+{
+  "files": {
+    "config/price_expansion.json": "0083e321b76ffe92e7ee5011219ddcaf3d9df506e868f87b41fb859673b457eb",
+    "data/features/quant/training_v2/modeling_panel.parquet": "e1fa58f54633a5fdff65ccd16a27f738b3b79451b35cf9cd66f4d0aeb898dc11",
+    "outputs/forecast_transfer/expansion/context.parquet": "558439e849e13f04f5ebb965b6b58a94366bace14d11d55cbd16ea1b3311ddd9",
+    "outputs/forecast_transfer/expansion/core.parquet": "d1b7d05ac9e7aae57f4b6fe05cbe582a14558f1d83234099c47f4b37d082196e",
+    "outputs/forecast_transfer/history.parquet": "a5816177217f0a3b92078cec2bbee5e0564e67cb081109fe9de1c70c034f3305",
+    "outputs/forecast_transfer/learning/grid/t1_etf.parquet": "c86021e8cf2a92eda6afdf470f50349f9f41e83624326c8d32f120806d3347b4",
+    "outputs/forecast_transfer/learning/grid/t1_loo.parquet": "f7d031691ce3149a591a15c1758a4ed147130ca5f70463f310c6b07bd397ab1e",
+    "outputs/forecast_transfer/learning/grid/t2_etf.parquet": "c727c492273d9d5736c260cf13fa402207264d1310186d760c60c43eb5f188a4",
+    "outputs/forecast_transfer/learning/grid/t2_loo.parquet": "210127c24faa1eea86c55eae34bd04fb0e3483964216fa7b150b1230ffcead96"
+  },
+  "seed": 81041
+}

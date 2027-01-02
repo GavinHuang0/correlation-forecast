@@ -1,0 +1,12 @@
+{
+  "data/external/earnings_calendar/completed_with_timing.csv": "e2b6ba69397e4ba36d8fdacbebadb7726ef5324ac627aac1699527ad88dbbb11",
+  "data/external/earnings_calendar/events.csv": "2ca4ecd562b41e577041701103e877f083d32543d447d6f7d680eb950fc2fd81",
+  "data/external/earnings_calendar/expanded_with_timing.csv": "f72bc55e9ad292126c9e9d6cddf6673a9a9399a920b5ccf84b96c3bc0fcbb147",
+  "experiments/earnings_calendar/completion/cop.csv": "f8338cedef4b794bf1ff09d6e87fc9e828b6aa97aef1b4e69f706ca69709cbf1",
+  "experiments/earnings_calendar/completion/finance_tech.csv": "fae65286c495358f0fdcb100a4f276c8369ac0cd06459ad1027f1e6af8438cf1",
+  "experiments/earnings_calendar/completion/health.csv": "2d9b6727f6b56514e6b9da3a1385136ca62b16ad2b03710deae5d6a18b2a313a",
+  "experiments/earnings_calendar/completion/industry.csv": "a486d103409a8b12e0dcd2ccc2f7693f3e58d033fa93dfac62bf1fc83ccb42ec",
+  "experiments/earnings_calendar/expansion/inputs.json": "bcca34fdee841799450aed0f222410b1869b401020ecc490ec2ba4fbb4ee84ae",
+  "outputs/earnings_calendar/expansion/predictions.parquet": "4a11c9cf023fa82e796210f864f8cb156e93b3ab810a96ff64b4f90ae166ea5b",
+  "outputs/earnings_calendar/forecasts/oracle_ex_post_only.parquet": "f076a25ea44cfccba9b9cc0212a5e8858c0f6451b85fadf5f76bb5a98f8c1f00"
+}

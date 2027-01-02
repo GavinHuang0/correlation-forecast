@@ -1,0 +1,741 @@
+target,sample,model,reference,sector,rows,mse_gain_pct,contribution_pp,excluding_sector_pct
+t1_etf,all,fixed_decay_one,fixed,Energy,3750,0.031971998,0.006419535,0.200672927
+t1_etf,all,fixed_decay_one,fixed,Financials,3750,0.066256715,0.013061800,0.191488148
+t1_etf,all,fixed_decay_one,fixed,Health Care,3750,0.119735086,0.022957566,0.177964883
+t1_etf,all,fixed_decay_one,fixed,Industrials,3750,0.342486382,0.062645016,0.127471158
+t1_etf,all,fixed_decay_one,fixed,Semiconductors,3750,0.271368484,0.061716198,0.136017899
+t1_etf,all,fixed_w01,fixed,Energy,3750,0.050973308,0.010234735,0.113933892
+t1_etf,all,fixed_w01,fixed,Financials,3750,0.080777112,0.015924341,0.106329696
+t1_etf,all,fixed_w01,fixed,Health Care,3750,0.031341891,0.006009379,0.117885911
+t1_etf,all,fixed_w01,fixed,Industrials,3750,0.202729952,0.037081828,0.078584539
+t1_etf,all,fixed_w01,fixed,Semiconductors,3750,0.140889881,0.032041995,0.089635771
+t1_etf,all,fixed_w02,fixed,Energy,3750,0.039365543,0.007904056,0.224053425
+t1_etf,all,fixed_w02,fixed,Financials,3750,0.074432851,0.014673638,0.214603865
+t1_etf,all,fixed_w02,fixed,Health Care,3750,0.185949593,0.035653293,0.187212870
+t1_etf,all,fixed_w02,fixed,Industrials,3750,0.315856398,0.057774061,0.158118417
+t1_etf,all,fixed_w02,fixed,Semiconductors,3750,0.312038488,0.070965606,0.150153926
+t1_etf,all,fixed_w03,fixed,Energy,3750,-0.006265158,-0.001257957,0.168227858
+t1_etf,all,fixed_w03,fixed,Financials,3750,-0.003969317,-0.000782508,0.166871511
+t1_etf,all,fixed_w03,fixed,Health Care,3750,0.111537946,0.021385877,0.138328868
+t1_etf,all,fixed_w03,fixed,Industrials,3750,0.325041718,0.059454170,0.090244800
+t1_etf,all,fixed_w03,fixed,Semiconductors,3750,0.239165876,0.054392493,0.101996136
+t1_etf,all,fixed_w04,fixed,Energy,3750,0.003558958,0.000714590,0.116059824
+t1_etf,all,fixed_w04,fixed,Financials,3750,-0.009295103,-0.001832430,0.118705067
+t1_etf,all,fixed_w04,fixed,Health Care,3750,0.064081088,0.012286673,0.100443132
+t1_etf,all,fixed_w04,fixed,Industrials,3750,0.205210104,0.037535479,0.068457446
+t1_etf,all,fixed_w04,fixed,Semiconductors,3750,0.196841755,0.044766896,0.063041598
+t1_etf,all,fixed_w05,fixed,Energy,3750,-0.011179414,-0.002244672,0.085299098
+t1_etf,all,fixed_w05,fixed,Financials,3750,-0.009343630,-0.001841996,0.084410087
+t1_etf,all,fixed_w05,fixed,Health Care,3750,0.043152603,0.008273922,0.071330221
+t1_etf,all,fixed_w05,fixed,Industrials,3750,0.147903791,0.027053442,0.047576426
+t1_etf,all,fixed_w05,fixed,Semiconductors,3750,0.152519419,0.034686853,0.040437146
+t1_etf,all,fixed_w07,fixed,Energy,3750,0.038868332,0.007804223,0.062701494
+t1_etf,all,fixed_w07,fixed,Financials,3750,0.008592785,0.001693975,0.070027276
+t1_etf,all,fixed_w07,fixed,Health Care,3750,-0.011914962,-0.002284531,0.074481458
+t1_etf,all,fixed_w07,fixed,Industrials,3750,0.134855323,0.024666715,0.040692591
+t1_etf,all,fixed_w07,fixed,Semiconductors,3750,0.114480159,0.026035743,0.041265140
+t1_etf,all,fixed_w10,fixed,Energy,3750,0.093987440,0.018871377,0.063365667
+t1_etf,all,fixed_w10,fixed,Financials,3750,0.075501477,0.014884306,0.068043918
+t1_etf,all,fixed_w10,fixed,Health Care,3750,-0.091831729,-0.017607479,0.107788556
+t1_etf,all,fixed_w10,fixed,Industrials,3750,0.151756222,0.027758099,0.051103453
+t1_etf,all,fixed_w10,fixed,Semiconductors,3750,0.112598441,0.025607792,0.056831181
+t1_etf,all,fixed_w15,fixed,Energy,3750,0.129029567,0.025907351,0.008862331
+t1_etf,all,fixed_w15,fixed,Financials,3750,0.060967349,0.012019059,0.026120583
+t1_etf,all,fixed_w15,fixed,Health Care,3750,-0.154961453,-0.029711741,0.077576157
+t1_etf,all,fixed_w15,fixed,Industrials,3750,-0.010987393,-0.002009731,0.042835041
+t1_etf,all,fixed_w15,fixed,Semiconductors,3750,0.117776034,0.026785310,0.008031512
+t1_etf,all,fixed_w20,fixed,Energy,3750,0.217740772,0.043719333,-0.059419474
+t1_etf,all,fixed_w20,fixed,Financials,3750,-0.042489892,-0.008376426,0.005738098
+t1_etf,all,fixed_w20,fixed,Health Care,3750,-0.219547513,-0.042095235,0.047417327
+t1_etf,all,fixed_w20,fixed,Industrials,3750,-0.154224145,-0.028209513,0.029911091
+t1_etf,all,fixed_w20,fixed,Semiconductors,3750,0.137153773,0.031192308,-0.045253700
+t1_etf,all,fixed_w25,fixed,Energy,3750,0.211594576,0.042485262,-0.043082694
+t1_etf,all,fixed_w25,fixed,Financials,3750,-0.102443125,-0.020195563,0.035184857
+t1_etf,all,fixed_w25,fixed,Health Care,3750,-0.208734285,-0.040021946,0.059479258
+t1_etf,all,fixed_w25,fixed,Industrials,3750,-0.097016614,-0.017745545,0.031573754
+t1_etf,all,fixed_w25,fixed,Semiconductors,3750,0.191406454,0.043530768,-0.045921533
+t1_etf,all,fixed_w30,fixed,Energy,3750,0.098851678,0.019848049,0.043149213
+t1_etf,all,fixed_w30,fixed,Financials,3750,-0.050030010,-0.009862880,0.079959542
+t1_etf,all,fixed_w30,fixed,Health Care,3750,-0.110533065,-0.021193204,0.093443148
+t1_etf,all,fixed_w30,fixed,Industrials,3750,0.109812131,0.020086004,0.041914104
+t1_etf,all,fixed_w30,fixed,Semiconductors,3750,0.199869699,0.045455528,0.011491412
+t1_etf,all,fixed_w02,fixed_w01,Energy,3750,-0.011613685,-0.002333042,0.110245139
+t1_etf,all,fixed_w02,fixed_w01,Financials,3750,-0.006349390,-0.001251971,0.108389420
+t1_etf,all,fixed_w02,fixed_w01,Health Care,3750,0.154656175,0.029673971,0.069408782
+t1_etf,all,fixed_w02,fixed_w01,Industrials,3750,0.113356253,0.020713214,0.079596428
+t1_etf,all,fixed_w02,fixed_w01,Semiconductors,3750,0.171390079,0.038963077,0.060572450
+t1_etf,all,fixed_notices1,fixed,Energy,3750,0.086262162,0.017320248,0.157312762
+t1_etf,all,fixed_notices1,fixed,Financials,3750,0.095846768,0.018895162,0.154636561
+t1_etf,all,fixed_notices1,fixed,Health Care,3750,0.174544415,0.033466506,0.135574916
+t1_etf,all,fixed_notices1,fixed,Industrials,3750,0.210280305,0.038462882,0.127995954
+t1_etf,all,fixed_notices1,fixed,Semiconductors,3750,0.153465375,0.034901987,0.139979822
+t1_etf,all,fixed_notices2,fixed,Energy,3750,0.048075069,0.009652808,0.254341499
+t1_etf,all,fixed_notices2,fixed,Financials,3750,0.094071239,0.018545135,0.242110383
+t1_etf,all,fixed_notices2,fixed,Health Care,3750,0.258900315,0.049640596,0.202020039
+t1_etf,all,fixed_notices2,fixed,Industrials,3750,0.326576255,0.059734856,0.187484431
+t1_etf,all,fixed_notices2,fixed,Semiconductors,3750,0.331328522,0.075352658,0.178071438
+t1_etf,all,fixed_notices3,fixed,Energy,3750,0.006803931,0.001366135,0.192499668
+t1_etf,all,fixed_notices3,fixed,Financials,3750,0.012122445,0.002389810,0.190350229
+t1_etf,all,fixed_notices3,fixed,Health Care,3750,0.159865001,0.030651929,0.154111350
+t1_etf,all,fixed_notices3,fixed,Industrials,3750,0.339225200,0.062048506,0.114022085
+t1_etf,all,fixed_notices3,fixed,Semiconductors,3750,0.258361856,0.058758155,0.124850637
+t1_etf,all,fixed_notices4,fixed,Energy,3750,0.009760766,0.001959827,0.136067000
+t1_etf,all,fixed_notices4,fixed,Financials,3750,0.010589353,0.002087577,0.135289814
+t1_etf,all,fixed_notices4,fixed,Health Care,3750,0.083723530,0.016052842,0.117107347
+t1_etf,all,fixed_notices4,fixed,Industrials,3750,0.221284173,0.040475626,0.085952637
+t1_etf,all,fixed_notices4,fixed,Semiconductors,3750,0.220426099,0.050130584,0.078407839
+t1_etf,all,fixed_notices5,fixed,Energy,3750,-0.009657499,-0.001939092,0.094747822
+t1_etf,all,fixed_notices5,fixed,Financials,3750,0.006413903,0.001264432,0.090327305
+t1_etf,all,fixed_notices5,fixed,Health Care,3750,0.053577271,0.010272709,0.078578280
+t1_etf,all,fixed_notices5,fixed,Industrials,3750,0.147417744,0.026964538,0.057301252
+t1_etf,all,fixed_notices5,fixed,Semiconductors,3750,0.163666960,0.037222091,0.047325665
+t1_etf,all,fixed_notices7,fixed,Energy,3750,0.023286988,0.004675705,0.048006780
+t1_etf,all,fixed_notices7,fixed,Financials,3750,0.008661048,0.001707433,0.051485835
+t1_etf,all,fixed_notices7,fixed,Health Care,3750,-0.037222960,-0.007136994,0.062084173
+t1_etf,all,fixed_notices7,fixed,Industrials,3750,0.090511626,0.016555702,0.032417194
+t1_etf,all,fixed_notices7,fixed,Semiconductors,3750,0.119782104,0.027241542,0.020453499
+t1_etf,all,fixed_notices10,fixed,Energy,3750,0.086078096,0.017283290,0.025748251
+t1_etf,all,fixed_notices10,fixed,Financials,3750,0.053827726,0.010611558,0.033941242
+t1_etf,all,fixed_notices10,fixed,Health Care,3750,-0.127462456,-0.024439184,0.077079838
+t1_etf,all,fixed_notices10,fixed,Industrials,3750,0.052565207,0.009614830,0.034570125
+t1_etf,all,fixed_notices10,fixed,Semiconductors,3750,0.109007654,0.024791154,0.016918110
+t1_etf,all,fixed_notices15,fixed,Energy,3750,0.166227554,0.033376192,-0.056103030
+t1_etf,all,fixed_notices15,fixed,Financials,3750,0.011566672,0.002280245,-0.017116755
+t1_etf,all,fixed_notices15,fixed,Health Care,3750,-0.201044268,-0.038547490,0.033510556
+t1_etf,all,fixed_notices15,fixed,Industrials,3750,-0.192725297,-0.035251852,0.029115272
+t1_etf,all,fixed_notices15,fixed,Semiconductors,3750,0.117316410,0.026680780,-0.049371188
+t1_etf,all,fixed_notices20,fixed,Energy,3750,0.332353730,0.066732029,-0.162720660
+t1_etf,all,fixed_notices20,fixed,Financials,3750,-0.174997174,-0.034498815,-0.035893846
+t1_etf,all,fixed_notices20,fixed,Health Care,3750,-0.299816450,-0.057485706,-0.007214067
+t1_etf,all,fixed_notices20,fixed,Industrials,3750,-0.374021603,-0.068413200,0.006237552
+t1_etf,all,fixed_notices20,fixed,Semiconductors,3750,0.133446233,0.030349118,-0.121238443
+t1_etf,all,fixed_notices25,fixed,Energy,3750,0.366528099,0.073593769,-0.171308378
+t1_etf,all,fixed_notices25,fixed,Financials,3750,-0.284291126,-0.056044944,-0.009059246
+t1_etf,all,fixed_notices25,fixed,Health Care,3750,-0.319287542,-0.061219022,-0.002597216
+t1_etf,all,fixed_notices25,fixed,Industrials,3750,-0.358307156,-0.065538833,0.002717671
+t1_etf,all,fixed_notices25,fixed,Semiconductors,3750,0.201783481,0.045890772,-0.141357336
+t1_etf,all,fixed_notices30,fixed,Energy,3750,0.271159216,0.054445018,-0.069645615
+t1_etf,all,fixed_notices30,fixed,Financials,3750,-0.196989009,-0.038834269,0.046854387
+t1_etf,all,fixed_notices30,fixed,Health Care,3750,-0.205716930,-0.039443409,0.047294823
+t1_etf,all,fixed_notices30,fixed,Industrials,3750,-0.141892451,-0.025953893,0.030274810
+t1_etf,all,fixed_notices30,fixed,Semiconductors,3750,0.213563410,0.048569832,-0.064442424
+t1_etf,all,fixed_notices2,fixed_notices1,Energy,3750,-0.038220062,-0.007678423,0.097181616
+t1_etf,all,fixed_notices2,fixed_notices1,Financials,3750,-0.001777232,-0.000350528,0.087609297
+t1_etf,all,fixed_notices2,fixed_notices1,Health Care,3750,0.084503396,0.016197260,0.066535328
+t1_etf,all,fixed_notices2,fixed_notices1,Industrials,3750,0.116541012,0.021302447,0.059564717
+t1_etf,all,fixed_notices2,fixed_notices1,Semiconductors,3750,0.178136525,0.040508617,0.038145011
+t1_etf,all,level_notices1,level,Energy,3750,0.110153859,0.022157709,0.115101491
+t1_etf,all,level_notices1,level,Financials,3750,0.077515674,0.015302845,0.123106659
+t1_etf,all,level_notices1,level,Health Care,3750,0.173917670,0.033325846,0.099928584
+t1_etf,all,level_notices1,level,Industrials,3750,0.092683557,0.016912666,0.118887981
+t1_etf,all,level_notices1,level,Semiconductors,3750,0.116159604,0.026407196,0.113502123
+t1_etf,all,level_notices2,level,Energy,3750,0.100583935,0.020232697,0.175780701
+t1_etf,all,level_notices2,level,Financials,3750,0.064589200,0.012750950,0.184284472
+t1_etf,all,level_notices2,level,Health Care,3750,0.262478654,0.050295771,0.136518371
+t1_etf,all,level_notices2,level,Industrials,3750,0.092209443,0.016826151,0.175932219
+t1_etf,all,level_notices2,level,Semiconductors,3750,0.266342641,0.060549126,0.129558900
+t1_etf,all,level_notices3,level,Energy,3750,0.059361829,0.011940772,0.118664007
+t1_etf,all,level_notices3,level,Financials,3750,0.000516754,0.000102016,0.132862400
+t1_etf,all,level_notices3,level,Health Care,3750,0.150781642,0.028892555,0.096294486
+t1_etf,all,level_notices3,level,Industrials,3750,0.120003635,0.021897966,0.103773621
+t1_etf,all,level_notices3,level,Semiconductors,3750,0.193115170,0.043901925,0.081320295
+t1_etf,all,level_notices4,level,Energy,3750,0.028537118,0.005740309,0.074263679
+t1_etf,all,level_notices4,level,Financials,3750,0.012107115,0.002390140,0.078092192
+t1_etf,all,level_notices4,level,Health Care,3750,0.072705934,0.013931803,0.063254628
+t1_etf,all,level_notices4,level,Industrials,3750,0.048665105,0.008880288,0.068726411
+t1_etf,all,level_notices4,level,Semiconductors,3750,0.150100359,0.034123133,0.040046538
+t1_etf,all,level_notices5,level,Energy,3750,0.002081799,0.000418759,0.039908544
+t1_etf,all,level_notices5,level,Financials,3750,0.014300687,0.002823186,0.036726901
+t1_etf,all,level_notices5,level,Health Care,3750,0.042625658,0.008167865,0.029851920
+t1_etf,all,level_notices5,level,Industrials,3750,0.001965703,0.000358697,0.039070373
+t1_etf,all,level_notices5,level,Semiconductors,3750,0.090311902,0.020531097,0.015231069
+t1_etf,all,level_notices7,level,Energy,3750,-0.010982576,-0.002209171,0.000762161
+t1_etf,all,level_notices7,level,Financials,3750,0.005345417,0.001055272,-0.003308803
+t1_etf,all,level_notices7,level,Health Care,3750,-0.037950010,-0.007271925,0.007016000
+t1_etf,all,level_notices7,level,Industrials,3750,-0.016833886,-0.003071806,0.001799933
+t1_etf,all,level_notices7,level,Semiconductors,3750,0.043536146,0.009897310,-0.014880494
+t1_etf,all,level_notices10,level,Energy,3750,-0.005652902,-0.001137095,-0.031831401
+t1_etf,all,level_notices10,level,Financials,3750,-0.000927967,-0.000183196,-0.032871753
+t1_etf,all,level_notices10,level,Health Care,3750,-0.100771660,-0.019309716,-0.008975735
+t1_etf,all,level_notices10,level,Industrials,3750,-0.046532559,-0.008491146,-0.022108736
+t1_etf,all,level_notices10,level,Semiconductors,3750,0.011241618,0.002555618,-0.037689257
+t1_etf,all,level_notices15,level,Energy,3750,-0.000235287,-0.000047328,-0.099411330
+t1_etf,all,level_notices15,level,Financials,3750,-0.027626249,-0.005453867,-0.092212129
+t1_etf,all,level_notices15,level,Health Care,3750,-0.158319719,-0.030336990,-0.060769383
+t1_etf,all,level_notices15,level,Industrials,3750,-0.232985358,-0.042514591,-0.045194161
+t1_etf,all,level_notices15,level,Semiconductors,3750,-0.004878504,-0.001109057,-0.101405943
+t1_etf,all,level_notices20,level,Energy,3750,0.109044311,0.021934521,-0.232234522
+t1_etf,all,level_notices20,level,Financials,3750,-0.295847222,-0.058405016,-0.131052300
+t1_etf,all,level_notices20,level,Health Care,3750,-0.279117701,-0.053484120,-0.136199752
+t1_etf,all,level_notices20,level,Industrials,3750,-0.324937772,-0.059293840,-0.127570361
+t1_etf,all,level_notices20,level,Semiconductors,3750,-0.063065492,-0.014337022,-0.193160740
+t1_etf,all,level_notices25,level,Energy,3750,0.117517366,0.023638896,-0.289191197
+t1_etf,all,level_notices25,level,Financials,3750,-0.484141274,-0.095577300,-0.139304455
+t1_etf,all,level_notices25,level,Health Care,3750,-0.295693007,-0.056660256,-0.186447309
+t1_etf,all,level_notices25,level,Industrials,3750,-0.387646053,-0.070736692,-0.167144170
+t1_etf,all,level_notices25,level,Semiconductors,3750,-0.035390238,-0.008045456,-0.257984339
+t1_etf,all,level_notices30,level,Energy,3750,0.135653185,0.027286959,-0.199725525
+t1_etf,all,level_notices30,level,Financials,3750,-0.355865002,-0.070253494,-0.077262717
+t1_etf,all,level_notices30,level,Health Care,3750,-0.200283792,-0.038378083,-0.116139747
+t1_etf,all,level_notices30,level,Industrials,3750,-0.247434207,-0.045151181,-0.106556242
+t1_etf,all,level_notices30,level,Semiconductors,3750,-0.025370018,-0.005767505,-0.163713737
+t1_etf,all,level_notices2,level_notices1,Energy,3750,-0.009580477,-0.001927212,0.060749134
+t1_etf,all,level_notices2,level_notices1,Financials,3750,-0.012936502,-0.002554810,0.061253220
+t1_etf,all,level_notices2,level_notices1,Health Care,3750,0.088715276,0.016989310,0.036626387
+t1_etf,all,level_notices2,level_notices1,Industrials,3750,-0.000474554,-0.000086614,0.057112137
+t1_etf,all,level_notices2,level_notices1,Semiconductors,3750,0.150357692,0.034180932,0.016075022
+t1_loo,all,fixed_decay_one,fixed,Energy,3750,0.102664365,0.019167846,0.145850116
+t1_loo,all,fixed_decay_one,fixed,Financials,3750,0.034172109,0.006891281,0.163960874
+t1_loo,all,fixed_decay_one,fixed,Health Care,3750,0.075959007,0.015005840,0.153008415
+t1_loo,all,fixed_decay_one,fixed,Industrials,3750,0.301413625,0.052618593,0.103181191
+t1_loo,all,fixed_decay_one,fixed,Semiconductors,3750,0.184142835,0.044103604,0.123188026
+t1_loo,all,fixed_w01,fixed,Energy,3750,0.062279684,0.011627865,0.141282959
+t1_loo,all,fixed_w01,fixed,Financials,3750,0.153381413,0.030931496,0.119750614
+t1_loo,all,fixed_w01,fixed,Health Care,3750,0.071300445,0.014085533,0.140130170
+t1_loo,all,fixed_w01,fixed,Industrials,3750,0.250497131,0.043729963,0.100315038
+t1_loo,all,fixed_w01,fixed,Semiconductors,3750,0.109215234,0.026157876,0.131986662
+t1_loo,all,fixed_w02,fixed,Energy,3750,0.130600001,0.024383540,0.159233341
+t1_loo,all,fixed_w02,fixed,Financials,3750,0.025771571,0.005197196,0.186250113
+t1_loo,all,fixed_w02,fixed,Health Care,3750,0.161400327,0.031884928,0.152037798
+t1_loo,all,fixed_w02,fixed,Industrials,3750,0.261516080,0.045653571,0.131124586
+t1_loo,all,fixed_w02,fixed,Semiconductors,3750,0.195267925,0.046768147,0.140855098
+t1_loo,all,fixed_w03,fixed,Energy,3750,0.063969526,0.011943365,0.078046877
+t1_loo,all,fixed_w03,fixed,Financials,3750,-0.044378706,-0.008949584,0.105680006
+t1_loo,all,fixed_w03,fixed,Health Care,3750,0.012094119,0.002389215,0.091008199
+t1_loo,all,fixed_w03,fixed,Industrials,3750,0.209430503,0.036560851,0.047075895
+t1_loo,all,fixed_w03,fixed,Semiconductors,3750,0.139764815,0.033474732,0.055153537
+t1_loo,all,fixed_w04,fixed,Energy,3750,0.041389159,0.007727521,0.042720569
+t1_loo,all,fixed_w04,fixed,Financials,3750,-0.020690894,-0.004172607,0.058427267
+t1_loo,all,fixed_w04,fixed,Health Care,3750,-0.031160713,-0.006155856,0.060599359
+t1_loo,all,fixed_w04,fixed,Industrials,3750,0.083382385,0.014556289,0.033819697
+t1_loo,all,fixed_w04,fixed,Semiconductors,3750,0.127414099,0.030516642,0.015720535
+t1_loo,all,fixed_w05,fixed,Energy,3750,0.040297704,0.007523742,0.009349572
+t1_loo,all,fixed_w05,fixed,Financials,3750,0.013214244,0.002664836,0.015611064
+t1_loo,all,fixed_w05,fixed,Health Care,3750,-0.086690640,-0.017125894,0.040194004
+t1_loo,all,fixed_w05,fixed,Industrials,3750,-0.015207880,-0.002654881,0.021543500
+t1_loo,all,fixed_w05,fixed,Semiconductors,3750,0.103211384,0.024719908,-0.012613139
+t1_loo,all,fixed_w07,fixed,Energy,3750,-0.009919181,-0.001851951,-0.054463359
+t1_loo,all,fixed_w07,fixed,Financials,3750,0.141062601,0.028447236,-0.093436863
+t1_loo,all,fixed_w07,fixed,Health Care,3750,-0.216431564,-0.042756449,-0.004224989
+t1_loo,all,fixed_w07,fixed,Industrials,3750,-0.262962511,-0.045906078,-0.000291613
+t1_loo,all,fixed_w07,fixed,Semiconductors,3750,0.066471628,0.015920458,-0.081614544
+t1_loo,all,fixed_w10,fixed,Energy,3750,0.010524553,0.001964976,-0.114984028
+t1_loo,all,fixed_w10,fixed,Financials,3750,0.260413736,0.052516053,-0.180459247
+t1_loo,all,fixed_w10,fixed,Health Care,3750,-0.256811672,-0.050733613,-0.050866167
+t1_loo,all,fixed_w10,fixed,Industrials,3750,-0.542255505,-0.094663013,0.003770092
+t1_loo,all,fixed_w10,fixed,Semiconductors,3750,-0.002653273,-0.000635479,-0.119548328
+t1_loo,all,fixed_w15,fixed,Energy,3750,-0.028586693,-0.005337249,-0.178851344
+t1_loo,all,fixed_w15,fixed,Financials,3750,0.411824371,0.083050114,-0.292917298
+t1_loo,all,fixed_w15,fixed,Health Care,3750,-0.107792585,-0.021294621,-0.161383273
+t1_loo,all,fixed_w15,fixed,Industrials,3750,-1.135765165,-0.198273603,0.057518413
+t1_loo,all,fixed_w15,fixed,Semiconductors,3750,-0.037330658,-0.008940975,-0.186530931
+t1_loo,all,fixed_w20,fixed,Energy,3750,0.156610912,0.029239881,-0.247847956
+t1_loo,all,fixed_w20,fixed,Financials,3750,0.220150147,0.044396340,-0.271477412
+t1_loo,all,fixed_w20,fixed,Health Care,3750,-0.037651745,-0.007438171,-0.205490782
+t1_loo,all,fixed_w20,fixed,Industrials,3750,-1.259039033,-0.219793857,0.057497471
+t1_loo,all,fixed_w20,fixed,Semiconductors,3750,-0.078235807,-0.018738068,-0.201968884
+t1_loo,all,fixed_w25,fixed,Energy,3750,0.247467265,0.046203124,-0.242540565
+t1_loo,all,fixed_w25,fixed,Financials,3750,0.000929175,0.000187381,-0.189445944
+t1_loo,all,fixed_w25,fixed,Health Care,3750,0.060454245,0.011942846,-0.203124641
+t1_loo,all,fixed_w25,fixed,Industrials,3750,-1.132199244,-0.197651091,0.056451899
+t1_loo,all,fixed_w25,fixed,Semiconductors,3750,-0.049002260,-0.011736412,-0.183194119
+t1_loo,all,fixed_w30,fixed,Energy,3750,0.192458381,0.035932746,-0.199150394
+t1_loo,all,fixed_w30,fixed,Financials,3750,0.054688228,0.011028642,-0.171687239
+t1_loo,all,fixed_w30,fixed,Health Care,3750,0.117944654,0.023300181,-0.186100064
+t1_loo,all,fixed_w30,fixed,Industrials,3750,-1.070555005,-0.186889689,0.073724498
+t1_loo,all,fixed_w30,fixed,Semiconductors,3750,-0.039277908,-0.009407357,-0.153358687
+t1_loo,all,fixed_w02,fixed_w01,Energy,3750,0.068362893,0.012771836,0.017975779
+t1_loo,all,fixed_w02,fixed_w01,Financials,3750,-0.127805873,-0.025766904,0.066579228
+t1_loo,all,fixed_w02,fixed_w01,Health Care,3750,0.090164170,0.017821946,0.011924337
+t1_loo,all,fixed_w02,fixed_w01,Industrials,3750,0.011046620,0.001926045,0.030840486
+t1_loo,all,fixed_w02,fixed_w01,Semiconductors,3750,0.086146776,0.020636383,0.008880157
+t1_loo,all,fixed_notices1,fixed,Energy,3750,0.072723121,0.013577696,0.172780071
+t1_loo,all,fixed_notices1,fixed,Financials,3750,0.167437311,0.033766063,0.150729723
+t1_loo,all,fixed_notices1,fixed,Health Care,3750,0.168933323,0.033373085,0.150447042
+t1_loo,all,fixed_notices1,fixed,Industrials,3750,0.260303917,0.045441960,0.131637373
+t1_loo,all,fixed_notices1,fixed,Semiconductors,3750,0.116657000,0.027940235,0.165890943
+t1_loo,all,fixed_notices2,fixed,Energy,3750,0.143363509,0.026766538,0.189268022
+t1_loo,all,fixed_notices2,fixed,Financials,3750,0.017775504,0.003584678,0.221852415
+t1_loo,all,fixed_notices2,fixed,Health Care,3750,0.239324525,0.047278996,0.166264283
+t1_loo,all,fixed_notices2,fixed,Industrials,3750,0.294051357,0.051333342,0.156723827
+t1_loo,all,fixed_notices2,fixed,Semiconductors,3750,0.216001155,0.051733913,0.169579011
+t1_loo,all,fixed_notices3,fixed,Energy,3750,0.064977743,0.012131603,0.097695838
+t1_loo,all,fixed_notices3,fixed,Financials,3750,-0.087416213,-0.017628696,0.136804457
+t1_loo,all,fixed_notices3,fixed,Health Care,3750,0.068873195,0.013606025,0.097179128
+t1_loo,all,fixed_notices3,fixed,Industrials,3750,0.263500465,0.045999990,0.055228667
+t1_loo,all,fixed_notices3,fixed,Semiconductors,3750,0.156480714,0.037478316,0.071149852
+t1_loo,all,fixed_notices4,fixed,Energy,3750,0.042049962,0.007850895,0.064031800
+t1_loo,all,fixed_notices4,fixed,Financials,3750,-0.058907424,-0.011879502,0.089946084
+t1_loo,all,fixed_notices4,fixed,Health Care,3750,0.008907096,0.001759613,0.072488283
+t1_loo,all,fixed_notices4,fixed,Industrials,3750,0.155449875,0.027137306,0.039725362
+t1_loo,all,fixed_notices4,fixed,Semiconductors,3750,0.146381136,0.035059391,0.032700277
+t1_loo,all,fixed_notices5,fixed,Energy,3750,0.022140572,0.004133733,0.028547069
+t1_loo,all,fixed_notices5,fixed,Financials,3750,-0.016472563,-0.003321921,0.038421001
+t1_loo,all,fixed_notices5,fixed,Health Care,3750,-0.043135043,-0.008521406,0.044703642
+t1_loo,all,fixed_notices5,fixed,Industrials,3750,0.038382257,0.006700495,0.025017898
+t1_loo,all,fixed_notices5,fixed,Semiconductors,3750,0.118409827,0.028360050,-0.001326904
+t1_loo,all,fixed_notices7,fixed,Energy,3750,-0.021530685,-0.004019865,-0.039917258
+t1_loo,all,fixed_notices7,fixed,Financials,3750,0.125493442,0.025307499,-0.077400874
+t1_loo,all,fixed_notices7,fixed,Health Care,3750,-0.146964746,-0.029033153,-0.009285657
+t1_loo,all,fixed_notices7,fixed,Industrials,3750,-0.253406782,-0.044237909,0.009393313
+t1_loo,all,fixed_notices7,fixed,Semiconductors,3750,0.064712008,0.015499016,-0.068354958
+t1_loo,all,fixed_notices10,fixed,Energy,3750,0.025425975,0.004747131,-0.106887891
+t1_loo,all,fixed_notices10,fixed,Financials,3750,0.262506267,0.052938041,-0.169255040
+t1_loo,all,fixed_notices10,fixed,Health Care,3750,-0.185891292,-0.036723163,-0.056653132
+t1_loo,all,fixed_notices10,fixed,Industrials,3750,-0.579195594,-0.101111745,0.022930402
+t1_loo,all,fixed_notices10,fixed,Semiconductors,3750,-0.008495052,-0.002034629,-0.105391893
+t1_loo,all,fixed_notices15,fixed,Energy,3750,0.050618838,0.009450739,-0.188916194
+t1_loo,all,fixed_notices15,fixed,Financials,3750,0.430051380,0.086725844,-0.289251479
+t1_loo,all,fixed_notices15,fixed,Health Care,3750,-0.068369910,-0.013506600,-0.162860921
+t1_loo,all,fixed_notices15,fixed,Industrials,3750,-1.239807388,-0.216436536,0.087521320
+t1_loo,all,fixed_notices15,fixed,Semiconductors,3750,-0.043537229,-0.010427496,-0.175894657
+t1_loo,all,fixed_notices20,fixed,Energy,3750,0.271671151,0.050722086,-0.290335636
+t1_loo,all,fixed_notices20,fixed,Financials,3750,0.241328960,0.048667342,-0.293202421
+t1_loo,all,fixed_notices20,fixed,Health Care,3750,-0.045267458,-0.008942669,-0.219907113
+t1_loo,all,fixed_notices20,fixed,Industrials,3750,-1.450056746,-0.253140337,0.082058840
+t1_loo,all,fixed_notices20,fixed,Semiconductors,3750,-0.094832716,-0.022713154,-0.213931884
+t1_loo,all,fixed_notices25,fixed,Energy,3750,0.367756408,0.068661586,-0.322502346
+t1_loo,all,fixed_notices25,fixed,Financials,3750,0.001786037,0.000360179,-0.242990980
+t1_loo,all,fixed_notices25,fixed,Health Care,3750,0.047403654,0.009364678,-0.252967073
+t1_loo,all,fixed_notices25,fixed,Industrials,3750,-1.445804552,-0.252398020,0.071199161
+t1_loo,all,fixed_notices25,fixed,Semiconductors,3750,-0.081904349,-0.019616712,-0.228814346
+t1_loo,all,fixed_notices30,fixed,Energy,3750,0.328853950,0.061398342,-0.288124327
+t1_loo,all,fixed_notices30,fixed,Financials,3750,0.099394688,0.020044322,-0.241723193
+t1_loo,all,fixed_notices30,fixed,Health Care,3750,0.117843432,0.023280185,-0.244516987
+t1_loo,all,fixed_notices30,fixed,Industrials,3750,-1.487236986,-0.259630992,0.105035255
+t1_loo,all,fixed_notices30,fixed,Semiconductors,3750,-0.075253915,-0.018023883,-0.203694526
+t1_loo,all,fixed_notices2,fixed_notices1,Energy,3750,0.070691796,0.013209197,0.016516488
+t1_loo,all,fixed_notices2,fixed_notices1,Financials,3750,-0.149912816,-0.030227966,0.071230057
+t1_loo,all,fixed_notices2,fixed_notices1,Health Care,3750,0.070510318,0.013927372,0.015841073
+t1_loo,all,fixed_notices2,fixed_notices1,Industrials,3750,0.033835515,0.005900475,0.025119521
+t1_loo,all,fixed_notices2,fixed_notices1,Semiconductors,3750,0.099460182,0.023830400,0.003694197
+t1_loo,all,level_notices1,level,Energy,3750,0.082697951,0.015415278,0.176372121
+t1_loo,all,level_notices1,level,Financials,3750,0.270437219,0.054154777,0.130985827
+t1_loo,all,level_notices1,level,Health Care,3750,0.232700600,0.045751983,0.140852235
+t1_loo,all,level_notices1,level,Industrials,3750,0.138445909,0.024520788,0.163315613
+t1_loo,all,level_notices1,level,Semiconductors,3750,0.079576404,0.019068000,0.183911464
+t1_loo,all,level_notices2,level,Energy,3750,0.163162680,0.030414273,0.193274423
+t1_loo,all,level_notices2,level,Financials,3750,0.170679063,0.034178308,0.191913662
+t1_loo,all,level_notices2,level,Health Care,3750,0.360588094,0.070896337,0.145341075
+t1_loo,all,level_notices2,level,Industrials,3750,0.069853273,0.012372033,0.213018018
+t1_loo,all,level_notices2,level,Semiconductors,3750,0.166099277,0.039800505,0.194456340
+t1_loo,all,level_notices3,level,Energy,3750,0.101121514,0.018849515,0.106996435
+t1_loo,all,level_notices3,level,Financials,3750,0.050901997,0.010193073,0.119672557
+t1_loo,all,level_notices3,level,Health Care,3750,0.156528860,0.030775622,0.093511233
+t1_loo,all,level_notices3,level,Industrials,3750,0.115468395,0.020451135,0.103842144
+t1_loo,all,level_notices3,level,Semiconductors,3750,0.106969824,0.025631978,0.105564606
+t1_loo,all,level_notices4,level,Energy,3750,0.058215523,0.010851641,0.082191130
+t1_loo,all,level_notices4,level,Financials,3750,0.039823547,0.007974624,0.087211320
+t1_loo,all,level_notices4,level,Health Care,3750,0.087515078,0.017206609,0.075325297
+t1_loo,all,level_notices4,level,Industrials,3750,0.082046012,0.014531544,0.076791277
+t1_loo,all,level_notices4,level,Semiconductors,3750,0.113336479,0.027157548,0.066498774
+t1_loo,all,level_notices5,level,Energy,3750,0.017019552,0.003172523,0.055291181
+t1_loo,all,level_notices5,level,Financials,3750,0.053429733,0.010699249,0.046836981
+t1_loo,all,level_notices5,level,Health Care,3750,0.055780993,0.010967273,0.046291394
+t1_loo,all,level_notices5,level,Industrials,3750,0.021034927,0.003725592,0.053994857
+t1_loo,all,level_notices5,level,Semiconductors,3750,0.081765446,0.019592536,0.037566205
+t1_loo,all,level_notices7,level,Energy,3750,-0.046461145,-0.008660571,-0.008171167
+t1_loo,all,level_notices7,level,Financials,3750,0.042840871,0.008578841,-0.029868590
+t1_loo,all,level_notices7,level,Health Care,3750,-0.082145017,-0.016150785,0.001048300
+t1_loo,all,level_notices7,level,Industrials,3750,-0.048493372,-0.008588883,-0.008166036
+t1_loo,all,level_notices7,level,Semiconductors,3750,0.039699743,0.009512804,-0.032643360
+t1_loo,all,level_notices10,level,Energy,3750,-0.048441306,-0.009029682,-0.051713051
+t1_loo,all,level_notices10,level,Financials,3750,0.060684687,0.012152047,-0.079093652
+t1_loo,all,level_notices10,level,Health Care,3750,-0.153941370,-0.030266888,-0.025935567
+t1_loo,all,level_notices10,level,Industrials,3750,-0.119114825,-0.021096971,-0.036464628
+t1_loo,all,level_notices10,level,Semiconductors,3750,-0.011942671,-0.002861688,-0.063443826
+t1_loo,all,level_notices15,level,Energy,3750,-0.095757708,-0.017849677,-0.108452563
+t1_loo,all,level_notices15,level,Financials,3750,0.085985546,0.017218518,-0.154178860
+t1_loo,all,level_notices15,level,Health Care,3750,-0.132775152,-0.026105332,-0.099554585
+t1_loo,all,level_notices15,level,Industrials,3750,-0.400215299,-0.070883962,-0.042779008
+t1_loo,all,level_notices15,level,Semiconductors,3750,-0.035329998,-0.008465731,-0.128383565
+t1_loo,all,level_notices20,level,Energy,3750,0.022911231,0.004270759,-0.201986705
+t1_loo,all,level_notices20,level,Financials,3750,-0.123571343,-0.024745035,-0.169202236
+t1_loo,all,level_notices20,level,Health Care,3750,-0.191845789,-0.037719392,-0.152286902
+t1_loo,all,level_notices20,level,Industrials,3750,-0.424082943,-0.075111269,-0.103238464
+t1_loo,all,level_notices20,level,Semiconductors,3750,-0.111676388,-0.026759759,-0.175313294
+t1_loo,all,level_notices25,level,Energy,3750,0.073586125,0.013716792,-0.236011441
+t1_loo,all,level_notices25,level,Financials,3750,-0.389877108,-0.078072492,-0.125324678
+t1_loo,all,level_notices25,level,Health Care,3750,-0.135625511,-0.026665750,-0.188745023
+t1_loo,all,level_notices25,level,Industrials,3750,-0.346408785,-0.061354044,-0.142118191
+t1_loo,all,level_notices25,level,Semiconductors,3750,-0.108194935,-0.025925538,-0.200393551
+t1_loo,all,level_notices30,level,Energy,3750,0.075862764,0.014141168,-0.174445923
+t1_loo,all,level_notices30,level,Financials,3750,-0.320188605,-0.064117441,-0.079612018
+t1_loo,all,level_notices30,level,Health Care,3750,-0.052625638,-0.010346889,-0.146181550
+t1_loo,all,level_notices30,level,Industrials,3750,-0.291094189,-0.051557023,-0.092637697
+t1_loo,all,level_notices30,level,Semiconductors,3750,-0.066384820,-0.015907049,-0.147136963
+t1_loo,all,level_notices2,level_notices1,Energy,3750,0.080531326,0.015022868,0.016932165
+t1_loo,all,level_notices2,level_notices1,Financials,3750,-0.100028671,-0.020008264,0.061007747
+t1_loo,all,level_notices2,level_notices1,Health Care,3750,0.128185783,0.025184375,0.004495172
+t1_loo,all,level_notices2,level_notices1,Industrials,3750,-0.068687731,-0.012168092,0.049783710
+t1_loo,all,level_notices2,level_notices1,Semiconductors,3750,0.086591780,0.020765503,0.010564305
+t2_etf,all,fixed_decay_one,fixed,Energy,3630,0.038908446,0.007966540,0.029940212
+t2_etf,all,fixed_decay_one,fixed,Financials,3630,-0.004529422,-0.000817995,0.039778255
+t2_etf,all,fixed_decay_one,fixed,Health Care,3630,-0.045346180,-0.007978115,0.048242218
+t2_etf,all,fixed_decay_one,fixed,Industrials,3630,0.068610670,0.013614290,0.022658202
+t2_etf,all,fixed_decay_one,fixed,Semiconductors,3630,0.079037774,0.018991746,0.016828354
+t2_etf,all,fixed_w01,fixed,Energy,3630,0.017790535,0.003642628,0.063649952
+t2_etf,all,fixed_w01,fixed,Financials,3630,0.055925885,0.010099990,0.053893077
+t2_etf,all,fixed_w01,fixed,Health Care,3630,0.006227807,0.001095708,0.064515150
+t2_etf,all,fixed_w01,fixed,Industrials,3630,0.077625539,0.015403094,0.048476129
+t2_etf,all,fixed_w01,fixed,Semiconductors,3630,0.099958707,0.024018773,0.039806372
+t2_etf,all,fixed_w02,fixed,Energy,3630,0.017914855,0.003668083,0.045528188
+t2_etf,all,fixed_w02,fixed,Financials,3630,0.006951464,0.001255407,0.047130506
+t2_etf,all,fixed_w02,fixed,Health Care,3630,-0.001592587,-0.000280197,0.048727556
+t2_etf,all,fixed_w02,fixed,Industrials,3630,0.072539270,0.014393835,0.031788165
+t2_etf,all,fixed_w02,fixed,Semiconductors,3630,0.086718003,0.020837205,0.025058314
+t2_etf,all,fixed_w03,fixed,Energy,3630,0.033450887,0.006849100,-0.024991748
+t2_etf,all,fixed_w03,fixed,Financials,3630,-0.099164972,-0.017908796,0.005959492
+t2_etf,all,fixed_w03,fixed,Health Care,3630,-0.029328056,-0.005159918,-0.009544968
+t2_etf,all,fixed_w03,fixed,Industrials,3630,0.009164893,0.001818573,-0.018518786
+t2_etf,all,fixed_w03,fixed,Semiconductors,3630,0.005724311,0.001375477,-0.018955896
+t2_etf,all,fixed_w04,fixed,Energy,3630,0.084316835,0.017263950,-0.073182706
+t2_etf,all,fixed_w04,fixed,Financials,3630,-0.172378262,-0.031130823,-0.011964436
+t2_etf,all,fixed_w04,fixed,Health Care,3630,-0.091211419,-0.016047551,-0.030200370
+t2_etf,all,fixed_w04,fixed,Industrials,3630,-0.027880326,-0.005532242,-0.044166082
+t2_etf,all,fixed_w04,fixed,Semiconductors,3630,-0.022838790,-0.005487863,-0.046657967
+t2_etf,all,fixed_w05,fixed,Energy,3630,0.138748762,0.028408937,-0.111314311
+t2_etf,all,fixed_w05,fixed,Financials,3630,-0.214844526,-0.038800059,-0.026011108
+t2_etf,all,fixed_w05,fixed,Health Care,3630,-0.187305643,-0.032954173,-0.032958068
+t2_etf,all,fixed_w05,fixed,Industrials,3630,-0.042455230,-0.008424314,-0.064484991
+t2_etf,all,fixed_w05,fixed,Semiconductors,3630,-0.034725384,-0.008344057,-0.068143636
+t2_etf,all,fixed_w07,fixed,Energy,3630,0.266277190,0.054520501,-0.205457212
+t2_etf,all,fixed_w07,fixed,Financials,3630,-0.266893510,-0.048199897,-0.074040717
+t2_etf,all,fixed_w07,fixed,Health Care,3630,-0.395771142,-0.069631168,-0.047615335
+t2_etf,all,fixed_w07,fixed,Industrials,3630,-0.149337879,-0.029632843,-0.098851173
+t2_etf,all,fixed_w07,fixed,Semiconductors,3630,-0.066278049,-0.015925750,-0.122340149
+t2_etf,all,fixed_w10,fixed,Energy,3630,0.426343024,0.087294128,-0.339374276
+t2_etf,all,fixed_w10,fixed,Financials,3630,-0.278071277,-0.050218557,-0.161549605
+t2_etf,all,fixed_w10,fixed,Health Care,3630,-0.428680724,-0.075421213,-0.130052998
+t2_etf,all,fixed_w10,fixed,Industrials,3630,-0.565296308,-0.112170715,-0.087855180
+t2_etf,all,fixed_w10,fixed,Semiconductors,3630,-0.133492868,-0.032076594,-0.198122643
+t2_etf,all,fixed_w15,fixed,Energy,3630,0.835130257,0.170993691,-0.644473047
+t2_etf,all,fixed_w15,fixed,Financials,3630,-0.763063111,-0.137806136,-0.248615781
+t2_etf,all,fixed_w15,fixed,Health Care,3630,-0.404726567,-0.071206767,-0.328028868
+t2_etf,all,fixed_w15,fixed,Industrials,3630,-1.389668301,-0.275749346,-0.082055728
+t2_etf,all,fixed_w15,fixed,Semiconductors,3630,-0.115505008,-0.027754346,-0.413009306
+t2_etf,all,fixed_w20,fixed,Energy,3630,1.127082055,0.230771091,-0.738062300
+t2_etf,all,fixed_w20,fixed,Financials,3630,-1.359804553,-0.245575247,-0.134972521
+t2_etf,all,fixed_w20,fixed,Health Care,3630,-0.394628773,-0.069430182,-0.347961775
+t2_etf,all,fixed_w20,fixed,Industrials,3630,-1.403311696,-0.278456580,-0.096954121
+t2_etf,all,fixed_w20,fixed,Semiconductors,3630,0.027128589,0.006518646,-0.477405144
+t2_etf,all,fixed_w25,fixed,Energy,3630,0.870628142,0.178261916,-0.551381069
+t2_etf,all,fixed_w25,fixed,Financials,3630,-0.982293985,-0.177398353,-0.101079585
+t2_etf,all,fixed_w25,fixed,Health Care,3630,-0.400287162,-0.070425708,-0.230319629
+t2_etf,all,fixed_w25,fixed,Industrials,3630,-1.081204401,-0.214541417,-0.056990468
+t2_etf,all,fixed_w25,fixed,Semiconductors,3630,0.099381972,0.023880191,-0.373961671
+t2_etf,all,fixed_w30,fixed,Energy,3630,0.619650084,0.126873927,-0.392470813
+t2_etf,all,fixed_w30,fixed,Financials,3630,-0.595449874,-0.107535858,-0.094827784
+t2_etf,all,fixed_w30,fixed,Health Care,3630,-0.367099113,-0.064586670,-0.146410646
+t2_etf,all,fixed_w30,fixed,Industrials,3630,-0.774114257,-0.153606080,-0.039462522
+t2_etf,all,fixed_w30,fixed,Semiconductors,3630,0.056667896,0.013616556,-0.261749724
+t2_etf,all,fixed_w02,fixed_w01,Energy,3630,0.000124343,0.000025469,-0.018133305
+t2_etf,all,fixed_w02,fixed_w01,Financials,3630,-0.049001825,-0.008849386,-0.006766217
+t2_etf,all,fixed_w02,fixed_w01,Health Care,3630,-0.007820881,-0.001376651,-0.015797786
+t2_etf,all,fixed_w02,fixed_w01,Industrials,3630,-0.005090221,-0.001009807,-0.016696058
+t2_etf,all,fixed_w02,fixed_w01,Semiconductors,3630,-0.013253953,-0.003183296,-0.014753931
+t2_etf,all,fixed_notices1,fixed,Energy,3630,0.026861292,0.005499874,0.079480337
+t2_etf,all,fixed_notices1,fixed,Financials,3630,0.073207657,0.013221009,0.067714496
+t2_etf,all,fixed_notices1,fixed,Health Care,3630,0.032452245,0.005709582,0.076446862
+t2_etf,all,fixed_notices1,fixed,Industrials,3630,0.087012153,0.017265663,0.064175005
+t2_etf,all,fixed_notices1,fixed,Semiconductors,3630,0.112408979,0.027010411,0.054884049
+t2_etf,all,fixed_notices2,fixed,Energy,3630,0.013471355,0.002758272,0.061621531
+t2_etf,all,fixed_notices2,fixed,Financials,3630,0.027742998,0.005010274,0.057056669
+t2_etf,all,fixed_notices2,fixed,Health Care,3630,0.008009848,0.001409236,0.061104018
+t2_etf,all,fixed_notices2,fixed,Industrials,3630,0.088644778,0.017589622,0.042632632
+t2_etf,all,fixed_notices2,fixed,Semiconductors,3630,0.104022850,0.024995334,0.035233572
+t2_etf,all,fixed_notices3,fixed,Energy,3630,0.015696668,0.003213907,-0.018416874
+t2_etf,all,fixed_notices3,fixed,Financials,3630,-0.093979417,-0.016972306,0.006761269
+t2_etf,all,fixed_notices3,fixed,Health Care,3630,-0.032048093,-0.005638476,-0.007030561
+t2_etf,all,fixed_notices3,fixed,Industrials,3630,0.019767850,0.003922499,-0.019155605
+t2_etf,all,fixed_notices3,fixed,Semiconductors,3630,0.016822726,0.004042282,-0.020368712
+t2_etf,all,fixed_notices4,fixed,Energy,3630,0.061441891,0.012580284,-0.075798988
+t2_etf,all,fixed_notices4,fixed,Financials,3630,-0.187086229,-0.033787022,-0.016977912
+t2_etf,all,fixed_notices4,fixed,Health Care,3630,-0.095612975,-0.016821952,-0.037469072
+t2_etf,all,fixed_notices4,fixed,Industrials,3630,-0.030450393,-0.006042216,-0.051968613
+t2_etf,all,fixed_notices4,fixed,Semiconductors,3630,-0.015098136,-0.003627885,-0.058009938
+t2_etf,all,fixed_notices5,fixed,Energy,3630,0.123311871,0.025248219,-0.130652103
+t2_etf,all,fixed_notices5,fixed,Financials,3630,-0.266083157,-0.048053551,-0.037343232
+t2_etf,all,fixed_notices5,fixed,Health Care,3630,-0.186951637,-0.032891890,-0.055530837
+t2_etf,all,fixed_notices5,fixed,Industrials,3630,-0.065972775,-0.013090857,-0.081791656
+t2_etf,all,fixed_notices5,fixed,Semiconductors,3630,-0.041053691,-0.009864666,-0.090544816
+t2_etf,all,fixed_notices7,fixed,Energy,3630,0.279321168,0.057191267,-0.256375263
+t2_etf,all,fixed_notices7,fixed,Financials,3630,-0.387540773,-0.069988309,-0.093607811
+t2_etf,all,fixed_notices7,fixed,Health Care,3630,-0.366085809,-0.064408391,-0.099849925
+t2_etf,all,fixed_notices7,fixed,Industrials,3630,-0.231369509,-0.045910229,-0.125728839
+t2_etf,all,fixed_notices7,fixed,Semiconductors,3630,-0.098112951,-0.023575262,-0.162055480
+t2_etf,all,fixed_notices10,fixed,Energy,3630,0.539835354,0.110531787,-0.437034686
+t2_etf,all,fixed_notices10,fixed,Financials,3630,-0.434201520,-0.078415053,-0.193560916
+t2_etf,all,fixed_notices10,fixed,Health Care,3630,-0.402056898,-0.070737071,-0.201784046
+t2_etf,all,fixed_notices10,fixed,Industrials,3630,-0.772529412,-0.153291602,-0.104454821
+t2_etf,all,fixed_notices10,fixed,Semiconductors,3630,-0.187724321,-0.045107705,-0.252611087
+t2_etf,all,fixed_notices15,fixed,Energy,3630,1.021618446,0.209177320,-0.767220905
+t2_etf,all,fixed_notices15,fixed,Financials,3630,-0.979086665,-0.176819124,-0.273534508
+t2_etf,all,fixed_notices15,fixed,Health Care,3630,-0.449658818,-0.079112056,-0.390555961
+t2_etf,all,fixed_notices15,fixed,Industrials,3630,-1.631042180,-0.323644724,-0.096447593
+t2_etf,all,fixed_notices15,fixed,Semiconductors,3630,-0.127163847,-0.030555813,-0.487550641
+t2_etf,all,fixed_notices20,fixed,Energy,3630,1.362448729,0.278962635,-0.917066082
+t2_etf,all,fixed_notices20,fixed,Financials,3630,-1.738229166,-0.313917214,-0.166482107
+t2_etf,all,fixed_notices20,fixed,Health Care,3630,-0.523790482,-0.092154630,-0.434650152
+t2_etf,all,fixed_notices20,fixed,Industrials,3630,-1.682709294,-0.333896935,-0.145260077
+t2_etf,all,fixed_notices20,fixed,Semiconductors,3630,0.044416994,0.010672824,-0.606816146
+t2_etf,all,fixed_notices25,fixed,Energy,3630,1.014765016,0.207774074,-0.642445627
+t2_etf,all,fixed_notices25,fixed,Financials,3630,-1.195935715,-0.215981192,-0.106356601
+t2_etf,all,fixed_notices25,fixed,Health Care,3630,-0.536385488,-0.094370570,-0.253330015
+t2_etf,all,fixed_notices25,fixed,Industrials,3630,-1.196412965,-0.237402042,-0.081999110
+t2_etf,all,fixed_notices25,fixed,Semiconductors,3630,0.153356277,0.036849512,-0.447510716
+t2_etf,all,fixed_notices30,fixed,Energy,3630,0.635310599,0.130080431,-0.390941201
+t2_etf,all,fixed_notices30,fixed,Financials,3630,-0.620313190,-0.112026074,-0.083950192
+t2_etf,all,fixed_notices30,fixed,Health Care,3630,-0.468898338,-0.082497018,-0.119309196
+t2_etf,all,fixed_notices30,fixed,Industrials,3630,-0.734526921,-0.145750837,-0.043744502
+t2_etf,all,fixed_notices30,fixed,Semiconductors,3630,0.122263399,0.029378300,-0.276674854
+t2_etf,all,fixed_notices2,fixed_notices1,Energy,3630,-0.013393535,-0.002743487,-0.017873012
+t2_etf,all,fixed_notices2,fixed_notices1,Financials,3630,-0.045497967,-0.008216380,-0.010665049
+t2_etf,all,fixed_notices2,fixed_notices1,Health Care,3630,-0.024450333,-0.004303302,-0.015354582
+t2_etf,all,fixed_notices2,fixed_notices1,Industrials,3630,0.001634046,0.000324181,-0.021556208
+t2_etf,all,fixed_notices2,fixed_notices1,Semiconductors,3630,-0.008395566,-0.002016463,-0.019661268
+t2_etf,all,level_notices1,level,Energy,3630,0.025762580,0.005322150,0.042686699
+t2_etf,all,level_notices1,level,Financials,3630,0.040872139,0.007375014,0.038820181
+t2_etf,all,level_notices1,level,Health Care,3630,0.043710087,0.007624974,0.038235413
+t2_etf,all,level_notices1,level,Industrials,3630,0.013363271,0.002646955,0.045569808
+t2_etf,all,level_notices1,level,Semiconductors,3630,0.067461532,0.016221346,0.030240526
+t2_etf,all,level_notices2,level,Energy,3630,0.003859374,0.000797287,0.027127270
+t2_etf,all,level_notices2,level,Financials,3630,0.022520908,0.004063698,0.022276355
+t2_etf,all,level_notices2,level,Health Care,3630,0.008310156,0.001449659,0.025280938
+t2_etf,all,level_notices2,level,Industrials,3630,0.003623286,0.000717689,0.026938733
+t2_etf,all,level_notices2,level,Semiconductors,3630,0.063597182,0.015292150,0.009253325
+t2_etf,all,level_notices3,level,Energy,3630,-0.071729053,-0.014818112,-0.015860270
+t2_etf,all,level_notices3,level,Financials,3630,-0.026034130,-0.004697627,-0.027703034
+t2_etf,all,level_notices3,level,Health Care,3630,-0.054271277,-0.009467313,-0.021724254
+t2_etf,all,level_notices3,level,Industrials,3630,0.012671159,0.002509863,-0.037300031
+t2_etf,all,level_notices3,level,Semiconductors,3630,-0.003862319,-0.000928707,-0.034853929
+t2_etf,all,level_notices4,level,Energy,3630,-0.108902323,-0.022497533,-0.057841717
+t2_etf,all,level_notices4,level,Financials,3630,-0.086030988,-0.015523527,-0.064506067
+t2_etf,all,level_notices4,level,Health Care,3630,-0.126044586,-0.021987754,-0.056207341
+t2_etf,all,level_notices4,level,Industrials,3630,0.009053097,0.001793209,-0.087518681
+t2_etf,all,level_notices4,level,Semiconductors,3630,-0.042313593,-0.010174442,-0.076645193
+t2_etf,all,level_notices5,level,Energy,3630,-0.105120910,-0.021716352,-0.110687987
+t2_etf,all,level_notices5,level,Financials,3630,-0.173104865,-0.031235233,-0.095542471
+t2_etf,all,level_notices5,level,Health Care,3630,-0.218893518,-0.038184717,-0.086430502
+t2_etf,all,level_notices5,level,Industrials,3630,0.015127466,0.002996401,-0.140330549
+t2_etf,all,level_notices5,level,Semiconductors,3630,-0.088990318,-0.021398013,-0.116042764
+t2_etf,all,level_notices7,level,Energy,3630,-0.118095079,-0.024396614,-0.250914078
+t2_etf,all,level_notices7,level,Financials,3630,-0.363838306,-0.065651386,-0.192572303
+t2_etf,all,level_notices7,level,Health Care,3630,-0.409769145,-0.071481875,-0.184110954
+t2_etf,all,level_notices7,level,Industrials,3630,-0.075960193,-0.015045956,-0.259912405
+t2_etf,all,level_notices7,level,Semiconductors,3630,-0.195047872,-0.046899898,-0.232475270
+t2_etf,all,level_notices10,level,Energy,3630,-0.156492377,-0.032328902,-0.418687722
+t2_etf,all,level_notices10,level,Financials,3630,-0.341699324,-0.061656604,-0.369547109
+t2_etf,all,level_notices10,level,Health Care,3630,-0.511484884,-0.089225601,-0.333468243
+t2_etf,all,level_notices10,level,Industrials,3630,-0.475280364,-0.094142038,-0.337164710
+t2_etf,all,level_notices10,level,Semiconductors,3630,-0.362519832,-0.087169079,-0.365156131
+t2_etf,all,level_notices15,level,Energy,3630,-0.223395890,-0.046150132,-0.768116603
+t2_etf,all,level_notices15,level,Financials,3630,-0.887517587,-0.160144655,-0.604521637
+t2_etf,all,level_notices15,level,Health Care,3630,-0.659514781,-0.115048567,-0.654755512
+t2_etf,all,level_notices15,level,Industrials,3630,-1.145444780,-0.226886096,-0.534589436
+t2_etf,all,level_notices15,level,Semiconductors,3630,-0.446474652,-0.107356290,-0.721785017
+t2_etf,all,level_notices20,level,Energy,3630,-0.064748358,-0.013376008,-1.110435330
+t2_etf,all,level_notices20,level,Financials,3630,-2.175515601,-0.392552442,-0.612353983
+t2_etf,all,level_notices20,level,Health Care,3630,-0.815095856,-0.142188792,-0.911172638
+t2_etf,all,level_notices20,level,Industrials,3630,-1.279037495,-0.253347721,-0.799409365
+t2_etf,all,level_notices20,level,Semiconductors,3630,-0.386551749,-0.092947632,-1.055188483
+t2_etf,all,level_notices25,level,Energy,3630,-0.034230862,-0.007071566,-0.967162344
+t2_etf,all,level_notices25,level,Financials,3630,-1.906615427,-0.344031797,-0.525162198
+t2_etf,all,level_notices25,level,Health Care,3630,-0.887510318,-0.154821079,-0.750539348
+t2_etf,all,level_notices25,level,Industrials,3630,-1.041450726,-0.206287281,-0.708479195
+t2_etf,all,level_notices25,level,Semiconductors,3630,-0.258767219,-0.062221424,-0.937679927
+t2_etf,all,level_notices30,level,Energy,3630,0.089716400,0.018534019,-0.728030239
+t2_etf,all,level_notices30,level,Financials,3630,-1.391625664,-0.251106475,-0.375799683
+t2_etf,all,level_notices30,level,Health Care,3630,-0.693518851,-0.120980381,-0.530692288
+t2_etf,all,level_notices30,level,Industrials,3630,-0.705105306,-0.139665039,-0.523031924
+t2_etf,all,level_notices30,level,Semiconductors,3630,-0.273976604,-0.065878570,-0.649358172
+t2_etf,all,level_notices2,level_notices1,Energy,3630,-0.021908851,-0.004526637,-0.015566074
+t2_etf,all,level_notices2,level_notices1,Financials,3630,-0.018358734,-0.003312615,-0.016550250
+t2_etf,all,level_notices2,level_notices1,Health Care,3630,-0.035415411,-0.006177736,-0.012959430
+t2_etf,all,level_notices2,level_notices1,Industrials,3630,-0.009741287,-0.001930022,-0.018639569
+t2_etf,all,level_notices2,level_notices1,Semiconductors,3630,-0.003866959,-0.000929560,-0.020993550
+t2_loo,all,fixed_decay_one,fixed,Energy,3630,-0.141158390,-0.023846119,-0.036189078
+t2_loo,all,fixed_decay_one,fixed,Financials,3630,0.162937778,0.033898239,-0.110889953
+t2_loo,all,fixed_decay_one,fixed,Health Care,3630,-0.077906059,-0.014539634,-0.048418430
+t2_loo,all,fixed_decay_one,fixed,Industrials,3630,-0.089807108,-0.015922932,-0.046187981
+t2_loo,all,fixed_decay_one,fixed,Semiconductors,3630,-0.129340965,-0.033511270,-0.027547900
+t2_loo,all,fixed_w01,fixed,Energy,3630,-0.009943335,-0.001679744,-0.012813823
+t2_loo,all,fixed_w01,fixed,Financials,3630,0.016032654,0.003335499,-0.019779390
+t2_loo,all,fixed_w01,fixed,Health Care,3630,-0.054789659,-0.010225413,-0.002586147
+t2_loo,all,fixed_w01,fixed,Industrials,3630,-0.002451158,-0.000434594,-0.014457680
+t2_loo,all,fixed_w01,fixed,Semiconductors,3630,-0.012831923,-0.003324655,-0.012153003
+t2_loo,all,fixed_w02,fixed,Energy,3630,-0.077214880,-0.013044037,-0.021442240
+t2_loo,all,fixed_w02,fixed,Financials,3630,0.076749619,0.015967303,-0.059133729
+t2_loo,all,fixed_w02,fixed,Health Care,3630,-0.051734813,-0.009655286,-0.026075128
+t2_loo,all,fixed_w02,fixed,Industrials,3630,-0.038615935,-0.006846662,-0.029193369
+t2_loo,all,fixed_w02,fixed,Semiconductors,3630,-0.066714879,-0.017285323,-0.018327093
+t2_loo,all,fixed_w03,fixed,Energy,3630,-0.200513235,-0.033873031,0.004252609
+t2_loo,all,fixed_w03,fixed,Financials,3630,0.294990176,0.061370958,-0.115801621
+t2_loo,all,fixed_w03,fixed,Health Care,3630,-0.001060426,-0.000197908,-0.037056846
+t2_loo,all,fixed_w03,fixed,Industrials,3630,-0.107267551,-0.019018695,-0.013759752
+t2_loo,all,fixed_w03,fixed,Semiconductors,3630,-0.149059320,-0.038620147,0.011177272
+t2_loo,all,fixed_w04,fixed,Energy,3630,-0.270554414,-0.045705203,0.013163681
+t2_loo,all,fixed_w04,fixed,Financials,3630,0.528172436,0.109883146,-0.182647070
+t2_loo,all,fixed_w04,fixed,Health Care,3630,-0.039871597,-0.007441250,-0.033593623
+t2_loo,all,fixed_w04,fixed,Industrials,3630,-0.169495889,-0.030051871,-0.005729210
+t2_loo,all,fixed_w04,fixed,Semiconductors,3630,-0.237174423,-0.061450107,0.036016401
+t2_loo,all,fixed_w05,fixed,Energy,3630,-0.337513515,-0.057016714,0.034271671
+t2_loo,all,fixed_w05,fixed,Financials,3630,0.730275371,0.151929464,-0.227871363
+t2_loo,all,fixed_w05,fixed,Health Care,3630,-0.030749391,-0.005738769,-0.028026424
+t2_loo,all,fixed_w05,fixed,Industrials,3630,-0.191725414,-0.033993198,0.006634977
+t2_loo,all,fixed_w05,fixed,Semiconductors,3630,-0.323110107,-0.083715395,0.074477287
+t2_loo,all,fixed_w07,fixed,Energy,3630,-0.446757332,-0.075471451,0.055359454
+t2_loo,all,fixed_w07,fixed,Financials,3630,1.064190431,0.221398513,-0.316763177
+t2_loo,all,fixed_w07,fixed,Health Care,3630,0.073306625,0.013681240,-0.053045010
+t2_loo,all,fixed_w07,fixed,Industrials,3630,-0.414474887,-0.073487008,0.053510545
+t2_loo,all,fixed_w07,fixed,Semiconductors,3630,-0.446115849,-0.115585256,0.116237575
+t2_loo,all,fixed_w10,fixed,Energy,3630,-0.456806872,-0.077169137,0.282652437
+t2_loo,all,fixed_w10,fixed,Financials,3630,2.101724535,0.437251336,-0.352945118
+t2_loo,all,fixed_w10,fixed,Health Care,3630,0.888936445,0.165902511,-0.010042362
+t2_loo,all,fixed_w10,fixed,Industrials,3630,-1.197235401,-0.212271599,0.449746711
+t2_loo,all,fixed_w10,fixed,Semiconductors,3630,-0.602019635,-0.155978753,0.423417360
+t2_loo,all,fixed_w15,fixed,Energy,3630,-0.374790801,-0.063314027,0.546805574
+t2_loo,all,fixed_w15,fixed,Financials,3630,2.906255580,0.604629253,-0.269598932
+t2_loo,all,fixed_w15,fixed,Health Care,3630,2.078760975,0.387959867,0.003883737
+t2_loo,all,fixed_w15,fixed,Industrials,3630,-2.135982347,-0.378712814,0.935739604
+t2_loo,all,fixed_w15,fixed,Semiconductors,3630,-0.615392255,-0.159443498,0.743091756
+t2_loo,all,fixed_w20,fixed,Energy,3630,0.572196981,0.096662178,0.452516666
+t2_loo,all,fixed_w20,fixed,Financials,3630,1.767863777,0.367793584,0.132508479
+t2_loo,all,fixed_w20,fixed,Health Care,3630,2.366668955,0.441692231,0.038164969
+t2_loo,all,fixed_w20,fixed,Industrials,3630,-1.501975844,-0.266302528,0.898308386
+t2_loo,all,fixed_w20,fixed,Semiconductors,3630,-0.644985967,-0.167111006,0.863596923
+t2_loo,all,fixed_w25,fixed,Energy,3630,0.688352787,0.116284569,0.469995154
+t2_loo,all,fixed_w25,fixed,Financials,3630,1.987170697,0.413419089,0.118016138
+t2_loo,all,fixed_w25,fixed,Health Care,3630,2.265011933,0.422719947,0.103474134
+t2_loo,all,fixed_w25,fixed,Industrials,3630,-1.622771281,-0.287719737,0.965848823
+t2_loo,all,fixed_w25,fixed,Semiconductors,3630,-0.609130792,-0.157821200,0.897148213
+t2_loo,all,fixed_w30,fixed,Energy,3630,0.558557480,0.094358034,0.647191261
+t2_loo,all,fixed_w30,fixed,Financials,3630,2.799964806,0.582516087,0.062758699
+t2_loo,all,fixed_w30,fixed,Health Care,3630,1.924142718,0.359103409,0.335781889
+t2_loo,all,fixed_w30,fixed,Industrials,3630,-1.506347055,-0.267077550,1.093104861
+t2_loo,all,fixed_w30,fixed,Semiconductors,3630,-0.527540501,-0.136681770,1.037781298
+t2_loo,all,fixed_w02,fixed_w01,Energy,3630,-0.067264857,-0.011362892,-0.008627312
+t2_loo,all,fixed_w02,fixed_w01,Financials,3630,0.060726701,0.012630248,-0.039346557
+t2_loo,all,fixed_w02,fixed_w01,Health Care,3630,0.003053173,0.000570057,-0.023488373
+t2_loo,all,fixed_w02,fixed_w01,Industrials,3630,-0.036163891,-0.006411278,-0.014733558
+t2_loo,all,fixed_w02,fixed_w01,Semiconductors,3630,-0.053876043,-0.013958947,-0.006173339
+t2_loo,all,fixed_notices1,fixed,Energy,3630,0.000765337,0.000129290,-0.000097843
+t2_loo,all,fixed_notices1,fixed,Financials,3630,0.015492606,0.003223145,-0.004009275
+t2_loo,all,fixed_notices1,fixed,Health Care,3630,-0.031540453,-0.005886406,0.007296044
+t2_loo,all,fixed_notices1,fixed,Industrials,3630,0.012845363,0.002277502,-0.002710016
+t2_loo,all,fixed_notices1,fixed,Semiconductors,3630,0.001175043,0.000304445,-0.000346156
+t2_loo,all,fixed_notices2,fixed,Energy,3630,-0.066286198,-0.011197837,-0.009338516
+t2_loo,all,fixed_notices2,fixed,Financials,3630,0.047982470,0.009982468,-0.036544017
+t2_loo,all,fixed_notices2,fixed,Health Care,3630,-0.016661972,-0.003109629,-0.019485793
+t2_loo,all,fixed_notices2,fixed,Industrials,3630,-0.018811606,-0.003335325,-0.018990500
+t2_loo,all,fixed_notices2,fixed,Semiconductors,3630,-0.043607826,-0.011298459,-0.010339108
+t2_loo,all,fixed_notices3,fixed,Energy,3630,-0.188592134,-0.031859180,0.022792575
+t2_loo,all,fixed_notices3,fixed,Financials,3630,0.263543669,0.054828699,-0.085542249
+t2_loo,all,fixed_notices3,fixed,Health Care,3630,0.079157297,0.014773153,-0.034043740
+t2_loo,all,fixed_notices3,fixed,Industrials,3630,-0.094773479,-0.016803477,0.004724070
+t2_loo,all,fixed_notices3,fixed,Semiconductors,3630,-0.130672217,-0.033856187,0.028261549
+t2_loo,all,fixed_notices4,fixed,Energy,3630,-0.243366931,-0.041112376,0.042124642
+t2_loo,all,fixed_notices4,fixed,Financials,3630,0.504405512,0.104938578,-0.140212976
+t2_loo,all,fixed_notices4,fixed,Health Care,3630,0.105669251,0.019721088,-0.031750640
+t2_loo,all,fixed_notices4,fixed,Industrials,3630,-0.174466272,-0.030933127,0.030180202
+t2_loo,all,fixed_notices4,fixed,Semiconductors,3630,-0.226629832,-0.058718082,0.071013131
+t2_loo,all,fixed_notices5,fixed,Energy,3630,-0.282451266,-0.047714957,0.072675914
+t2_loo,all,fixed_notices5,fixed,Financials,3630,0.725994819,0.151038920,-0.174700664
+t2_loo,all,fixed_notices5,fixed,Health Care,3630,0.178774329,0.033364714,-0.025426347
+t2_loo,all,fixed_notices5,fixed,Industrials,3630,-0.223877876,-0.039693877,0.063665571
+t2_loo,all,fixed_notices5,fixed,Semiconductors,3630,-0.325409327,-0.084311106,0.130913502
+t2_loo,all,fixed_notices7,fixed,Energy,3630,-0.252028002,-0.042575505,0.096354530
+t2_loo,all,fixed_notices7,fixed,Financials,3630,1.084483410,0.225620347,-0.237536769
+t2_loo,all,fixed_notices7,fixed,Health Care,3630,0.359612593,0.067114620,-0.036407708
+t2_loo,all,fixed_notices7,fixed,Industrials,3630,-0.506149772,-0.089741100,0.154665155
+t2_loo,all,fixed_notices7,fixed,Semiconductors,3630,-0.474412354,-0.122916667,0.216516038
+t2_loo,all,fixed_notices10,fixed,Energy,3630,-0.072956458,-0.012324654,0.296900727
+t2_loo,all,fixed_notices10,fixed,Financials,3630,2.167675179,0.450971977,-0.273439248
+t2_loo,all,fixed_notices10,fixed,Health Care,3630,1.105683961,0.206354173,0.034505800
+t2_loo,all,fixed_notices10,fixed,Industrials,3630,-1.371578350,-0.243182860,0.580532222
+t2_loo,all,fixed_notices10,fixed,Semiconductors,3630,-0.646095553,-0.167398491,0.542333041
+t2_loo,all,fixed_notices15,fixed,Energy,3630,0.139580404,0.023579547,0.529971472
+t2_loo,all,fixed_notices15,fixed,Financials,3630,2.952918667,0.614337232,-0.189802438
+t2_loo,all,fixed_notices15,fixed,Health Care,3630,2.212307228,0.412883650,0.062872294
+t2_loo,all,fixed_notices15,fixed,Industrials,3630,-2.373119289,-0.420757543,1.075460304
+t2_loo,all,fixed_notices15,fixed,Semiconductors,3630,-0.640778255,-0.166020819,0.850366420
+t2_loo,all,fixed_notices20,fixed,Energy,3630,1.045919212,0.176688854,0.413571203
+t2_loo,all,fixed_notices20,fixed,Financials,3630,1.756501042,0.365429634,0.195673969
+t2_loo,all,fixed_notices20,fixed,Health Care,3630,2.612170273,0.487510226,0.040430039
+t2_loo,all,fixed_notices20,fixed,Industrials,3630,-1.815590489,-0.321906866,1.023827843
+t2_loo,all,fixed_notices20,fixed,Semiconductors,3630,-0.723012352,-0.187327054,0.955209411
+t2_loo,all,fixed_notices25,fixed,Energy,3630,1.082951416,0.182944765,0.418175555
+t2_loo,all,fixed_notices25,fixed,Financials,3630,1.980842845,0.412102617,0.149471220
+t2_loo,all,fixed_notices25,fixed,Health Care,3630,2.495056205,0.465653187,0.079698139
+t2_loo,all,fixed_notices25,fixed,Industrials,3630,-1.963345832,-0.348104106,1.067926234
+t2_loo,all,fixed_notices25,fixed,Semiconductors,3630,-0.702912092,-0.182119228,0.961788661
+t2_loo,all,fixed_notices30,fixed,Energy,3630,0.895702862,0.151312559,0.614517839
+t2_loo,all,fixed_notices30,fixed,Financials,3630,2.861985773,0.595419182,0.084095218
+t2_loo,all,fixed_notices30,fixed,Health Care,3630,2.071004508,0.386512275,0.338722510
+t2_loo,all,fixed_notices30,fixed,Industrials,3630,-1.789872847,-0.317347090,1.190431178
+t2_loo,all,fixed_notices30,fixed,Semiconductors,3630,-0.593911660,-0.153878038,1.101212891
+t2_loo,all,fixed_notices2,fixed_notices1,Energy,3630,-0.067052048,-0.011327132,-0.009240664
+t2_loo,all,fixed_notices2,fixed_notices1,Financials,3630,0.032494898,0.006759327,-0.032533437
+t2_loo,all,fixed_notices2,fixed_notices1,Health Care,3630,0.014873790,0.002776777,-0.026783791
+t2_loo,all,fixed_notices2,fixed_notices1,Industrials,3630,-0.031661036,-0.005612830,-0.016280043
+t2_loo,all,fixed_notices2,fixed_notices1,Semiconductors,3630,-0.044783395,-0.011602910,-0.009992918
+t2_loo,all,level_notices1,level,Energy,3630,0.064234033,0.010884651,0.059341582
+t2_loo,all,level_notices1,level,Financials,3630,0.117600597,0.023547367,0.045792332
+t2_loo,all,level_notices1,level,Health Care,3630,0.042939353,0.007904076,0.064058055
+t2_loo,all,level_notices1,level,Industrials,3630,0.018052281,0.003311216,0.069631469
+t2_loo,all,level_notices1,level,Semiconductors,3630,0.055260334,0.014523312,0.061921208
+t2_loo,all,level_notices2,level,Energy,3630,0.034244026,0.005802754,0.025775652
+t2_loo,all,level_notices2,level,Financials,3630,0.039857839,0.007980803,0.024044265
+t2_loo,all,level_notices2,level,Health Care,3630,0.010387357,0.001912056,0.031006034
+t2_loo,all,level_notices2,level,Industrials,3630,-0.007622854,-0.001398212,0.035035130
+t2_loo,all,level_notices2,level,Semiconductors,3630,0.049134118,0.012913243,0.019394622
+t2_loo,all,level_notices3,level,Energy,3630,-0.135436153,-0.022950065,-0.004571543
+t2_loo,all,level_notices3,level,Financials,3630,0.014912271,0.002985909,-0.037176836
+t2_loo,all,level_notices3,level,Health Care,3630,-0.048244511,-0.008880625,-0.021897023
+t2_loo,all,level_notices3,level,Industrials,3630,0.008623469,0.001581749,-0.034692037
+t2_loo,all,level_notices3,level,Semiconductors,3630,0.001963676,0.000516086,-0.036982680
+t2_loo,all,level_notices4,level,Energy,3630,-0.247338883,-0.041912320,-0.030294031
+t2_loo,all,level_notices4,level,Financials,3630,0.048212533,0.009653677,-0.095936052
+t2_loo,all,level_notices4,level,Health Care,3630,-0.121462142,-0.022358186,-0.054802548
+t2_loo,all,level_notices4,level,Industrials,3630,0.004550018,0.000834581,-0.083161266
+t2_loo,all,level_notices4,level,Semiconductors,3630,-0.050570277,-0.013290689,-0.072956362
+t2_loo,all,level_notices5,level,Energy,3630,-0.349954239,-0.059300801,-0.055575820
+t2_loo,all,level_notices5,level,Financials,3630,0.076914899,0.015400801,-0.151118682
+t2_loo,all,level_notices5,level,Health Care,3630,-0.171361826,-0.031543488,-0.090591261
+t2_loo,all,level_notices5,level,Industrials,3630,0.017765803,0.003258670,-0.133138573
+t2_loo,all,level_notices5,level,Semiconductors,3630,-0.126606769,-0.033274312,-0.097919705
+t2_loo,all,level_notices7,level,Energy,3630,-0.440238049,-0.074599665,-0.115069087
+t2_loo,all,level_notices7,level,Financials,3630,0.069003211,0.013816630,-0.230049850
+t2_loo,all,level_notices7,level,Health Care,3630,-0.225943104,-0.041590555,-0.157587336
+t2_loo,all,level_notices7,level,Industrials,3630,-0.032374099,-0.005938178,-0.201122387
+t2_loo,all,level_notices7,level,Semiconductors,3630,-0.235366676,-0.061858180,-0.146926412
+t2_loo,all,level_notices10,level,Energy,3630,-0.529023367,-0.089644605,-0.121466695
+t2_loo,all,level_notices10,level,Financials,3630,0.362751559,0.072634361,-0.329048754
+t2_loo,all,level_notices10,level,Health Care,3630,0.080169354,0.014757202,-0.251598727
+t2_loo,all,level_notices10,level,Industrials,3630,-0.447725210,-0.082123424,-0.132755483
+t2_loo,all,level_notices10,level,Semiconductors,3630,-0.403901769,-0.106151936,-0.114457844
+t2_loo,all,level_notices15,level,Energy,3630,-0.818081274,-0.138626339,-0.194024257
+t2_loo,all,level_notices15,level,Financials,3630,0.267717148,0.053605459,-0.441850545
+t2_loo,all,level_notices15,level,Health Care,3630,0.527845084,0.097163267,-0.486485935
+t2_loo,all,level_notices15,level,Industrials,3630,-1.038733218,-0.190528311,-0.133783325
+t2_loo,all,level_notices15,level,Semiconductors,3630,-0.461869046,-0.121386677,-0.241982975
+t2_loo,all,level_notices20,level,Energy,3630,-0.390800440,-0.066222313,-0.453914088
+t2_loo,all,level_notices20,level,Financials,3630,-1.136115977,-0.227486431,-0.269744197
+t2_loo,all,level_notices20,level,Health Care,3630,0.491608145,0.090492940,-0.654119504
+t2_loo,all,level_notices20,level,Industrials,3630,-0.575984951,-0.105649302,-0.413396759
+t2_loo,all,level_notices20,level,Semiconductors,3630,-0.511209633,-0.134354183,-0.418979792
+t2_loo,all,level_notices25,level,Energy,3630,-0.311125253,-0.052721112,-0.468819098
+t2_loo,all,level_notices25,level,Financials,3630,-1.258743251,-0.252040298,-0.237640204
+t2_loo,all,level_notices25,level,Health Care,3630,0.286450901,0.052728549,-0.606460349
+t2_loo,all,level_notices25,level,Industrials,3630,-0.451128175,-0.082747608,-0.440068860
+t2_loo,all,level_notices25,level,Semiconductors,3630,-0.408334504,-0.107316931,-0.454134340
+t2_loo,all,level_notices30,level,Energy,3630,-0.392176043,-0.066455413,-0.331525861
+t2_loo,all,level_notices30,level,Financials,3630,-0.726266358,-0.145421546,-0.245548206
+t2_loo,all,level_notices30,level,Health Care,3630,0.083904114,0.015444679,-0.437844224
+t2_loo,all,level_notices30,level,Industrials,3630,-0.292439729,-0.053640383,-0.352891508
+t2_loo,all,level_notices30,level,Semiconductors,3630,-0.349029274,-0.091730554,-0.339227029
+t2_loo,all,level_notices2,level_notices1,Energy,3630,-0.030009282,-0.005084957,-0.033585860
+t2_loo,all,level_notices2,level_notices1,Financials,3630,-0.077834291,-0.015575936,-0.021758030
+t2_loo,all,level_notices2,level_notices1,Health Care,3630,-0.032565979,-0.005995627,-0.033073207
+t2_loo,all,level_notices2,level_notices1,Industrials,3630,-0.025679771,-0.004712264,-0.034620446
+t2_loo,all,level_notices2,level_notices1,Semiconductors,3630,-0.006129603,-0.001611038,-0.042552936

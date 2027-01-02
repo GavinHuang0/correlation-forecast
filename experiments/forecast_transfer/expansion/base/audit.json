@@ -1,0 +1,35 @@
+{
+  "files": {
+    "config/price_expansion.json": "0083e321b76ffe92e7ee5011219ddcaf3d9df506e868f87b41fb859673b457eb",
+    "config/quant_training_protocol_v2.json": "fa0ab9ca6992f480d7e8c000644cc95c12cfabbc1c4d98bed90e381e5ec39014",
+    "data/features/quant/training_v2/modeling_panel.parquet": "e1fa58f54633a5fdff65ccd16a27f738b3b79451b35cf9cd66f4d0aeb898dc11",
+    "experiments/forecast_transfer/expansion/base/t1_etf.csv": "f38c6b4aa6ea842154ebe00e83d44361a1ebccd9df4cf38b71f60173bbb8e46f",
+    "experiments/forecast_transfer/expansion/base/t1_loo.csv": "655afb95596dd9242481178ed0a4fbefcbd3ce8e49ae061bcc199f6cffc80981",
+    "experiments/forecast_transfer/expansion/base/t2_etf.csv": "8be6ccf5a15e8e8211dab217ca60a8874a94023763d30a90b46c2a7dc6285e6f",
+    "experiments/forecast_transfer/expansion/base/t2_loo.csv": "8164c7a2d30df2f21dce01a074dbb4fe61281704156e8ab8afce95519fd49325",
+    "experiments/forecast_transfer/expansion/control/t1_etf.json": "0f6042c14a2b22d4fe284665527180f030d07c835360de8fddb01a458f71ac53",
+    "experiments/forecast_transfer/expansion/control/t1_loo.json": "3185da24c865ac56fa10706e86b92eecd980e0a887842535a06095bd3ecaf09e",
+    "experiments/forecast_transfer/expansion/control/t2_etf.json": "f13d3a8b693530231c9ba00ce56b45f36b6bb78b674842307070a906b7a37176",
+    "experiments/forecast_transfer/expansion/control/t2_loo.json": "953546624e4acc4ce9b821272633a03a0496dce50caf9f3b3b4d4adf42e4e82a",
+    "outputs/forecast_transfer/expansion/base/t1_etf.parquet": "ee6c127bf104a8fbc31f01d6256ec9bc1d1c4a30b3a38a9ded61451e63cb23ec",
+    "outputs/forecast_transfer/expansion/base/t1_loo.parquet": "04ada2191f5a67e00cbf7ed5d004c7c0511cd658e3241f9d39881229bd2ed96a",
+    "outputs/forecast_transfer/expansion/base/t2_etf.parquet": "d463dda01e810583831454b474754aa492e728bfce57378743dc8bc61c84f80c",
+    "outputs/forecast_transfer/expansion/base/t2_loo.parquet": "4f859d2d800476f2ea8ebb32b3d03d7a56c94b174dd0236c803d3ab77273e23c",
+    "outputs/forecast_transfer/expansion/context.parquet": "558439e849e13f04f5ebb965b6b58a94366bace14d11d55cbd16ea1b3311ddd9",
+    "outputs/forecast_transfer/expansion/core.parquet": "d1b7d05ac9e7aae57f4b6fe05cbe582a14558f1d83234099c47f4b37d082196e",
+    "outputs/forecast_transfer/history.parquet": "a5816177217f0a3b92078cec2bbee5e0564e67cb081109fe9de1c70c034f3305",
+    "outputs/forecast_transfer/learning/native/t1_etf.parquet": "b6432efbaad0f5f03fff34cf085ad306dca3bbb21203e59fd3fee687640917aa",
+    "outputs/forecast_transfer/learning/native/t1_loo.parquet": "fb3398b74ee72202d96a393daabceaa425f78cf9fe3101411ae0488fb8bf727c",
+    "outputs/forecast_transfer/learning/native/t2_etf.parquet": "7ad48773fa94568ce4c5dfadcd5ad42e3aea941663241f18cc5b2b3c69391a9f",
+    "outputs/forecast_transfer/learning/native/t2_loo.parquet": "cdbbda9399085b269202198381f43caf1517eb837410034e7d56a804d296b6d2"
+  },
+  "rows": 97500,
+  "tree": {
+    "colsample_bytree": 0.8,
+    "learning_rate": 0.05,
+    "max_depth": 2,
+    "min_child_weight": 20,
+    "reg_lambda": 10,
+    "subsample": 0.8
+  }
+}

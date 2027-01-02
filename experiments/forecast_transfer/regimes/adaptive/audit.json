@@ -1,0 +1,30 @@
+{
+  "half_lives": [
+    63,
+    126,
+    252
+  ],
+  "input_sha256": {
+    "data/features/quant/training_v2/modeling_panel.parquet": "e1fa58f54633a5fdff65ccd16a27f738b3b79451b35cf9cd66f4d0aeb898dc11",
+    "data/prices/alpaca/calendar/2016-01-01_2026-06-30.json": "941056352b9ef21db689ea91787e6903f2ebb65017301ddfa1f518c6887c42e0",
+    "experiments/earnings_calendar/persistence/inputs.json": "fc555b886e77f7b965b4d7ad069a24a6967f5f3d9590d56fdfc74c732a5491fb",
+    "outputs/earnings_calendar/peer_bias/core/predictions.parquet": "0453cbb3e4c553931c0a8b5e1c28be369165d0633417771cfef6e21f7912ffdd",
+    "outputs/earnings_calendar/peer_bias/predictions.parquet": "6444dad12a0cdfe5fe292d65fdc28d9b0eaa9a7a2284a7205ae3c7439e3340e1",
+    "outputs/earnings_calendar/persistence/predictions.parquet": "4e85aaa45467a5c5af7e8799f9d8c29fe2090120a1155888001f2edc401a5f5b",
+    "outputs/forecast_transfer/transfer/t1_etf.parquet": "fdb0ee2d8a7ff46e66ffe77d5ef2a89e5231b850e2d88a2e08c61468cc46bf93",
+    "outputs/forecast_transfer/transfer/t1_loo.parquet": "068869fe31b19dfddb52ca761a7cc5ff94aa3663ca84a370bf9a8fbfe5cb10ea",
+    "outputs/forecast_transfer/transfer/t2_etf.parquet": "4051b4ad0faf74232a0b54c3ff84db316f0f31d7648a5610967a0579e20801d7"
+  },
+  "log_bandwidth": [
+    0.25,
+    0.35
+  ],
+  "max_replay_error": {
+    "t1_etf": 5.995204332975845e-15,
+    "t1_loo": 3.9968028886505635e-15,
+    "t2_etf": 4.884981308350689e-15,
+    "t2_loo": 4.440892098500626e-15
+  },
+  "stale_sessions": 20,
+  "weight_floor": 0.1
+}

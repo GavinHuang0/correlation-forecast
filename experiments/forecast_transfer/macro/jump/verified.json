@@ -1,0 +1,19 @@
+{
+  "coverage": {
+    "1": {
+      "alerts": 7,
+      "dates": 501,
+      "jumps": 40,
+      "report_days": 85
+    },
+    "5": {
+      "alerts": 7,
+      "dates": 485,
+      "jumps": 23,
+      "report_days": 85
+    }
+  },
+  "files": 17,
+  "logs": 10,
+  "paired_gains": 500
+}

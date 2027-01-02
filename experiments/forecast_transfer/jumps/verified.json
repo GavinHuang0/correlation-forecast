@@ -1,0 +1,37 @@
+{
+  "files_checked": 183,
+  "market": {
+    "1": {
+      "dates": 625,
+      "events": 51,
+      "models": 29
+    },
+    "5": {
+      "dates": 605,
+      "events": 26,
+      "models": 29
+    }
+  },
+  "stock": {
+    "t1_etf": {
+      "models": 47,
+      "protected": 1569,
+      "rows": 15030
+    },
+    "t1_loo": {
+      "models": 47,
+      "protected": 1569,
+      "rows": 15030
+    },
+    "t2_etf": {
+      "models": 47,
+      "protected": 2803,
+      "rows": 14550
+    },
+    "t2_loo": {
+      "models": 47,
+      "protected": 2803,
+      "rows": 14550
+    }
+  }
+}

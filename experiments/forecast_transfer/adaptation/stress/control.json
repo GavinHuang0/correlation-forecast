@@ -1,0 +1,29 @@
+{
+  "files": {
+    "config/quant_training_protocol_v2.json": "fa0ab9ca6992f480d7e8c000644cc95c12cfabbc1c4d98bed90e381e5ec39014",
+    "data/features/quant/training_v1/correlation_targets_and_loo_features.parquet": "b807c704e935ed7422d09cf7f9ff67ed224c96a54071fc49e71f9ef205b63337",
+    "data/features/quant/training_v2/modeling_panel.parquet": "e1fa58f54633a5fdff65ccd16a27f738b3b79451b35cf9cd66f4d0aeb898dc11",
+    "data/prices/alpaca/calendar/2016-01-01_2026-06-30.json": "941056352b9ef21db689ea91787e6903f2ebb65017301ddfa1f518c6887c42e0",
+    "experiments/forecast_transfer/adaptation/stress/lag/t1_etf.csv": "c3cbd28bde76e18f8e84832ae6961a8117659b1c26deabf52f4262362cd48eb0",
+    "experiments/forecast_transfer/adaptation/stress/lag/t1_loo.csv": "79e1c53a4b7a376f302b7626f1b46bf657ccfdda1c607dcc27c64615f237c817",
+    "experiments/forecast_transfer/adaptation/stress/lag/t2_etf.csv": "4d58e342ee8b87c1c146de7b8622b6f4c176c055d82562e7556e259ceee189bc",
+    "experiments/forecast_transfer/adaptation/stress/lag/t2_loo.csv": "d26b8688d72edb7ff36758cdf4c0dd0b2e75e229fa0066549901946db2602f46",
+    "experiments/forecast_transfer/adaptation/stress/ridge/t1_etf.csv": "4e8c1f08814cab20c184afe5d72f61cc54a1c15b7ec003df220fc80906da4359",
+    "experiments/forecast_transfer/adaptation/stress/ridge/t1_loo.csv": "ab7b74f5f542c869b7a493bbe6e1f9f14f5f073bf367c22de2d809c76e44c0ad",
+    "experiments/forecast_transfer/adaptation/stress/ridge/t2_etf.csv": "ebc6944a899546cf3bf17132766ae78ad708bbf6be8fc5304ff9f7a0e307a6ce",
+    "experiments/forecast_transfer/adaptation/stress/ridge/t2_loo.csv": "10637491b89ab0449ec758bbc3d70bd9398a0ca789e8f9ca982f8160ead9f21c",
+    "outputs/forecast_transfer/adaptation/stress/lag/t1_etf.parquet": "5b2ac2ec93da2225755846af120f24c04cbfb0b76bc3e5bbf3c1920c2c25b91b",
+    "outputs/forecast_transfer/adaptation/stress/lag/t1_loo.parquet": "8ebbdbb01f7a6a157a07b2b462043b77332cf1890f0e10496015e16ddd7b1bcd",
+    "outputs/forecast_transfer/adaptation/stress/lag/t2_etf.parquet": "8a4a50e071f25e9404e6b32e06e009e7639672ee535b67e6cdba4e2f742ccd4d",
+    "outputs/forecast_transfer/adaptation/stress/lag/t2_loo.parquet": "8cd6945887e82efc93b5098aafd92a0fe27e2f3f242e612d5aae0fb0b23583a3",
+    "outputs/forecast_transfer/adaptation/stress/ridge/t1_etf.parquet": "e60f9ce52dd6e80e7145da03b0c8fd3c2a40ccbf5f0fdb83332ea25c5cf3c6e3",
+    "outputs/forecast_transfer/adaptation/stress/ridge/t1_loo.parquet": "27690b20525b94ba17f164d9d740ce673d1eae70fa76a2b8bc11c54bdab3328f",
+    "outputs/forecast_transfer/adaptation/stress/ridge/t2_etf.parquet": "5070a1e9020bf69385e1fc0a8ea8d3885e52983bb52fc4016b03fc0c71b28c91",
+    "outputs/forecast_transfer/adaptation/stress/ridge/t2_loo.parquet": "bde144c99e1208495d152a7588cb70b44cec892d8c40cd600b4f1d4b49a90e3b",
+    "outputs/forecast_transfer/history.parquet": "a5816177217f0a3b92078cec2bbee5e0564e67cb081109fe9de1c70c034f3305",
+    "outputs/forecast_transfer/learning/grid/t1_etf.parquet": "c86021e8cf2a92eda6afdf470f50349f9f41e83624326c8d32f120806d3347b4",
+    "outputs/forecast_transfer/learning/grid/t1_loo.parquet": "f7d031691ce3149a591a15c1758a4ed147130ca5f70463f310c6b07bd397ab1e",
+    "outputs/forecast_transfer/learning/grid/t2_etf.parquet": "c727c492273d9d5736c260cf13fa402207264d1310186d760c60c43eb5f188a4",
+    "outputs/forecast_transfer/learning/grid/t2_loo.parquet": "210127c24faa1eea86c55eae34bd04fb0e3483964216fa7b150b1230ffcead96"
+  }
+}

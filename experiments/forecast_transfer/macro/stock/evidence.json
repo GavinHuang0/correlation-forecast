@@ -1,0 +1,13 @@
+{
+  "files": {
+    "experiments/forecast_transfer/macro/stock/metrics.csv": "3641e8f00a56a2eab1ee2b1bf9e250a4cf961b763ad9a3beb63e7dc7737d2714",
+    "experiments/forecast_transfer/macro/stock/omissions.csv": "994b2d54bd931e73a77d28c8b2d882e05a3da920e015d9d2883be205400821d7",
+    "experiments/forecast_transfer/macro/stock/scores.csv": "ae90815916fe6bf009fe3a156618ac0b64eff58fe1b61397ed720080559282fd",
+    "experiments/forecast_transfer/macro/stock/segments.csv": "b541e299d51b2e78aff01e02c5ff5c7f8cd63b329d3a8cbbd31076ef76ba7417",
+    "outputs/forecast_transfer/macro/daily.parquet": "3738ad821c5e4bc09851cf0122ec4fa45dde73b4da710959ed033788025cc21e",
+    "outputs/forecast_transfer/macro/stock/t1_etf.parquet": "8e5bb934128424ad8514d72ef1e553a50988aa2584e3be46447b5b80d643cce6",
+    "outputs/forecast_transfer/macro/stock/t1_loo.parquet": "71f97ec5f33daec5d3f961678d3fdc62da0e0c916ceafdcccc41c926b37adebf",
+    "outputs/forecast_transfer/macro/stock/t2_etf.parquet": "ff901ef54b587f9ab3f29122a40db6a66e256f04b0a49993263b264df865bfad",
+    "outputs/forecast_transfer/macro/stock/t2_loo.parquet": "e28643cd1e276103958a00a2abfe94549cd41655cd446e375ae693a7b5032045"
+  }
+}

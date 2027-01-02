@@ -1,0 +1,15 @@
+release_date,indicator,period,forecast,publication_date,source_url,poll
+2022-04-01,nfp,2022-03,475,2022-03-31,https://www.calculatedriskblog.com/2022/03/march-employment-preview.html,Calculated Risk reported consensus
+2022-04-01,unemployment,2022-03,3.7,2022-03-31,https://www.calculatedriskblog.com/2022/03/march-employment-preview.html,Calculated Risk reported consensus
+2022-11-10,cpi,2022-10,0.7,2022-11-09,https://www.calculatedriskblog.com/2022/11/thursday-cpi-unemployment-claims.html,Calculated Risk reported consensus
+2022-11-10,core_cpi,2022-10,0.5,2022-11-09,https://www.calculatedriskblog.com/2022/11/thursday-cpi-unemployment-claims.html,Calculated Risk reported consensus
+2022-12-02,nfp,2022-11,200,2022-12-01,https://www.calculatedriskblog.com/2022/12/november-employment-preview.html,Calculated Risk reported consensus
+2022-12-02,unemployment,2022-11,3.7,2022-12-01,https://www.calculatedriskblog.com/2022/12/november-employment-preview.html,Calculated Risk reported consensus
+2023-03-14,core_cpi,2023-02,0.4,2023-03-13,https://www.calculatedriskblog.com/2023/03/tuesday-cpi.html,Calculated Risk reported consensus
+2025-03-12,core_cpi,2025-02,0.3,2025-03-11,https://www.calculatedriskblog.com/2025/03/cpi-preview.html,Calculated Risk reported consensus
+2025-05-13,cpi,2025-04,0.3,2025-05-12,https://www.calculatedriskblog.com/2025/05/tuesday-cpi-q1-household-debt-and-credit.html?m=0,Calculated Risk reported consensus
+2025-05-13,core_cpi,2025-04,0.3,2025-05-12,https://www.calculatedriskblog.com/2025/05/tuesday-cpi-q1-household-debt-and-credit.html?m=0,Calculated Risk reported consensus
+2026-01-14,ppi,2025-11,0.3,2026-01-12,https://www.comerica.com/content/dam/comerica/en/insights/assets/economic-commentaries/2026/01-jan/Comerica%20Economic%20Weekly%201.12.26.pdf#page=3,Comerica Economic Weekly consensus
+2026-01-14,core_ppi,2025-11,0.2,2026-01-12,https://www.comerica.com/content/dam/comerica/en/insights/assets/economic-commentaries/2026/01-jan/Comerica%20Economic%20Weekly%201.12.26.pdf#page=3,Comerica Economic Weekly consensus
+2026-02-11,nfp,2026-01,70,2026-02-10,https://www.interactivebrokers.com/campus/traders-insight/forecast-expectations-for-tomorrows-nonfarm-payrolls-unemployment/,Reuters poll median of 75 via IBKR
+2026-02-11,unemployment,2026-01,4.4,2026-02-10,https://www.interactivebrokers.com/campus/traders-insight/forecast-expectations-for-tomorrows-nonfarm-payrolls-unemployment/,Reuters poll median of 74 via IBKR

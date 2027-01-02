@@ -1,0 +1,21 @@
+{
+  "files": {
+    "config/quant_training_protocol_v2.json": "fa0ab9ca6992f480d7e8c000644cc95c12cfabbc1c4d98bed90e381e5ec39014",
+    "data/features/quant/training_v2/modeling_panel.parquet": "e1fa58f54633a5fdff65ccd16a27f738b3b79451b35cf9cd66f4d0aeb898dc11",
+    "experiments/forecast_transfer/learning/width/order.csv": "c25bc78fd38bb9e6d733908fd52edb43858db3e53a404120fcd2c7ca2784c6b0",
+    "experiments/forecast_transfer/learning/width/t1_etf_fits.csv": "91d910c1975b191a61da60a990920cfe38277c823217e791a62befedc949b11c",
+    "experiments/forecast_transfer/learning/width/t1_etf_losses.parquet": "11ec768b4c1ef554e116127ad70e8b72cc50629e3b78fe8791b4bb2bf5d40291",
+    "experiments/forecast_transfer/learning/width/t1_loo_fits.csv": "e1fa24f1d27e91f5c52d05b84670c83f5fb1651b6ed68c3d93a76c958b3fed63",
+    "experiments/forecast_transfer/learning/width/t1_loo_losses.parquet": "df548f68839e274510a084f7af8b7bcd58e03ed8234782bfbb745a3365d39bd8",
+    "experiments/forecast_transfer/learning/width/t2_etf_fits.csv": "fe4375b73158a8d47581ef5419318eb0e41c0d2b6e7de1a85b5ab9a0e9c093d2",
+    "experiments/forecast_transfer/learning/width/t2_etf_losses.parquet": "31fbd265b1cf3f4ba504ec8dc6cd8da678ef2a913ec12c1144616b55cc94d31c",
+    "experiments/forecast_transfer/learning/width/t2_loo_fits.csv": "2aca18fa548623dd2e9a977160e0483d7958eb44563e519480c35b7f755e6597",
+    "experiments/forecast_transfer/learning/width/t2_loo_losses.parquet": "3bc5aebbcb269f8f7a1be2538f250a45dc73e49e405c496d57f1d0153c7fa1be",
+    "outputs/forecast_transfer/history.parquet": "a5816177217f0a3b92078cec2bbee5e0564e67cb081109fe9de1c70c034f3305",
+    "outputs/forecast_transfer/learning/native/t1_etf.parquet": "b6432efbaad0f5f03fff34cf085ad306dca3bbb21203e59fd3fee687640917aa",
+    "outputs/forecast_transfer/learning/native/t1_loo.parquet": "fb3398b74ee72202d96a393daabceaa425f78cf9fe3101411ae0488fb8bf727c",
+    "outputs/forecast_transfer/learning/native/t2_etf.parquet": "7ad48773fa94568ce4c5dfadcd5ad42e3aea941663241f18cc5b2b3c69391a9f",
+    "outputs/forecast_transfer/learning/native/t2_loo.parquet": "cdbbda9399085b269202198381f43caf1517eb837410034e7d56a804d296b6d2"
+  },
+  "seed": 16421
+}

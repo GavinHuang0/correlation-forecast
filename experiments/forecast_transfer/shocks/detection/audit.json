@@ -1,0 +1,8 @@
+{
+  "files": {
+    "experiments/forecast_transfer/shocks/detection/episodes.csv": "f8cd7ee8895d33acb5121d89a53f959dc3fb74a678ac74b2086600a347d15b05",
+    "experiments/forecast_transfer/shocks/detection/metrics.csv": "c50ef2af3ab43dbefd10f4e94f3c191b45bb326ddcf60bd63092b97225b39a99",
+    "experiments/forecast_transfer/shocks/detection/paired.csv": "9f0bacc332fd3c5c9fdf0eb98e0c1aa0526fd639e6d4e3759364841298825c6a",
+    "experiments/forecast_transfer/shocks/detection/segments.csv": "57e6c6f10e89e427deb7b4e9f589c23c4cb1236c0ef527ce7ff8eb6f04bd8160"
+  }
+}

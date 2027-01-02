@@ -1,0 +1,17 @@
+stock,raw_date,reported_date,session,wire_time_et,evidence
+BA,2024-04-24,2024-04-24,pre-market,07:30,https://www.prnewswire.com/news-releases/boeing-reports-first-quarter-results-302126020.html
+BA,2021-04-28,2021-04-28,pre-market,07:30,https://www.prnewswire.com/news-releases/boeing-reports-first-quarter-results-301278953.html
+BAC,2021-04-15,2021-04-15,pre-market,,EDGAR
+C,2023-10-13,2023-10-13,pre-market,,https://www.citigroup.com/global/news/press-release/2023/citi-third-quarter-2023-earnings-call
+C,2026-01-21,2026-01-14,pre-market,,https://www.citigroup.com/rcs/citigpa/storage/public/Earnings/Q42025/2025prqtr4rslt.pdf
+C,2025-11-06,2025-10-14,pre-market,,https://www.citigroup.com/rcs/citigpa/storage/public/Earnings/Q32025/2025prqtr3rslt.pdf
+COP,2017-05-02,2017-05-02,pre-market,,https://www.sec.gov/Archives/edgar/data/1163165/000115752317001334/a51550329ex99_1.htm
+CVX,2023-07-28,2023-07-28,pre-market,,https://chevroncorp.gcs-web.com/news-releases/news-release-details/advisory-chevron-corporations-2q-2023-earnings-conference-call
+EOG,2024-11-08,2024-11-07,post-market,16:15,https://www.prnewswire.com/news-releases/eog-resources-reports-third-quarter-2024-results-and-raises-regular-dividend-7-302299232.html
+EOG,2025-02-28,2025-02-27,post-market,16:15,https://www.prnewswire.com/news-releases/eog-resources-reports-fourth-quarter-and-full-year-2024-results-announces-2025-capital-plan-302387958.html
+EOG,2026-02-24,2026-02-24,post-market,16:15,https://www.prnewswire.com/news-releases/eog-resources-reports-fourth-quarter-and-full-year-2025-results-announces-2026-capital-plan-302696182.html
+JPM,2019-02-26,2019-01-15,pre-market,,https://www.jpmorganchase.com/ir/news/2019/4q-and-full-year2018-earnings-010319
+QCOM,2021-04-28,2021-04-28,post-market,16:00,https://www.prnewswire.com/news-releases/qualcomm-earnings-release-available-on-companys-investor-relations-website-301279539.html
+WFC,2017-03-01,2017-01-13,pre-market,,EDGAR
+WFC,2018-03-01,2018-01-12,pre-market,,EDGAR
+XOM,2024-04-26,2024-04-26,pre-market,,https://investor.exxonmobil.com/company-information/press-releases/detail/1160/exxonmobil-to-release-first-quarter-2024-financial-results

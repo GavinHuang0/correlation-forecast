@@ -1,0 +1,8 @@
+{
+  "files": {
+    "outputs/forecast_transfer/adaptation/gate/base/t2_etf.parquet": "bd1bcca73248deed7c9c28cfe2dc8d55590d0a29f5c60897e6a608089a64a3a5",
+    "outputs/forecast_transfer/adaptation/gate/base/t2_loo.parquet": "39526f8768347dbcd25fe2cda2aa643175740b2570c889516ca92a9fd11b17af",
+    "outputs/forecast_transfer/adaptation/gate/final/t2_etf.parquet": "ee7d6d61fca9cb7fe584622b5d98c6cd65f53674b7e5ad9fa0188720a986fc02",
+    "outputs/forecast_transfer/adaptation/gate/final/t2_loo.parquet": "b61a1135e764304cd61c8dc86a08aa6fa52985cbcd326b4f1c6586cc4c148a60"
+  }
+}

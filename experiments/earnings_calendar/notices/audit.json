@@ -1,0 +1,87 @@
+{
+  "advance_notices": {
+    "by_stock": {
+      "AMD": 9,
+      "MU": 8,
+      "UPS": 6
+    },
+    "dates_confirmed": 23,
+    "dates_with_reference_stock": 23,
+    "first_date": "2021-09-28",
+    "last_date": "2024-06-26",
+    "rows": 23,
+    "session_checks": 15,
+    "sessions_confirmed": 15
+  },
+  "alpha_reference_stocks": [
+    "ABBV",
+    "AMD",
+    "AMGN",
+    "AVGO",
+    "BA",
+    "BAC",
+    "C",
+    "CAT",
+    "COP",
+    "CVX",
+    "DE",
+    "EOG",
+    "GILD",
+    "GS",
+    "INTC",
+    "JNJ",
+    "JPM",
+    "LMT",
+    "MPC",
+    "MRK",
+    "MS",
+    "MU",
+    "NVDA",
+    "PFE",
+    "QCOM",
+    "SLB",
+    "UNP",
+    "UPS",
+    "WFC",
+    "XOM"
+  ],
+  "manifest_hashes": {
+    "data/raw/massive/ordinary_news/free_v1": "8419ddc03ec68861d818745393dcaf102f919f5086aa1d0f7f9291c253a2db63",
+    "data/raw/massive/ordinary_news/free_v1_benchmarks": "99538f46727661c6181e98615979ee151768da14978d10d6ca34dfba3b20c652"
+  },
+  "max_lead_days": 34,
+  "median_lead_days": 14.0,
+  "min_lead_days": 13,
+  "notice_sessions": {
+    "post-market": 9,
+    "pre-market": 6,
+    "unknown": 8
+  },
+  "notices_with_approximate_release_clock": 6,
+  "notices_with_call_clock": 17,
+  "notices_with_release_wire": 21,
+  "output_hashes": {
+    "advance_notices": "e329def225f8a16f0881af180e04d2723127c41fe09ad40ebaed28898c573d8f",
+    "releases": "a156a20869cc61ec9d44f714187fecd3190bb42b1e8007cab054a2bc2371c978"
+  },
+  "releases": {
+    "by_stock": {
+      "AMD": 11,
+      "MU": 12,
+      "NVDA": 12,
+      "UPS": 6
+    },
+    "dates_confirmed": 41,
+    "dates_with_reference_stock": 41,
+    "first_date": "2021-07-27",
+    "last_date": "2024-06-26",
+    "rows": 41,
+    "session_checks": 41,
+    "sessions_confirmed": 41
+  },
+  "scheduled_clocks_checkable": 5,
+  "scheduled_clocks_equal_wire_minute": 5,
+  "unique_articles": 89519,
+  "universe_size": 30,
+  "wire_articles": 3303
+}

@@ -1,0 +1,21 @@
+{
+  "files": {
+    "experiments/forecast_transfer/extension/evidence/metrics.csv": "1b72f1f9bac6db091fe1d98802e5e3ac1ea0dd90a81143715fb0917a2684c962",
+    "experiments/forecast_transfer/extension/evidence/scores.csv": "323ff1c323a0386195ae9ad3fe86b09b7ed7c3454b53910527e1c5264ad6e0f2",
+    "experiments/forecast_transfer/extension/evidence/segments.csv": "9fdc1b5979aedabc2d761a1f6dfc6993ebe8a7002e1b832350726e5997c4bd7a",
+    "outputs/forecast_transfer/adaptation/stress/market1.parquet": "6352cde7a0b228997b4f623cc65eddbaa8fcdb4c88c59b0687ea8fb80a24d5fa",
+    "outputs/forecast_transfer/adaptation/stress/market5.parquet": "9e58aff23e1e87c32df9666f930c327a62f7083e3e450914a4bab14993a6a13b",
+    "outputs/forecast_transfer/extension/control/t1_etf.parquet": "794653aea55b5177aec35f8e7d640971294c6bb6f13d037714848926bdb388d9",
+    "outputs/forecast_transfer/extension/control/t1_loo.parquet": "eae18643ce1ccb1d1dd5404fce284ddc2be89618850646f5d4cd010da7196d4b",
+    "outputs/forecast_transfer/extension/control/t2_etf.parquet": "65a54a19598fa48e92b37d1e73cc67d61b5c45ee091d1aca5c0eb95ad1faf750",
+    "outputs/forecast_transfer/extension/control/t2_loo.parquet": "0d61c5cbd5d219ae9a53a394b9721631e118821f338772ad319d99c35c327fc5",
+    "outputs/forecast_transfer/extension/extended/t1_etf.parquet": "ba74fd22fb3760ee30e2b0209a8ecc41d0068548a74174669c71eda018adf85e",
+    "outputs/forecast_transfer/extension/extended/t1_loo.parquet": "ab465b98fd5711e4579b5868fc9f853193b23e0fd4763075082c2f045206698d",
+    "outputs/forecast_transfer/extension/extended/t2_etf.parquet": "d4144923fa2266eae4d7e041b5b96b90348d6f8cac3e4077de70c72e81fbc1bc",
+    "outputs/forecast_transfer/extension/extended/t2_loo.parquet": "945755abb8d4b54ed3eb0819efbe3085038c56c1e500668192b770b0f9065e3a",
+    "outputs/forecast_transfer/extension/final/t1_etf.parquet": "142007be4b430a7c5ae8f950d01c1599ea6a085ce16ef172af818ff8b808b7fb",
+    "outputs/forecast_transfer/extension/final/t1_loo.parquet": "3f130e136c260b68a5a2512e6a2e899a4575acf92de0020f9acb63895c9e4b06",
+    "outputs/forecast_transfer/extension/final/t2_etf.parquet": "9bda689539b8ebb4e0d405ca9e2b9d3ee9f699775315eaf793b566e71fb3d4ba",
+    "outputs/forecast_transfer/extension/final/t2_loo.parquet": "5eb832af871524d843fb4b90656d69f729e9d4d6f03b1e050af2028632bce33d"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "checks": {
+    "t1_etf": {
+      "dates": 501,
+      "protected": 1569,
+      "rows": 15030
+    },
+    "t1_loo": {
+      "dates": 501,
+      "protected": 1569,
+      "rows": 15030
+    },
+    "t2_etf": {
+      "dates": 485,
+      "protected": 2803,
+      "rows": 14550
+    },
+    "t2_loo": {
+      "dates": 485,
+      "protected": 2803,
+      "rows": 14550
+    }
+  },
+  "files": {
+    "outputs/forecast_transfer/expansion/final/t1_etf.parquet": "1c30bc76b6011906d6b81e5a1037fae0035428910cca4ab7abf65eacc727cf31",
+    "outputs/forecast_transfer/expansion/final/t1_loo.parquet": "193e7b1ab0c14b78d867375816b8c11368d32f3fc6da369fdf90bceb62ad3707",
+    "outputs/forecast_transfer/expansion/final/t2_etf.parquet": "ed9530bca962ee328f9c2f2fbf412dd4ae7b6c17089743c6ab87c09129790724",
+    "outputs/forecast_transfer/expansion/final/t2_loo.parquet": "83b6767446b32c4da761953153d536a42ce04e68869e25acba2a16b10820dccf",
+    "outputs/forecast_transfer/industry/t1_etf.parquet": "d50d7244db05d604b032cc1e14892393586b2dda07a1634a48d11628cfcdb5cc",
+    "outputs/forecast_transfer/industry/t1_loo.parquet": "9332f141471b99167bc6685a8ed3f8883dbe4f16c27674bbea55fb7c77fd476b",
+    "outputs/forecast_transfer/industry/t2_etf.parquet": "0fecbca08c5d02952c848028222f36c887a620949b225e1cb556b4c425e4466a",
+    "outputs/forecast_transfer/industry/t2_loo.parquet": "8d9924ef74dce3f5616530e78e3f5d7249183b7abe8aee80187cbb85b27a2b49",
+    "outputs/forecast_transfer/learning/final/t1_etf.parquet": "d2f3140fcf8cb2f39bd0fbc9c0a11e3ba10b3ee01056f8b21198b017aa297ac4",
+    "outputs/forecast_transfer/learning/final/t1_loo.parquet": "3175e4ea2d708469ffdcb98dd37138e0554d8e069fd11676131d811e9a24266b",
+    "outputs/forecast_transfer/learning/final/t2_etf.parquet": "307e83c209ad3c46445b8bc49306ea637c60bbcd419182e569c10aa6b8fca254",
+    "outputs/forecast_transfer/learning/final/t2_loo.parquet": "7ba3407fffc8748685a51ac625a30dbc1d6201b144c481f21918e24e7313b046"
+  }
+}

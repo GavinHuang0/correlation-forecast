@@ -1,0 +1,41 @@
+target,sample,model,reference,sector,rows,mse_gain_pct,contribution_pp,excluding_sector_pct
+t1_etf,all,complete,prior,Energy,3750,0.13061004,0.02592421,0.00942757
+t1_etf,all,complete,prior,Financials,3750,0.00000000,0.00000000,0.04173343
+t1_etf,all,complete,prior,Health Care,3750,0.03280915,0.00628720,0.03363970
+t1_etf,all,complete,prior,Industrials,3750,0.00171902,0.00031821,0.04069560
+t1_etf,all,complete,prior,Semiconductors,3750,0.00418869,0.00095092,0.04208338
+t1_etf,all,complete,base,Energy,3750,0.87509100,0.17450483,0.17535374
+t1_etf,all,complete,base,Financials,3750,0.14295084,0.02822966,0.35720027
+t1_etf,all,complete,base,Health Care,3750,-0.09424381,-0.01798620,0.41138961
+t1_etf,all,complete,base,Industrials,3750,0.57921796,0.10753985,0.25462563
+t1_etf,all,complete,base,Semiconductors,3750,0.09974779,0.02260256,0.37792479
+t1_loo,all,complete,prior,Energy,3750,0.15904306,0.03009532,0.02710648
+t1_loo,all,complete,prior,Financials,3750,0.00000000,0.00000000,0.06511586
+t1_loo,all,complete,prior,Health Care,3750,0.04718339,0.00927170,0.05326819
+t1_loo,all,complete,prior,Industrials,3750,0.03928997,0.00684815,0.05477078
+t1_loo,all,complete,prior,Semiconductors,3750,0.02444007,0.00585735,0.06078236
+t1_loo,all,complete,base,Energy,3750,1.16214817,0.22147963,0.15902254
+t1_loo,all,complete,base,Financials,3750,0.11047550,0.02208773,0.41010113
+t1_loo,all,complete,base,Health Care,3750,-0.06800859,-0.01330872,0.45194700
+t1_loo,all,complete,base,Industrials,3750,0.59056538,0.10319625,0.29929983
+t1_loo,all,complete,base,Semiconductors,3750,0.07003015,0.01674111,0.43821200
+t2_etf,all,complete,prior,Energy,3630,1.08866519,0.23471803,0.02391923
+t2_etf,all,complete,prior,Financials,3630,0.03352617,0.00606511,0.30205980
+t2_etf,all,complete,prior,Health Care,3630,0.06500556,0.01119782,0.29270332
+t2_etf,all,complete,prior,Industrials,3630,0.07807503,0.01528707,0.29618639
+t2_etf,all,complete,prior,Semiconductors,3630,-0.05856378,-0.01378780,0.34956751
+t2_etf,all,complete,base,Energy,3630,4.15524067,0.88558869,4.53734654
+t2_etf,all,complete,base,Financials,3630,4.73637714,0.86126073,4.39357496
+t2_etf,all,complete,base,Health Care,3630,1.47826440,0.24741539,5.05445237
+t2_etf,all,complete,base,Industrials,3630,8.04650673,1.63990331,3.53682207
+t2_etf,all,complete,base,Semiconductors,3630,3.51377834,0.82174184,4.74349482
+t2_loo,all,complete,prior,Energy,3630,0.70550016,0.13639256,0.06074839
+t2_loo,all,complete,prior,Financials,3630,0.08777327,0.01775549,0.21015248
+t2_loo,all,complete,prior,Health Care,3630,0.45172085,0.08111787,0.12710336
+t2_loo,all,complete,prior,Industrials,3630,0.04187395,0.00721226,0.21526022
+t2_loo,all,complete,prior,Semiconductors,3630,-0.22600145,-0.05708157,0.32441666
+t2_loo,all,complete,base,Energy,3630,5.20267348,1.01692849,3.27731503
+t2_loo,all,complete,base,Financials,3630,3.36959671,0.68029056,3.72550545
+t2_loo,all,complete,base,Health Care,3630,3.39901135,0.60714495,3.70902698
+t2_loo,all,complete,base,Industrials,3630,5.36871053,0.94280536,3.28830909
+t2_loo,all,complete,base,Semiconductors,3630,1.63632338,0.40648139,4.32040798
