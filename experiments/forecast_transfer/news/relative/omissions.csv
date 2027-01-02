@@ -1,0 +1,1057 @@
+target,model,scale,part,screen,rows,gain,vs_lag
+t1_etf,direct_industry_joint,z,all,all,15030,0.0149442067,0.0094599386
+t1_etf,direct_industry_lag,z,all,all,15030,0.0054847869,0.0000000000
+t1_etf,qwen_peer_joint,z,all,all,15030,0.0123738734,0.0208863001
+t1_etf,qwen_peer_lag,z,all,all,15030,-0.0085142049,0.0000000000
+t1_etf,direct_industry_joint,z,jump,all,1200,0.1094179856,0.0236058165
+t1_etf,direct_industry_lag,z,jump,all,1200,0.0858324305,0.0000000000
+t1_etf,qwen_peer_joint,z,jump,all,1200,0.1038496463,0.1231595628
+t1_etf,qwen_peer_lag,z,jump,all,1200,-0.0193337279,0.0000000000
+t1_etf,direct_industry_joint,z,ordinary,all,12352,0.0060343883,0.0090171189
+t1_etf,direct_industry_lag,z,ordinary,all,12352,-0.0029829996,0.0000000000
+t1_etf,qwen_peer_joint,z,ordinary,all,12352,0.0034885298,0.0118195484
+t1_etf,qwen_peer_lag,z,ordinary,all,12352,-0.0083320034,0.0000000000
+t1_etf,direct_industry_joint,rho,all,all,15030,-0.0103107784,-0.0012730091
+t1_etf,direct_industry_lag,rho,all,all,15030,-0.0090376542,0.0000000000
+t1_etf,qwen_peer_joint,rho,all,all,15030,0.0552225369,0.0238941514
+t1_etf,qwen_peer_lag,rho,all,all,15030,0.0313358729,0.0000000000
+t1_etf,direct_industry_joint,rho,jump,all,1200,0.0727615730,0.0166589141
+t1_etf,direct_industry_lag,rho,jump,all,1200,0.0561120065,0.0000000000
+t1_etf,qwen_peer_joint,rho,jump,all,1200,0.0480721574,0.0600084809
+t1_etf,qwen_peer_lag,rho,jump,all,1200,-0.0119434906,0.0000000000
+t1_etf,direct_industry_joint,rho,ordinary,all,12352,-0.0171244076,-0.0026029035
+t1_etf,direct_industry_lag,rho,ordinary,all,12352,-0.0145211262,0.0000000000
+t1_etf,qwen_peer_joint,rho,ordinary,all,12352,0.0637969951,0.0251039719
+t1_etf,qwen_peer_lag,rho,ordinary,all,12352,0.0387027391,0.0000000000
+t1_etf,direct_industry_joint,z,all,score_without_Energy,12024,0.0477627468,0.0223055825
+t1_etf,direct_industry_lag,z,all,score_without_Energy,12024,0.0254628440,0.0000000000
+t1_etf,qwen_peer_joint,z,all,score_without_Energy,12024,0.0185504762,0.0265404544
+t1_etf,qwen_peer_lag,z,all,score_without_Energy,12024,-0.0079920993,0.0000000000
+t1_etf,direct_industry_joint,z,jump,score_without_Energy,960,0.1558692675,0.0374834650
+t1_etf,direct_industry_lag,z,jump,score_without_Energy,960,0.1184301942,0.0000000000
+t1_etf,qwen_peer_joint,z,jump,score_without_Energy,960,0.0717132612,0.1019367697
+t1_etf,qwen_peer_lag,z,jump,score_without_Energy,960,-0.0302543488,0.0000000000
+t1_etf,direct_industry_joint,z,ordinary,score_without_Energy,9949,0.0403709837,0.0230487840
+t1_etf,direct_industry_lag,z,ordinary,score_without_Energy,9949,0.0173261931,0.0000000000
+t1_etf,qwen_peer_joint,z,ordinary,score_without_Energy,9949,0.0143524997,0.0206109174
+t1_etf,qwen_peer_lag,z,ordinary,score_without_Energy,9949,-0.0062597079,0.0000000000
+t1_etf,direct_industry_joint,rho,all,score_without_Energy,12024,-0.0010718797,0.0007727620
+t1_etf,direct_industry_lag,rho,all,score_without_Energy,12024,-0.0018446559,0.0000000000
+t1_etf,qwen_peer_joint,rho,all,score_without_Energy,12024,0.0661097326,0.0261875097
+t1_etf,qwen_peer_lag,rho,all,score_without_Energy,12024,0.0399326803,0.0000000000
+t1_etf,direct_industry_joint,rho,jump,score_without_Energy,960,0.0788880870,0.0121287623
+t1_etf,direct_industry_lag,rho,jump,score_without_Energy,960,0.0667674228,0.0000000000
+t1_etf,qwen_peer_joint,rho,jump,score_without_Energy,960,0.0421182186,0.0647372958
+t1_etf,qwen_peer_lag,rho,jump,score_without_Energy,960,-0.0226337297,0.0000000000
+t1_etf,direct_industry_joint,rho,ordinary,score_without_Energy,9949,-0.0064429205,0.0001424860
+t1_etf,direct_industry_lag,rho,ordinary,score_without_Energy,9949,-0.0065854159,0.0000000000
+t1_etf,qwen_peer_joint,rho,ordinary,score_without_Energy,9949,0.0771087085,0.0274085776
+t1_etf,qwen_peer_lag,rho,ordinary,score_without_Energy,9949,0.0497137567,0.0000000000
+t1_etf,direct_industry_joint,z,all,refit_without_Energy,12024,0.0288810416,0.0203336856
+t1_etf,direct_industry_lag,z,all,refit_without_Energy,12024,0.0085490943,0.0000000000
+t1_etf,qwen_peer_joint,z,all,refit_without_Energy,12024,0.0046655117,0.0219631470
+t1_etf,qwen_peer_lag,z,all,refit_without_Energy,12024,-0.0173014352,0.0000000000
+t1_etf,direct_industry_joint,z,jump,refit_without_Energy,960,0.1561428396,0.0263511165
+t1_etf,direct_industry_lag,z,jump,refit_without_Energy,960,0.1298259337,0.0000000000
+t1_etf,qwen_peer_joint,z,jump,refit_without_Energy,960,0.0456610869,0.0692061210
+t1_etf,qwen_peer_lag,z,jump,refit_without_Energy,960,-0.0235613400,0.0000000000
+t1_etf,direct_industry_joint,z,ordinary,refit_without_Energy,9949,0.0170616367,0.0219384473
+t1_etf,direct_industry_lag,z,ordinary,refit_without_Energy,9949,-0.0048778807,0.0000000000
+t1_etf,qwen_peer_joint,z,ordinary,refit_without_Energy,9949,0.0003292126,0.0188565282
+t1_etf,qwen_peer_lag,z,ordinary,refit_without_Energy,9949,-0.0185308099,0.0000000000
+t1_etf,direct_industry_joint,rho,all,refit_without_Energy,12024,-0.0245006218,-0.0064168810
+t1_etf,direct_industry_lag,rho,all,refit_without_Energy,12024,-0.0180825805,0.0000000000
+t1_etf,qwen_peer_joint,rho,all,refit_without_Energy,12024,0.0538341433,0.0253156582
+t1_etf,qwen_peer_lag,rho,all,refit_without_Energy,12024,0.0285257066,0.0000000000
+t1_etf,direct_industry_joint,rho,jump,refit_without_Energy,960,0.0425122334,-0.0119570006
+t1_etf,direct_industry_lag,rho,jump,refit_without_Energy,960,0.0544627219,0.0000000000
+t1_etf,qwen_peer_joint,rho,jump,refit_without_Energy,960,0.0360598898,0.0545338157
+t1_etf,qwen_peer_lag,rho,jump,refit_without_Energy,960,-0.0184840060,0.0000000000
+t1_etf,direct_industry_joint,rho,ordinary,refit_without_Energy,9949,-0.0323698395,-0.0069710320
+t1_etf,direct_industry_lag,rho,ordinary,refit_without_Energy,9949,-0.0253970371,0.0000000000
+t1_etf,qwen_peer_joint,rho,ordinary,refit_without_Energy,9949,0.0626757620,0.0270215093
+t1_etf,qwen_peer_lag,rho,ordinary,refit_without_Energy,9949,0.0356638896,0.0000000000
+t1_etf,direct_industry_joint,z,all,score_without_Financials,12024,-0.0163830545,-0.0008932573
+t1_etf,direct_industry_lag,z,all,score_without_Financials,12024,-0.0154896588,0.0000000000
+t1_etf,qwen_peer_joint,z,all,score_without_Financials,12024,0.0081637577,0.0162217307
+t1_etf,qwen_peer_lag,z,all,score_without_Financials,12024,-0.0080592804,0.0000000000
+t1_etf,direct_industry_joint,z,jump,score_without_Financials,960,0.1266511516,0.0488788505
+t1_etf,direct_industry_lag,z,jump,score_without_Financials,960,0.0778103338,0.0000000000
+t1_etf,qwen_peer_joint,z,jump,score_without_Financials,960,0.0616624199,0.0932345712
+t1_etf,qwen_peer_lag,z,jump,score_without_Financials,960,-0.0316016149,0.0000000000
+t1_etf,direct_industry_joint,z,ordinary,score_without_Financials,9784,-0.0345818517,-0.0065555367
+t1_etf,direct_industry_lag,z,ordinary,score_without_Financials,9784,-0.0280244778,0.0000000000
+t1_etf,qwen_peer_joint,z,ordinary,score_without_Financials,9784,0.0033323106,0.0098822506
+t1_etf,qwen_peer_lag,z,ordinary,score_without_Financials,9784,-0.0065505874,0.0000000000
+t1_etf,direct_industry_joint,rho,all,score_without_Financials,12024,-0.0225693384,-0.0089876772
+t1_etf,direct_industry_lag,rho,all,score_without_Financials,12024,-0.0135804406,0.0000000000
+t1_etf,qwen_peer_joint,rho,all,score_without_Financials,12024,0.0599778670,0.0199228000
+t1_etf,qwen_peer_lag,rho,all,score_without_Financials,12024,0.0400630487,0.0000000000
+t1_etf,direct_industry_joint,rho,jump,score_without_Financials,960,0.0651347161,0.0319235754
+t1_etf,direct_industry_lag,rho,jump,score_without_Financials,960,0.0332217462,0.0000000000
+t1_etf,qwen_peer_joint,rho,jump,score_without_Financials,960,0.0089214448,0.0198367074
+t1_etf,qwen_peer_lag,rho,jump,score_without_Financials,960,-0.0109174283,0.0000000000
+t1_etf,direct_industry_joint,rho,ordinary,score_without_Financials,9784,-0.0320080699,-0.0131439078
+t1_etf,direct_industry_lag,rho,ordinary,score_without_Financials,9784,-0.0188616829,0.0000000000
+t1_etf,qwen_peer_joint,rho,ordinary,score_without_Financials,9784,0.0729218906,0.0230986491
+t1_etf,qwen_peer_lag,rho,ordinary,score_without_Financials,9784,0.0498347527,0.0000000000
+t1_etf,direct_industry_joint,z,all,refit_without_Financials,12024,-0.0009489460,-0.0024050774
+t1_etf,direct_industry_lag,z,all,refit_without_Financials,12024,0.0014560964,0.0000000000
+t1_etf,qwen_peer_joint,z,all,refit_without_Financials,12024,0.0200837114,0.0139801263
+t1_etf,qwen_peer_lag,z,all,refit_without_Financials,12024,0.0061044385,0.0000000000
+t1_etf,direct_industry_joint,z,jump,refit_without_Financials,960,0.1148615011,0.0273234183
+t1_etf,direct_industry_lag,z,jump,refit_without_Financials,960,0.0875620077,0.0000000000
+t1_etf,qwen_peer_joint,z,jump,refit_without_Financials,960,0.1136545490,0.1034577373
+t1_etf,qwen_peer_lag,z,jump,refit_without_Financials,960,0.0102073720,0.0000000000
+t1_etf,direct_industry_joint,z,ordinary,refit_without_Financials,9784,-0.0139816276,-0.0060461375
+t1_etf,direct_industry_lag,z,ordinary,refit_without_Financials,9784,-0.0079350103,0.0000000000
+t1_etf,qwen_peer_joint,z,ordinary,refit_without_Financials,9784,0.0124357440,0.0059449984
+t1_etf,qwen_peer_lag,z,ordinary,refit_without_Financials,9784,0.0064911315,0.0000000000
+t1_etf,direct_industry_joint,rho,all,refit_without_Financials,12024,-0.0062367461,-0.0073162270
+t1_etf,direct_industry_lag,rho,all,refit_without_Financials,12024,0.0010794019,0.0000000000
+t1_etf,qwen_peer_joint,rho,all,refit_without_Financials,12024,0.0705182355,0.0178582643
+t1_etf,qwen_peer_lag,rho,all,refit_without_Financials,12024,0.0526693771,0.0000000000
+t1_etf,direct_industry_joint,rho,jump,refit_without_Financials,960,0.1072276201,0.0300413310
+t1_etf,direct_industry_lag,rho,jump,refit_without_Financials,960,0.0772094838,0.0000000000
+t1_etf,qwen_peer_joint,rho,jump,refit_without_Financials,960,0.0793093120,0.0166336717
+t1_etf,qwen_peer_lag,rho,jump,refit_without_Financials,960,0.0626860673,0.0000000000
+t1_etf,direct_industry_joint,rho,ordinary,refit_without_Financials,9784,-0.0147959894,-0.0109692482
+t1_etf,direct_industry_lag,rho,ordinary,refit_without_Financials,9784,-0.0038263215,0.0000000000
+t1_etf,qwen_peer_joint,rho,ordinary,refit_without_Financials,9784,0.0811471533,0.0207818308
+t1_etf,qwen_peer_lag,rho,ordinary,refit_without_Financials,9784,0.0603778702,0.0000000000
+t1_etf,direct_industry_joint,z,all,score_without_Health Care,12024,0.0131448844,0.0129125419
+t1_etf,direct_industry_lag,z,all,score_without_Health Care,12024,0.0002323725,0.0000000000
+t1_etf,qwen_peer_joint,z,all,score_without_Health Care,12024,0.0075814364,0.0166964085
+t1_etf,qwen_peer_lag,z,all,score_without_Health Care,12024,-0.0091164942,0.0000000000
+t1_etf,direct_industry_joint,z,jump,score_without_Health Care,960,0.1179462357,-0.0018465391
+t1_etf,direct_industry_lag,z,jump,score_without_Health Care,960,0.1197905628,0.0000000000
+t1_etf,qwen_peer_joint,z,jump,score_without_Health Care,960,0.1060078406,0.1169996914
+t1_etf,qwen_peer_lag,z,jump,score_without_Health Care,960,-0.0110047263,0.0000000000
+t1_etf,direct_industry_joint,z,ordinary,score_without_Health Care,9963,0.0031197996,0.0160028591
+t1_etf,direct_industry_lag,z,ordinary,score_without_Health Care,9963,-0.0128851214,0.0000000000
+t1_etf,qwen_peer_joint,z,ordinary,score_without_Health Care,9963,-0.0023761945,0.0075698627
+t1_etf,qwen_peer_lag,z,ordinary,score_without_Health Care,9963,-0.0099468101,0.0000000000
+t1_etf,direct_industry_joint,rho,all,score_without_Health Care,12024,-0.0192382844,-0.0001600554
+t1_etf,direct_industry_lag,rho,all,score_without_Health Care,12024,-0.0190781984,0.0000000000
+t1_etf,qwen_peer_joint,rho,all,score_without_Health Care,12024,0.0652162377,0.0181980457
+t1_etf,qwen_peer_lag,rho,all,score_without_Health Care,12024,0.0470267499,0.0000000000
+t1_etf,direct_industry_joint,rho,jump,score_without_Health Care,960,0.1730616545,0.0354443444
+t1_etf,direct_industry_lag,rho,jump,score_without_Health Care,960,0.1376661050,0.0000000000
+t1_etf,qwen_peer_joint,rho,jump,score_without_Health Care,960,0.0539304165,0.0458138490
+t1_etf,qwen_peer_lag,rho,jump,score_without_Health Care,960,0.0081202877,0.0000000000
+t1_etf,direct_industry_joint,rho,ordinary,score_without_Health Care,9963,-0.0319968759,-0.0020642421
+t1_etf,direct_industry_lag,rho,ordinary,score_without_Health Care,9963,-0.0299320159,0.0000000000
+t1_etf,qwen_peer_joint,rho,ordinary,score_without_Health Care,9963,0.0745347581,0.0191693473
+t1_etf,qwen_peer_lag,rho,ordinary,score_without_Health Care,9963,0.0553760260,0.0000000000
+t1_etf,direct_industry_joint,z,all,refit_without_Health Care,12024,0.0206270672,0.0121257951
+t1_etf,direct_industry_lag,z,all,refit_without_Health Care,12024,0.0085023031,0.0000000000
+t1_etf,qwen_peer_joint,z,all,refit_without_Health Care,12024,-0.0029293799,-0.0008209078
+t1_etf,qwen_peer_lag,z,all,refit_without_Health Care,12024,-0.0021084548,0.0000000000
+t1_etf,direct_industry_joint,z,jump,refit_without_Health Care,960,0.1728776215,0.0118279233
+t1_etf,direct_industry_lag,z,jump,refit_without_Health Care,960,0.1610687493,0.0000000000
+t1_etf,qwen_peer_joint,z,jump,refit_without_Health Care,960,-0.0141933676,0.0422785654
+t1_etf,qwen_peer_lag,z,jump,refit_without_Health Care,960,-0.0564958187,0.0000000000
+t1_etf,direct_industry_joint,z,ordinary,refit_without_Health Care,9963,0.0062373666,0.0135388962
+t1_etf,direct_industry_lag,z,ordinary,refit_without_Health Care,9963,-0.0073025183,0.0000000000
+t1_etf,qwen_peer_joint,z,ordinary,refit_without_Health Care,9963,-0.0020245502,-0.0056554756
+t1_etf,qwen_peer_lag,z,ordinary,refit_without_Health Care,9963,0.0036307200,0.0000000000
+t1_etf,direct_industry_joint,rho,all,refit_without_Health Care,12024,-0.0188932788,-0.0024440599
+t1_etf,direct_industry_lag,rho,all,refit_without_Health Care,12024,-0.0164488169,0.0000000000
+t1_etf,qwen_peer_joint,rho,all,refit_without_Health Care,12024,0.0449097635,0.0004411730
+t1_etf,qwen_peer_lag,rho,all,refit_without_Health Care,12024,0.0444687867,0.0000000000
+t1_etf,direct_industry_joint,rho,jump,refit_without_Health Care,960,0.2196906567,0.0383356085
+t1_etf,direct_industry_lag,rho,jump,refit_without_Health Care,960,0.1814245984,0.0000000000
+t1_etf,qwen_peer_joint,rho,jump,refit_without_Health Care,960,0.0085283843,0.0372517068
+t1_etf,qwen_peer_lag,rho,jump,refit_without_Health Care,960,-0.0287340265,0.0000000000
+t1_etf,direct_industry_joint,rho,ordinary,refit_without_Health Care,9963,-0.0340573803,-0.0049263198
+t1_etf,direct_industry_lag,rho,ordinary,refit_without_Health Care,9963,-0.0291296255,0.0000000000
+t1_etf,qwen_peer_joint,rho,ordinary,refit_without_Health Care,9963,0.0528422036,-0.0014512598
+t1_etf,qwen_peer_lag,rho,ordinary,refit_without_Health Care,9963,0.0542926755,0.0000000000
+t1_etf,direct_industry_joint,z,all,score_without_Industrials,12024,0.0178471296,0.0112802574
+t1_etf,direct_industry_lag,z,all,score_without_Industrials,12024,0.0065676131,0.0000000000
+t1_etf,qwen_peer_joint,z,all,score_without_Industrials,12024,0.0163247705,0.0211965527
+t1_etf,qwen_peer_lag,z,all,score_without_Industrials,12024,-0.0048728150,0.0000000000
+t1_etf,direct_industry_joint,z,jump,score_without_Industrials,960,0.0566196932,0.0083011497
+t1_etf,direct_industry_lag,z,jump,score_without_Industrials,960,0.0483225548,0.0000000000
+t1_etf,qwen_peer_joint,z,jump,score_without_Industrials,960,0.1075380707,0.1500727910
+t1_etf,qwen_peer_lag,z,jump,score_without_Industrials,960,-0.0425986492,0.0000000000
+t1_etf,direct_industry_joint,z,ordinary,score_without_Industrials,9912,0.0156570437,0.0128965743
+t1_etf,direct_industry_lag,z,ordinary,score_without_Industrials,9912,0.0027608255,0.0000000000
+t1_etf,qwen_peer_joint,z,ordinary,score_without_Industrials,9912,0.0082352736,0.0095470546
+t1_etf,qwen_peer_lag,z,ordinary,score_without_Industrials,9912,-0.0013119063,0.0000000000
+t1_etf,direct_industry_joint,rho,all,score_without_Industrials,12024,0.0067936725,0.0091964832
+t1_etf,direct_industry_lag,rho,all,score_without_Industrials,12024,-0.0024030317,0.0000000000
+t1_etf,qwen_peer_joint,rho,all,score_without_Industrials,12024,0.0857758542,0.0204864877
+t1_etf,qwen_peer_lag,rho,all,score_without_Industrials,12024,0.0653027447,0.0000000000
+t1_etf,direct_industry_joint,rho,jump,score_without_Industrials,960,0.0225495678,0.0143223776
+t1_etf,direct_industry_lag,rho,jump,score_without_Industrials,960,0.0082283687,0.0000000000
+t1_etf,qwen_peer_joint,rho,jump,score_without_Industrials,960,0.0240701719,0.0808691561
+t1_etf,qwen_peer_lag,rho,jump,score_without_Industrials,960,-0.0568449542,0.0000000000
+t1_etf,direct_industry_joint,rho,ordinary,score_without_Industrials,9912,0.0067767442,0.0101415850
+t1_etf,direct_industry_lag,rho,ordinary,score_without_Industrials,9912,-0.0033651821,0.0000000000
+t1_etf,qwen_peer_joint,rho,ordinary,score_without_Industrials,9912,0.1011338788,0.0196637789
+t1_etf,qwen_peer_lag,rho,ordinary,score_without_Industrials,9912,0.0814861231,0.0000000000
+t1_etf,direct_industry_joint,z,all,refit_without_Industrials,12024,-0.0033386519,0.0017259761
+t1_etf,direct_industry_lag,z,all,refit_without_Industrials,12024,-0.0050647154,0.0000000000
+t1_etf,qwen_peer_joint,z,all,refit_without_Industrials,12024,0.0199835394,0.0274865026
+t1_etf,qwen_peer_lag,z,all,refit_without_Industrials,12024,-0.0075050261,0.0000000000
+t1_etf,direct_industry_joint,z,jump,refit_without_Industrials,960,0.0042745779,-0.0184304129
+t1_etf,direct_industry_lag,z,jump,refit_without_Industrials,960,0.0227008069,0.0000000000
+t1_etf,qwen_peer_joint,z,jump,refit_without_Industrials,960,0.1120710303,0.1377331443
+t1_etf,qwen_peer_lag,z,jump,refit_without_Industrials,960,-0.0256975080,0.0000000000
+t1_etf,direct_industry_joint,z,ordinary,refit_without_Industrials,9912,-0.0045519742,0.0041233814
+t1_etf,direct_industry_lag,z,ordinary,refit_without_Industrials,9912,-0.0086757133,0.0000000000
+t1_etf,qwen_peer_joint,z,ordinary,refit_without_Industrials,9912,0.0122174028,0.0185941594
+t1_etf,qwen_peer_lag,z,ordinary,refit_without_Industrials,9912,-0.0063779426,0.0000000000
+t1_etf,direct_industry_joint,rho,all,refit_without_Industrials,12024,-0.0071645293,0.0028145060
+t1_etf,direct_industry_lag,rho,all,refit_without_Industrials,12024,-0.0099793161,0.0000000000
+t1_etf,qwen_peer_joint,rho,all,refit_without_Industrials,12024,0.0978740120,0.0359987086
+t1_etf,qwen_peer_lag,rho,all,refit_without_Industrials,12024,0.0618975857,0.0000000000
+t1_etf,direct_industry_joint,rho,jump,refit_without_Industrials,960,-0.0314322508,-0.0144574335
+t1_etf,direct_industry_lag,rho,jump,refit_without_Industrials,960,-0.0169723636,0.0000000000
+t1_etf,qwen_peer_joint,rho,jump,refit_without_Industrials,960,-0.0099172872,0.0644640070
+t1_etf,qwen_peer_lag,rho,jump,refit_without_Industrials,960,-0.0744292743,0.0000000000
+t1_etf,direct_industry_joint,rho,ordinary,refit_without_Industrials,9912,-0.0066895244,0.0042294046
+t1_etf,direct_industry_lag,rho,ordinary,refit_without_Industrials,9912,-0.0109193908,0.0000000000
+t1_etf,qwen_peer_joint,rho,ordinary,refit_without_Industrials,9912,0.1176316023,0.0391975971
+t1_etf,qwen_peer_lag,rho,ordinary,refit_without_Industrials,9912,0.0784647615,0.0000000000
+t1_etf,direct_industry_joint,z,all,score_without_Semiconductors,12024,0.0117988139,0.0011606099
+t1_etf,direct_industry_lag,z,all,score_without_Semiconductors,12024,0.0106383275,0.0000000000
+t1_etf,qwen_peer_joint,z,all,score_without_Semiconductors,12024,0.0110686472,0.0238637268
+t1_etf,qwen_peer_lag,z,all,score_without_Semiconductors,12024,-0.0127981337,0.0000000000
+t1_etf,direct_industry_joint,z,jump,score_without_Semiconductors,960,0.0881767100,0.0249978650
+t1_etf,direct_industry_lag,z,jump,score_without_Semiconductors,960,0.0631946424,0.0000000000
+t1_etf,qwen_peer_joint,z,jump,score_without_Semiconductors,960,0.1725849781,0.1535854245
+t1_etf,qwen_peer_lag,z,jump,score_without_Semiconductors,960,0.0190287790,0.0000000000
+t1_etf,direct_industry_joint,z,ordinary,score_without_Semiconductors,9800,0.0042306544,-0.0015455299
+t1_etf,direct_industry_lag,z,ordinary,score_without_Semiconductors,9800,0.0057760950,0.0000000000
+t1_etf,qwen_peer_joint,z,ordinary,score_without_Semiconductors,9800,-0.0068393793,0.0115394802
+t1_etf,qwen_peer_lag,z,ordinary,score_without_Semiconductors,9800,-0.0183809805,0.0000000000
+t1_etf,direct_industry_joint,rho,all,score_without_Semiconductors,12024,-0.0146955262,-0.0059929539
+t1_etf,direct_industry_lag,rho,all,score_without_Semiconductors,12024,-0.0087020509,0.0000000000
+t1_etf,qwen_peer_joint,rho,all,score_without_Semiconductors,12024,-0.0002929910,0.0342347513
+t1_etf,qwen_peer_lag,rho,all,score_without_Semiconductors,12024,-0.0345395669,0.0000000000
+t1_etf,direct_industry_joint,rho,jump,score_without_Semiconductors,960,0.0392995178,-0.0056226761
+t1_etf,direct_industry_lag,rho,jump,score_without_Semiconductors,960,0.0449196683,0.0000000000
+t1_etf,qwen_peer_joint,rho,jump,score_without_Semiconductors,960,0.1072057836,0.0890608115
+t1_etf,qwen_peer_lag,rho,jump,score_without_Semiconductors,960,0.0181611466,0.0000000000
+t1_etf,direct_industry_joint,rho,ordinary,score_without_Semiconductors,9800,-0.0210662730,-0.0069963225
+t1_etf,direct_industry_lag,rho,ordinary,score_without_Semiconductors,9800,-0.0140689662,0.0000000000
+t1_etf,qwen_peer_joint,rho,ordinary,score_without_Semiconductors,9800,-0.0082582331,0.0357735811
+t1_etf,qwen_peer_lag,rho,ordinary,score_without_Semiconductors,9800,-0.0440475715,0.0000000000
+t1_etf,direct_industry_joint,z,all,refit_without_Semiconductors,12024,0.0076551511,0.0053222152
+t1_etf,direct_industry_lag,z,all,refit_without_Semiconductors,12024,0.0023330600,0.0000000000
+t1_etf,qwen_peer_joint,z,all,refit_without_Semiconductors,12024,0.0653789392,0.0624186627
+t1_etf,qwen_peer_lag,z,all,refit_without_Semiconductors,12024,0.0029621254,0.0000000000
+t1_etf,direct_industry_joint,z,jump,refit_without_Semiconductors,960,0.1081870502,0.0587646254
+t1_etf,direct_industry_lag,z,jump,refit_without_Semiconductors,960,0.0494514848,0.0000000000
+t1_etf,qwen_peer_joint,z,jump,refit_without_Semiconductors,960,0.3512477397,0.3904787133
+t1_etf,qwen_peer_lag,z,jump,refit_without_Semiconductors,960,-0.0393847627,0.0000000000
+t1_etf,direct_industry_joint,z,ordinary,refit_without_Semiconductors,9800,-0.0033862591,-0.0003722223
+t1_etf,direct_industry_lag,z,ordinary,refit_without_Semiconductors,9800,-0.0030140256,0.0000000000
+t1_etf,qwen_peer_joint,z,ordinary,refit_without_Semiconductors,9800,0.0399622473,0.0315034691
+t1_etf,qwen_peer_lag,z,ordinary,refit_without_Semiconductors,9800,0.0084614439,0.0000000000
+t1_etf,direct_industry_joint,rho,all,refit_without_Semiconductors,12024,-0.0197665992,-0.0074089938
+t1_etf,direct_industry_lag,rho,all,refit_without_Semiconductors,12024,-0.0123566899,0.0000000000
+t1_etf,qwen_peer_joint,rho,all,refit_without_Semiconductors,12024,0.0536189031,0.0537862544
+t1_etf,qwen_peer_lag,rho,all,refit_without_Semiconductors,12024,-0.0001674414,0.0000000000
+t1_etf,direct_industry_joint,rho,jump,refit_without_Semiconductors,960,0.0609943035,0.0340523028
+t1_etf,direct_industry_lag,rho,jump,refit_without_Semiconductors,960,0.0269511782,0.0000000000
+t1_etf,qwen_peer_joint,rho,jump,refit_without_Semiconductors,960,0.1884932670,0.2032427986
+t1_etf,qwen_peer_lag,rho,jump,refit_without_Semiconductors,960,-0.0147795700,0.0000000000
+t1_etf,direct_industry_joint,rho,ordinary,refit_without_Semiconductors,9800,-0.0289347847,-0.0116680711
+t1_etf,direct_industry_lag,rho,ordinary,refit_without_Semiconductors,9800,-0.0172646992,0.0000000000
+t1_etf,qwen_peer_joint,rho,ordinary,refit_without_Semiconductors,9800,0.0524196215,0.0515385789
+t1_etf,qwen_peer_lag,rho,ordinary,refit_without_Semiconductors,9800,0.0008814969,0.0000000000
+t1_loo,direct_industry_joint,z,all,all,15030,0.0227490904,-0.0037253104
+t1_loo,direct_industry_lag,z,all,all,15030,0.0264734146,0.0000000000
+t1_loo,qwen_peer_joint,z,all,all,15030,-0.0158815475,0.0015873740
+t1_loo,qwen_peer_lag,z,all,all,15030,-0.0174691988,0.0000000000
+t1_loo,direct_industry_joint,z,jump,all,1200,0.1380103008,0.0167032622
+t1_loo,direct_industry_lag,z,jump,all,1200,0.1213273042,0.0000000000
+t1_loo,qwen_peer_joint,z,jump,all,1200,0.0340126910,0.0355777913
+t1_loo,qwen_peer_lag,z,jump,all,1200,-0.0015656573,0.0000000000
+t1_loo,direct_industry_joint,z,ordinary,all,12352,0.0125056244,-0.0065294086
+t1_loo,direct_industry_lag,z,ordinary,all,12352,0.0190337901,0.0000000000
+t1_loo,qwen_peer_joint,z,ordinary,all,12352,-0.0236022208,-0.0020868488
+t1_loo,qwen_peer_lag,z,ordinary,all,12352,-0.0215149230,0.0000000000
+t1_loo,direct_industry_joint,rho,all,all,15030,-0.0196928167,-0.0100990173
+t1_loo,direct_industry_lag,rho,all,all,15030,-0.0095928306,0.0000000000
+t1_loo,qwen_peer_joint,rho,all,all,15030,0.0316077169,0.0171927401
+t1_loo,qwen_peer_lag,rho,all,all,15030,0.0144174556,0.0000000000
+t1_loo,direct_industry_joint,rho,jump,all,1200,0.0326919331,0.0144604221
+t1_loo,direct_industry_lag,rho,jump,all,1200,0.0182341477,0.0000000000
+t1_loo,qwen_peer_joint,rho,jump,all,1200,-0.0423611157,-0.0356126786
+t1_loo,qwen_peer_lag,rho,jump,all,1200,-0.0067460347,0.0000000000
+t1_loo,direct_industry_joint,rho,ordinary,all,12352,-0.0261349685,-0.0132472410
+t1_loo,direct_industry_lag,rho,ordinary,all,12352,-0.0128860205,0.0000000000
+t1_loo,qwen_peer_joint,rho,ordinary,all,12352,0.0412686464,0.0232932231
+t1_loo,qwen_peer_lag,rho,ordinary,all,12352,0.0179796113,0.0000000000
+t1_loo,direct_industry_joint,z,all,score_without_Energy,12024,0.0452585798,-0.0011451717
+t1_loo,direct_industry_lag,z,all,score_without_Energy,12024,0.0464032202,0.0000000000
+t1_loo,qwen_peer_joint,z,all,score_without_Energy,12024,-0.0147863967,0.0038341941
+t1_loo,qwen_peer_lag,z,all,score_without_Energy,12024,-0.0186213048,0.0000000000
+t1_loo,direct_industry_joint,z,jump,score_without_Energy,960,0.1944017940,0.0238065453
+t1_loo,direct_industry_lag,z,jump,score_without_Energy,960,0.1706358712,0.0000000000
+t1_loo,qwen_peer_joint,z,jump,score_without_Energy,960,0.0096415321,0.0145503711
+t1_loo,qwen_peer_lag,z,jump,score_without_Energy,960,-0.0049095533,0.0000000000
+t1_loo,direct_industry_joint,z,ordinary,score_without_Energy,9949,0.0330303006,-0.0042118687
+t1_loo,direct_industry_lag,z,ordinary,score_without_Energy,9949,0.0372406008,0.0000000000
+t1_loo,qwen_peer_joint,z,ordinary,score_without_Energy,9949,-0.0193989990,0.0030241472
+t1_loo,qwen_peer_lag,z,ordinary,score_without_Energy,9949,-0.0224238243,0.0000000000
+t1_loo,direct_industry_joint,rho,all,score_without_Energy,12024,-0.0096536406,-0.0102988776
+t1_loo,direct_industry_lag,rho,all,score_without_Energy,12024,0.0006451706,0.0000000000
+t1_loo,qwen_peer_joint,rho,all,score_without_Energy,12024,0.0411577612,0.0236882064
+t1_loo,qwen_peer_lag,rho,all,score_without_Energy,12024,0.0174736939,0.0000000000
+t1_loo,direct_industry_joint,rho,jump,score_without_Energy,960,0.0443702070,0.0115218765
+t1_loo,direct_industry_lag,rho,jump,score_without_Energy,960,0.0328521156,0.0000000000
+t1_loo,qwen_peer_joint,rho,jump,score_without_Energy,960,-0.0568719323,-0.0421763753
+t1_loo,qwen_peer_lag,rho,jump,score_without_Energy,960,-0.0146893616,0.0000000000
+t1_loo,direct_industry_joint,rho,ordinary,score_without_Energy,9949,-0.0147391861,-0.0132509286
+t1_loo,direct_industry_lag,rho,ordinary,score_without_Energy,9949,-0.0014880603,0.0000000000
+t1_loo,qwen_peer_joint,rho,ordinary,score_without_Energy,9949,0.0537048524,0.0315641339
+t1_loo,qwen_peer_lag,rho,ordinary,score_without_Energy,9949,0.0221477093,0.0000000000
+t1_loo,direct_industry_joint,z,all,refit_without_Energy,12024,0.0329559815,-0.0058938407
+t1_loo,direct_industry_lag,z,all,refit_without_Energy,12024,0.0388475325,0.0000000000
+t1_loo,qwen_peer_joint,z,all,refit_without_Energy,12024,-0.0235421871,0.0023853000
+t1_loo,qwen_peer_lag,z,all,refit_without_Energy,12024,-0.0259281055,0.0000000000
+t1_loo,direct_industry_joint,z,jump,refit_without_Energy,960,0.1863212095,0.0041943222
+t1_loo,direct_industry_lag,z,jump,refit_without_Energy,960,0.1821345266,0.0000000000
+t1_loo,qwen_peer_joint,z,jump,refit_without_Energy,960,-0.0124901631,-0.0022330228
+t1_loo,qwen_peer_lag,z,jump,refit_without_Energy,960,-0.0102569112,0.0000000000
+t1_loo,direct_industry_joint,z,ordinary,refit_without_Energy,9949,0.0187846205,-0.0077720815
+t1_loo,direct_industry_lag,z,ordinary,refit_without_Energy,9949,0.0265546381,0.0000000000
+t1_loo,qwen_peer_joint,z,ordinary,refit_without_Energy,9949,-0.0276102518,0.0032089327
+t1_loo,qwen_peer_lag,z,ordinary,refit_without_Energy,9949,-0.0308201735,0.0000000000
+t1_loo,direct_industry_joint,rho,all,refit_without_Energy,12024,-0.0282714879,-0.0173618443
+t1_loo,direct_industry_lag,rho,all,refit_without_Energy,12024,-0.0109077499,0.0000000000
+t1_loo,qwen_peer_joint,rho,all,refit_without_Energy,12024,0.0301170643,0.0214208872
+t1_loo,qwen_peer_lag,rho,all,refit_without_Energy,12024,0.0086980403,0.0000000000
+t1_loo,direct_industry_joint,rho,jump,refit_without_Energy,960,0.0146142176,0.0073770228
+t1_loo,direct_industry_lag,rho,jump,refit_without_Energy,960,0.0072377287,0.0000000000
+t1_loo,qwen_peer_joint,rho,jump,refit_without_Energy,960,-0.0496313657,-0.0352516186
+t1_loo,qwen_peer_lag,rho,jump,refit_without_Energy,960,-0.0143746799,0.0000000000
+t1_loo,direct_industry_joint,rho,ordinary,refit_without_Energy,9949,-0.0352018423,-0.0215068434
+t1_loo,direct_industry_lag,rho,ordinary,refit_without_Energy,9949,-0.0136920542,0.0000000000
+t1_loo,qwen_peer_joint,rho,ordinary,refit_without_Energy,9949,0.0398518104,0.0283427490
+t1_loo,qwen_peer_lag,rho,ordinary,refit_without_Energy,9949,0.0115123243,0.0000000000
+t1_loo,direct_industry_joint,z,all,score_without_Financials,12024,-0.0049783501,-0.0064246371
+t1_loo,direct_industry_lag,z,all,score_without_Financials,12024,0.0014461941,0.0000000000
+t1_loo,qwen_peer_joint,z,all,score_without_Financials,12024,-0.0163614290,0.0039444623
+t1_loo,qwen_peer_lag,z,all,score_without_Financials,12024,-0.0203066922,0.0000000000
+t1_loo,direct_industry_joint,z,jump,score_without_Financials,960,0.0718579034,0.0198400803
+t1_loo,direct_industry_lag,z,jump,score_without_Financials,960,0.0520281455,0.0000000000
+t1_loo,qwen_peer_joint,z,jump,score_without_Financials,960,-0.0087002812,-0.0155812645
+t1_loo,qwen_peer_lag,z,jump,score_without_Financials,960,0.0068799113,0.0000000000
+t1_loo,direct_industry_joint,z,ordinary,score_without_Financials,9784,-0.0143986950,-0.0102890684
+t1_loo,direct_industry_lag,z,ordinary,score_without_Financials,9784,-0.0041092038,0.0000000000
+t1_loo,qwen_peer_joint,z,ordinary,score_without_Financials,9784,-0.0194707837,0.0067039889
+t1_loo,qwen_peer_lag,z,ordinary,score_without_Financials,9784,-0.0261765275,0.0000000000
+t1_loo,direct_industry_joint,rho,all,score_without_Financials,12024,-0.0239509713,-0.0121165735
+t1_loo,direct_industry_lag,rho,all,score_without_Financials,12024,-0.0118329641,0.0000000000
+t1_loo,qwen_peer_joint,rho,all,score_without_Financials,12024,0.0372396130,0.0210797331
+t1_loo,qwen_peer_lag,rho,all,score_without_Financials,12024,0.0161632870,0.0000000000
+t1_loo,direct_industry_joint,rho,jump,score_without_Financials,960,0.0156462590,0.0174447861
+t1_loo,direct_industry_lag,rho,jump,score_without_Financials,960,-0.0017988409,0.0000000000
+t1_loo,qwen_peer_joint,rho,jump,score_without_Financials,960,-0.0682355837,-0.0652259426
+t1_loo,qwen_peer_lag,rho,jump,score_without_Financials,960,-0.0030076793,0.0000000000
+t1_loo,direct_industry_joint,rho,ordinary,score_without_Financials,9784,-0.0301515863,-0.0159005156
+t1_loo,direct_industry_lag,rho,ordinary,score_without_Financials,9784,-0.0142488051,0.0000000000
+t1_loo,qwen_peer_joint,rho,ordinary,score_without_Financials,9784,0.0498644506,0.0300358112
+t1_loo,qwen_peer_lag,rho,ordinary,score_without_Financials,9784,0.0198345969,0.0000000000
+t1_loo,direct_industry_joint,z,all,refit_without_Financials,12024,0.0055872980,-0.0063790568
+t1_loo,direct_industry_lag,z,all,refit_without_Financials,12024,0.0119655915,0.0000000000
+t1_loo,qwen_peer_joint,z,all,refit_without_Financials,12024,-0.0098812096,0.0037292265
+t1_loo,qwen_peer_lag,z,all,refit_without_Financials,12024,-0.0136109436,0.0000000000
+t1_loo,direct_industry_joint,z,jump,refit_without_Financials,960,0.0877337278,0.0208317574
+t1_loo,direct_industry_lag,z,jump,refit_without_Financials,960,0.0669159102,0.0000000000
+t1_loo,qwen_peer_joint,z,jump,refit_without_Financials,960,0.0578959270,0.0174930429
+t1_loo,qwen_peer_lag,z,jump,refit_without_Financials,960,0.0404099530,0.0000000000
+t1_loo,direct_industry_joint,z,ordinary,refit_without_Financials,9784,-0.0029918230,-0.0103447965
+t1_loo,direct_industry_lag,z,ordinary,refit_without_Financials,9784,0.0073522130,0.0000000000
+t1_loo,qwen_peer_joint,z,ordinary,refit_without_Financials,9784,-0.0189417965,0.0026746810
+t1_loo,qwen_peer_lag,z,ordinary,refit_without_Financials,9784,-0.0216170557,0.0000000000
+t1_loo,direct_industry_joint,rho,all,refit_without_Financials,12024,-0.0112092356,-0.0113619830
+t1_loo,direct_industry_lag,rho,all,refit_without_Financials,12024,0.0001527300,0.0000000000
+t1_loo,qwen_peer_joint,rho,all,refit_without_Financials,12024,0.0442817402,0.0168339687
+t1_loo,qwen_peer_lag,rho,all,refit_without_Financials,12024,0.0274523928,0.0000000000
+t1_loo,direct_industry_joint,rho,jump,refit_without_Financials,960,0.0795047292,0.0282633632
+t1_loo,direct_industry_lag,rho,jump,refit_without_Financials,960,0.0512558526,0.0000000000
+t1_loo,qwen_peer_joint,rho,jump,refit_without_Financials,960,0.0072681180,-0.0387760846
+t1_loo,qwen_peer_lag,rho,jump,refit_without_Financials,960,0.0460263554,0.0000000000
+t1_loo,direct_industry_joint,rho,ordinary,refit_without_Financials,9784,-0.0190165760,-0.0157182662
+t1_loo,direct_industry_lag,rho,ordinary,refit_without_Financials,9784,-0.0032977914,0.0000000000
+t1_loo,qwen_peer_joint,rho,ordinary,refit_without_Financials,9784,0.0532859316,0.0230800570
+t1_loo,qwen_peer_lag,rho,ordinary,refit_without_Financials,9784,0.0302128477,0.0000000000
+t1_loo,direct_industry_joint,z,all,score_without_Health Care,12024,0.0102918325,-0.0018261342
+t1_loo,direct_industry_lag,z,all,score_without_Health Care,12024,0.0121177454,0.0000000000
+t1_loo,qwen_peer_joint,z,all,score_without_Health Care,12024,-0.0264199847,0.0008438721
+t1_loo,qwen_peer_lag,z,all,score_without_Health Care,12024,-0.0272640868,0.0000000000
+t1_loo,direct_industry_joint,z,jump,score_without_Health Care,960,0.1770191577,0.0127454203
+t1_loo,direct_industry_lag,z,jump,score_without_Health Care,960,0.1642946774,0.0000000000
+t1_loo,qwen_peer_joint,z,jump,score_without_Health Care,960,0.0588555274,0.0468829015
+t1_loo,qwen_peer_lag,z,jump,score_without_Health Care,960,0.0119782417,0.0000000000
+t1_loo,direct_industry_joint,z,ordinary,score_without_Health Care,9963,-0.0074309281,-0.0036929268
+t1_loo,direct_industry_lag,z,ordinary,score_without_Health Care,9963,-0.0037378633,0.0000000000
+t1_loo,qwen_peer_joint,z,ordinary,score_without_Health Care,9963,-0.0392120539,-0.0042826233
+t1_loo,qwen_peer_lag,z,ordinary,score_without_Health Care,9963,-0.0349279348,0.0000000000
+t1_loo,direct_industry_joint,rho,all,score_without_Health Care,12024,-0.0450050910,-0.0096757808
+t1_loo,direct_industry_lag,rho,all,score_without_Health Care,12024,-0.0353258921,0.0000000000
+t1_loo,qwen_peer_joint,rho,all,score_without_Health Care,12024,0.0321839452,0.0184025229
+t1_loo,qwen_peer_lag,rho,all,score_without_Health Care,12024,0.0137839590,0.0000000000
+t1_loo,direct_industry_joint,rho,jump,score_without_Health Care,960,0.0906527499,0.0334823324
+t1_loo,direct_industry_lag,rho,jump,score_without_Health Care,960,0.0571895659,0.0000000000
+t1_loo,qwen_peer_joint,rho,jump,score_without_Health Care,960,-0.0434435824,-0.0514850832
+t1_loo,qwen_peer_lag,rho,jump,score_without_Health Care,960,0.0080373628,0.0000000000
+t1_loo,direct_industry_joint,rho,ordinary,score_without_Health Care,9963,-0.0595735851,-0.0136698602
+t1_loo,direct_industry_lag,rho,ordinary,score_without_Health Care,9963,-0.0458974508,0.0000000000
+t1_loo,qwen_peer_joint,rho,ordinary,score_without_Health Care,9963,0.0412797445,0.0252518879
+t1_loo,qwen_peer_lag,rho,ordinary,score_without_Health Care,9963,0.0160319050,0.0000000000
+t1_loo,direct_industry_joint,z,all,refit_without_Health Care,12024,0.0099706739,-0.0052920449
+t1_loo,direct_industry_lag,z,all,refit_without_Health Care,12024,0.0152619111,0.0000000000
+t1_loo,qwen_peer_joint,z,all,refit_without_Health Care,12024,-0.0427904614,-0.0149027071
+t1_loo,qwen_peer_lag,z,all,refit_without_Health Care,12024,-0.0278835989,0.0000000000
+t1_loo,direct_industry_joint,z,jump,refit_without_Health Care,960,0.1951877115,0.0084981523
+t1_loo,direct_industry_lag,z,jump,refit_without_Health Care,960,0.1867054257,0.0000000000
+t1_loo,qwen_peer_joint,z,jump,refit_without_Health Care,960,-0.1073382746,-0.0689066766
+t1_loo,qwen_peer_lag,z,jump,refit_without_Health Care,960,-0.0384051344,0.0000000000
+t1_loo,direct_industry_joint,z,ordinary,refit_without_Health Care,9963,-0.0098895602,-0.0074776665
+t1_loo,direct_industry_lag,z,ordinary,refit_without_Health Care,9963,-0.0024117134,0.0000000000
+t1_loo,qwen_peer_joint,z,ordinary,refit_without_Health Care,9963,-0.0404945112,-0.0105222100
+t1_loo,qwen_peer_lag,z,ordinary,refit_without_Health Care,9963,-0.0299691478,0.0000000000
+t1_loo,direct_industry_joint,rho,all,refit_without_Health Care,12024,-0.0453499189,-0.0101983043
+t1_loo,direct_industry_lag,rho,all,refit_without_Health Care,12024,-0.0351480302,0.0000000000
+t1_loo,qwen_peer_joint,rho,all,refit_without_Health Care,12024,0.0117244809,0.0086884367
+t1_loo,qwen_peer_lag,rho,all,refit_without_Health Care,12024,0.0030363080,0.0000000000
+t1_loo,direct_industry_joint,rho,jump,refit_without_Health Care,960,0.1031314470,0.0091051983
+t1_loo,direct_industry_lag,rho,jump,refit_without_Health Care,960,0.0940348108,0.0000000000
+t1_loo,qwen_peer_joint,rho,jump,refit_without_Health Care,960,-0.1341424678,-0.1043287365
+t1_loo,qwen_peer_lag,rho,jump,refit_without_Health Care,960,-0.0297826594,0.0000000000
+t1_loo,direct_industry_joint,rho,ordinary,refit_without_Health Care,9963,-0.0607587751,-0.0127899345
+t1_loo,direct_industry_lag,rho,ordinary,refit_without_Health Care,9963,-0.0479627062,0.0000000000
+t1_loo,qwen_peer_joint,rho,ordinary,refit_without_Health Care,9963,0.0223548024,0.0168729774
+t1_loo,qwen_peer_lag,rho,ordinary,refit_without_Health Care,9963,0.0054827502,0.0000000000
+t1_loo,direct_industry_joint,z,all,score_without_Industrials,12024,0.0327894338,-0.0012121901
+t1_loo,direct_industry_lag,z,all,score_without_Industrials,12024,0.0340012117,0.0000000000
+t1_loo,qwen_peer_joint,z,all,score_without_Industrials,12024,-0.0186670490,-0.0000146182
+t1_loo,qwen_peer_lag,z,all,score_without_Industrials,12024,-0.0186524281,0.0000000000
+t1_loo,direct_industry_joint,z,jump,score_without_Industrials,960,0.1157554444,0.0106673605
+t1_loo,direct_industry_lag,z,jump,score_without_Industrials,960,0.1050992952,0.0000000000
+t1_loo,qwen_peer_joint,z,jump,score_without_Industrials,960,0.0427218484,0.0401952388
+t1_loo,qwen_peer_lag,z,jump,score_without_Industrials,960,0.0025276257,0.0000000000
+t1_loo,direct_industry_joint,z,ordinary,score_without_Industrials,9912,0.0279389100,-0.0026369900
+t1_loo,direct_industry_lag,z,ordinary,score_without_Industrials,9912,0.0305750938,0.0000000000
+t1_loo,qwen_peer_joint,z,ordinary,score_without_Industrials,9912,-0.0275697505,-0.0043331719
+t1_loo,qwen_peer_lag,z,ordinary,score_without_Industrials,9912,-0.0232355718,0.0000000000
+t1_loo,direct_industry_joint,rho,all,score_without_Industrials,12024,0.0047485696,-0.0015081865
+t1_loo,direct_industry_lag,rho,all,score_without_Industrials,12024,0.0062566617,0.0000000000
+t1_loo,qwen_peer_joint,rho,all,score_without_Industrials,12024,0.0467489214,0.0171358454
+t1_loo,qwen_peer_lag,rho,all,score_without_Industrials,12024,0.0296181513,0.0000000000
+t1_loo,direct_industry_joint,rho,jump,score_without_Industrials,960,0.0183820738,0.0133852618
+t1_loo,direct_industry_lag,rho,jump,score_without_Industrials,960,0.0049974809,0.0000000000
+t1_loo,qwen_peer_joint,rho,jump,score_without_Industrials,960,-0.0936947517,-0.0749115957
+t1_loo,qwen_peer_lag,rho,jump,score_without_Industrials,960,-0.0187690958,0.0000000000
+t1_loo,direct_industry_joint,rho,ordinary,score_without_Industrials,9912,0.0046405745,-0.0026256117
+t1_loo,direct_industry_lag,rho,ordinary,score_without_Industrials,9912,0.0072659954,0.0000000000
+t1_loo,qwen_peer_joint,rho,ordinary,score_without_Industrials,9912,0.0621408796,0.0252122182
+t1_loo,qwen_peer_lag,rho,ordinary,score_without_Industrials,9912,0.0369379743,0.0000000000
+t1_loo,direct_industry_joint,z,all,refit_without_Industrials,12024,0.0188449896,-0.0090703598
+t1_loo,direct_industry_lag,z,all,refit_without_Industrials,12024,0.0279128175,0.0000000000
+t1_loo,qwen_peer_joint,z,all,refit_without_Industrials,12024,-0.0197657795,0.0007638331
+t1_loo,qwen_peer_lag,z,all,refit_without_Industrials,12024,-0.0205297694,0.0000000000
+t1_loo,direct_industry_joint,z,jump,refit_without_Industrials,960,0.0763932435,-0.0050813984
+t1_loo,direct_industry_lag,z,jump,refit_without_Industrials,960,0.0814705020,0.0000000000
+t1_loo,qwen_peer_joint,z,jump,refit_without_Industrials,960,0.0466654968,0.0416648468
+t1_loo,qwen_peer_lag,z,jump,refit_without_Industrials,960,0.0050027344,0.0000000000
+t1_loo,direct_industry_joint,z,ordinary,refit_without_Industrials,9912,0.0149978828,-0.0106214683
+t1_loo,direct_industry_lag,z,ordinary,refit_without_Industrials,9912,0.0256166302,0.0000000000
+t1_loo,qwen_peer_joint,z,ordinary,refit_without_Industrials,9912,-0.0293459459,-0.0035323676
+t1_loo,qwen_peer_lag,z,ordinary,refit_without_Industrials,9912,-0.0258126665,0.0000000000
+t1_loo,direct_industry_joint,rho,all,refit_without_Industrials,12024,-0.0052682377,-0.0070083555
+t1_loo,direct_industry_lag,rho,all,refit_without_Industrials,12024,0.0017399960,0.0000000000
+t1_loo,qwen_peer_joint,rho,all,refit_without_Industrials,12024,0.0665966899,0.0253370957
+t1_loo,qwen_peer_lag,rho,all,refit_without_Industrials,12024,0.0412700508,0.0000000000
+t1_loo,direct_industry_joint,rho,jump,refit_without_Industrials,960,-0.0033977821,0.0193951019
+t1_loo,direct_industry_lag,rho,jump,refit_without_Industrials,960,-0.0227973056,0.0000000000
+t1_loo,qwen_peer_joint,rho,jump,refit_without_Industrials,960,-0.1574382955,-0.1040582585
+t1_loo,qwen_peer_lag,rho,jump,refit_without_Industrials,960,-0.0533245485,0.0000000000
+t1_loo,direct_industry_joint,rho,ordinary,refit_without_Industrials,9912,-0.0061666566,-0.0096367421
+t1_loo,direct_industry_lag,rho,ordinary,refit_without_Industrials,9912,0.0034697511,0.0000000000
+t1_loo,qwen_peer_joint,rho,ordinary,refit_without_Industrials,9912,0.0899591870,0.0368813901
+t1_loo,qwen_peer_lag,rho,ordinary,refit_without_Industrials,9912,0.0530973799,0.0000000000
+t1_loo,direct_industry_joint,z,all,score_without_Semiconductors,12024,0.0300073932,-0.0084059250
+t1_loo,direct_industry_lag,z,all,score_without_Semiconductors,12024,0.0384100895,0.0000000000
+t1_loo,qwen_peer_joint,z,all,score_without_Semiconductors,12024,-0.0023840622,-0.0007984393
+t1_loo,qwen_peer_lag,z,all,score_without_Semiconductors,12024,-0.0015856103,0.0000000000
+t1_loo,direct_industry_joint,z,jump,score_without_Semiconductors,960,0.1266849198,0.0159575683
+t1_loo,direct_industry_lag,z,jump,score_without_Semiconductors,960,0.1107450238,0.0000000000
+t1_loo,qwen_peer_joint,z,jump,score_without_Semiconductors,960,0.0700533399,0.0948288457
+t1_loo,qwen_peer_lag,z,jump,score_without_Semiconductors,960,-0.0247990225,0.0000000000
+t1_loo,direct_industry_joint,z,ordinary,score_without_Semiconductors,9800,0.0228795325,-0.0125097868
+t1_loo,direct_industry_lag,z,ordinary,score_without_Semiconductors,9800,0.0353848927,0.0000000000
+t1_loo,qwen_peer_joint,z,ordinary,score_without_Semiconductors,9800,-0.0113211606,-0.0122598567
+t1_loo,qwen_peer_lag,z,ordinary,score_without_Semiconductors,9800,0.0009385811,0.0000000000
+t1_loo,direct_industry_joint,rho,all,score_without_Semiconductors,12024,-0.0240016132,-0.0162858638
+t1_loo,direct_industry_lag,rho,all,score_without_Semiconductors,12024,-0.0077144930,0.0000000000
+t1_loo,qwen_peer_joint,rho,all,score_without_Semiconductors,12024,-0.0024312627,0.0033475992
+t1_loo,qwen_peer_lag,rho,all,score_without_Semiconductors,12024,-0.0057790554,0.0000000000
+t1_loo,direct_industry_joint,rho,jump,score_without_Semiconductors,960,-0.0007086049,-0.0015133460
+t1_loo,direct_industry_lag,rho,jump,score_without_Semiconductors,960,0.0008047289,0.0000000000
+t1_loo,qwen_peer_joint,rho,jump,score_without_Semiconductors,960,0.0447307720,0.0503064142
+t1_loo,qwen_peer_lag,rho,jump,score_without_Semiconductors,960,-0.0055784485,0.0000000000
+t1_loo,direct_industry_joint,rho,ordinary,score_without_Semiconductors,9800,-0.0299362899,-0.0202328433
+t1_loo,direct_industry_lag,rho,ordinary,score_without_Semiconductors,9800,-0.0097014837,0.0000000000
+t1_loo,qwen_peer_joint,rho,ordinary,score_without_Semiconductors,9800,-0.0064818539,0.0003097596
+t1_loo,qwen_peer_lag,rho,ordinary,score_without_Semiconductors,9800,-0.0067916345,0.0000000000
+t1_loo,direct_industry_joint,z,all,refit_without_Semiconductors,12024,0.0214441569,-0.0054604146
+t1_loo,direct_industry_lag,z,all,refit_without_Semiconductors,12024,0.0269031024,0.0000000000
+t1_loo,qwen_peer_joint,z,all,refit_without_Semiconductors,12024,0.0229350552,0.0159617884
+t1_loo,qwen_peer_lag,z,all,refit_without_Semiconductors,12024,0.0069743800,0.0000000000
+t1_loo,direct_industry_joint,z,jump,refit_without_Semiconductors,960,0.1413845771,0.0481653305
+t1_loo,direct_industry_lag,z,jump,refit_without_Semiconductors,960,0.0932641676,0.0000000000
+t1_loo,qwen_peer_joint,z,jump,refit_without_Semiconductors,960,0.1893892399,0.2743418540
+t1_loo,qwen_peer_lag,z,jump,refit_without_Semiconductors,960,-0.0851863158,0.0000000000
+t1_loo,direct_industry_joint,z,ordinary,refit_without_Semiconductors,9800,0.0103184852,-0.0126067451
+t1_loo,direct_industry_lag,z,ordinary,refit_without_Semiconductors,9800,0.0229223405,0.0000000000
+t1_loo,qwen_peer_joint,z,ordinary,refit_without_Semiconductors,9800,0.0065076761,-0.0124095307
+t1_loo,qwen_peer_lag,z,ordinary,refit_without_Semiconductors,9800,0.0189148596,0.0000000000
+t1_loo,direct_industry_joint,rho,all,refit_without_Semiconductors,12024,-0.0271027964,-0.0161110748
+t1_loo,direct_industry_lag,rho,all,refit_without_Semiconductors,12024,-0.0109899510,0.0000000000
+t1_loo,qwen_peer_joint,rho,all,refit_without_Semiconductors,12024,0.0299436891,0.0142357306
+t1_loo,qwen_peer_lag,rho,all,refit_without_Semiconductors,12024,0.0157101950,0.0000000000
+t1_loo,direct_industry_joint,rho,jump,refit_without_Semiconductors,960,0.0059610645,0.0230100123
+t1_loo,direct_industry_lag,rho,jump,refit_without_Semiconductors,960,-0.0170528717,0.0000000000
+t1_loo,qwen_peer_joint,rho,jump,refit_without_Semiconductors,960,0.0368789792,0.1272811829
+t1_loo,qwen_peer_lag,rho,jump,refit_without_Semiconductors,960,-0.0905174153,0.0000000000
+t1_loo,direct_industry_joint,rho,ordinary,refit_without_Semiconductors,9800,-0.0343248363,-0.0219027247
+t1_loo,direct_industry_lag,rho,ordinary,refit_without_Semiconductors,9800,-0.0124193914,0.0000000000
+t1_loo,qwen_peer_joint,rho,ordinary,refit_without_Semiconductors,9800,0.0345762940,0.0079788764
+t1_loo,qwen_peer_lag,rho,ordinary,refit_without_Semiconductors,9800,0.0265995399,0.0000000000
+t2_etf,direct_industry_joint,z,all,all,14550,0.0482762130,0.0145511102
+t2_etf,direct_industry_lag,z,all,all,14550,0.0337300110,0.0000000000
+t2_etf,qwen_peer_joint,z,all,all,14550,-0.1002068463,-0.0397635352
+t2_etf,qwen_peer_lag,z,all,all,14550,-0.0604192863,0.0000000000
+t2_etf,direct_industry_joint,z,jump,all,690,0.0429043617,0.0455361910
+t2_etf,direct_industry_lag,z,jump,all,690,-0.0026330283,0.0000000000
+t2_etf,qwen_peer_joint,z,jump,all,690,-0.1268661274,-0.1212453886
+t2_etf,qwen_peer_lag,z,jump,all,690,-0.0056139321,0.0000000000
+t2_etf,direct_industry_joint,z,ordinary,all,11156,0.0623412706,0.0126613447
+t2_etf,direct_industry_lag,z,ordinary,all,11156,0.0496862168,0.0000000000
+t2_etf,qwen_peer_joint,z,ordinary,all,11156,-0.1222952157,-0.0352051636
+t2_etf,qwen_peer_lag,z,ordinary,all,11156,-0.0870594027,0.0000000000
+t2_etf,direct_industry_joint,rho,all,all,14550,0.0106377048,-0.0017783299
+t2_etf,direct_industry_lag,rho,all,all,14550,0.0124158139,0.0000000000
+t2_etf,qwen_peer_joint,rho,all,all,14550,-0.0737045825,-0.0230200176
+t2_etf,qwen_peer_lag,rho,all,all,14550,-0.0506729000,0.0000000000
+t2_etf,direct_industry_joint,rho,jump,all,690,0.1602353374,0.1757029240
+t2_etf,direct_industry_lag,rho,jump,all,690,-0.0154948114,0.0000000000
+t2_etf,qwen_peer_joint,rho,jump,all,690,-0.0812414470,-0.0985798818
+t2_etf,qwen_peer_lag,rho,jump,all,690,0.0173213594,0.0000000000
+t2_etf,direct_industry_joint,rho,ordinary,all,11156,0.0018955844,-0.0166911870
+t2_etf,direct_industry_lag,rho,ordinary,all,11156,0.0185836696,0.0000000000
+t2_etf,qwen_peer_joint,rho,ordinary,all,11156,-0.0963156647,-0.0241643551
+t2_etf,qwen_peer_lag,rho,ordinary,all,11156,-0.0721338789,0.0000000000
+t2_etf,direct_industry_joint,z,all,score_without_Energy,11640,0.0724739984,0.0298059025
+t2_etf,direct_industry_lag,z,all,score_without_Energy,11640,0.0426808173,0.0000000000
+t2_etf,qwen_peer_joint,z,all,score_without_Energy,11640,-0.1236009584,-0.0464088484
+t2_etf,qwen_peer_lag,z,all,score_without_Energy,11640,-0.0771563026,0.0000000000
+t2_etf,direct_industry_joint,z,jump,score_without_Energy,552,-0.0205321532,0.0544728820
+t2_etf,direct_industry_lag,z,jump,score_without_Energy,552,-0.0750459149,0.0000000000
+t2_etf,qwen_peer_joint,z,jump,score_without_Energy,552,-0.2514256559,-0.1973331108
+t2_etf,qwen_peer_lag,z,jump,score_without_Energy,552,-0.0539860128,0.0000000000
+t2_etf,direct_industry_joint,z,ordinary,score_without_Energy,9007,0.1069032027,0.0325376462
+t2_etf,direct_industry_lag,z,ordinary,score_without_Energy,9007,0.0743897611,0.0000000000
+t2_etf,qwen_peer_joint,z,ordinary,score_without_Energy,9007,-0.1302973643,-0.0302314600
+t2_etf,qwen_peer_lag,z,ordinary,score_without_Energy,9007,-0.1000356620,0.0000000000
+t2_etf,direct_industry_joint,rho,all,score_without_Energy,11640,0.0192753526,0.0030791579
+t2_etf,direct_industry_lag,rho,all,score_without_Energy,11640,0.0161966934,0.0000000000
+t2_etf,qwen_peer_joint,rho,all,score_without_Energy,11640,-0.0757920069,-0.0228059203
+t2_etf,qwen_peer_lag,rho,all,score_without_Energy,11640,-0.0529740053,0.0000000000
+t2_etf,direct_industry_joint,rho,jump,score_without_Energy,552,0.1445314915,0.1960868505
+t2_etf,direct_industry_lag,rho,jump,score_without_Energy,552,-0.0516566509,0.0000000000
+t2_etf,qwen_peer_joint,rho,jump,score_without_Energy,552,-0.1600482051,-0.1382093303
+t2_etf,qwen_peer_lag,rho,jump,score_without_Energy,552,-0.0218087331,0.0000000000
+t2_etf,direct_industry_joint,rho,ordinary,score_without_Energy,9007,0.0149204164,-0.0117568970
+t2_etf,direct_industry_lag,rho,ordinary,score_without_Energy,9007,0.0266741774,0.0000000000
+t2_etf,qwen_peer_joint,rho,ordinary,score_without_Energy,9007,-0.0920094305,-0.0203313210
+t2_etf,qwen_peer_lag,rho,ordinary,score_without_Energy,9007,-0.0716635394,0.0000000000
+t2_etf,direct_industry_joint,z,all,refit_without_Energy,11640,0.0583489375,0.0247225322
+t2_etf,direct_industry_lag,z,all,refit_without_Energy,11640,0.0336347207,0.0000000000
+t2_etf,qwen_peer_joint,z,all,refit_without_Energy,11640,-0.1551800226,-0.0593862989
+t2_etf,qwen_peer_lag,z,all,refit_without_Energy,11640,-0.0957368691,0.0000000000
+t2_etf,direct_industry_joint,z,jump,refit_without_Energy,552,-0.0242962548,0.0590672742
+t2_etf,direct_industry_lag,z,jump,refit_without_Energy,552,-0.0834127986,0.0000000000
+t2_etf,qwen_peer_joint,z,jump,refit_without_Energy,552,-0.1997050179,-0.2009287075
+t2_etf,qwen_peer_lag,z,jump,refit_without_Energy,552,0.0012212358,0.0000000000
+t2_etf,direct_industry_joint,z,ordinary,refit_without_Energy,9007,0.0874782966,0.0244625075
+t2_etf,direct_industry_lag,z,ordinary,refit_without_Energy,9007,0.0630312081,0.0000000000
+t2_etf,qwen_peer_joint,z,ordinary,refit_without_Energy,9007,-0.1846464959,-0.0480676041
+t2_etf,qwen_peer_lag,z,ordinary,refit_without_Energy,9007,-0.1365132732,0.0000000000
+t2_etf,direct_industry_joint,rho,all,refit_without_Energy,11640,0.0022165035,-0.0057435592
+t2_etf,direct_industry_lag,rho,all,refit_without_Energy,11640,0.0079596055,0.0000000000
+t2_etf,qwen_peer_joint,rho,all,refit_without_Energy,11640,-0.0900317529,-0.0283486079
+t2_etf,qwen_peer_lag,rho,all,refit_without_Energy,11640,-0.0616656636,0.0000000000
+t2_etf,direct_industry_joint,rho,jump,refit_without_Energy,552,0.1418251966,0.2031022433
+t2_etf,direct_industry_lag,rho,jump,refit_without_Energy,552,-0.0614017550,0.0000000000
+t2_etf,qwen_peer_joint,rho,jump,refit_without_Energy,552,0.0716456221,-0.0845122095
+t2_etf,qwen_peer_lag,rho,jump,refit_without_Energy,552,0.1560259706,0.0000000000
+t2_etf,direct_industry_joint,rho,ordinary,refit_without_Energy,9007,-0.0085094181,-0.0245632699
+t2_etf,direct_industry_lag,rho,ordinary,refit_without_Energy,9007,0.0160499095,0.0000000000
+t2_etf,qwen_peer_joint,rho,ordinary,refit_without_Energy,9007,-0.1306735395,-0.0324045898
+t2_etf,qwen_peer_lag,rho,ordinary,refit_without_Energy,9007,-0.0982371164,0.0000000000
+t2_etf,direct_industry_joint,z,all,score_without_Financials,11640,-0.0094933201,-0.0088624023
+t2_etf,direct_industry_lag,z,all,score_without_Financials,11640,-0.0006308619,0.0000000000
+t2_etf,qwen_peer_joint,z,all,score_without_Financials,11640,-0.1354177842,-0.0551016558
+t2_etf,qwen_peer_lag,z,all,score_without_Financials,11640,-0.0802718972,0.0000000000
+t2_etf,direct_industry_joint,z,jump,score_without_Financials,552,0.0592411284,0.0824040301
+t2_etf,direct_industry_lag,z,jump,score_without_Financials,552,-0.0231820046,0.0000000000
+t2_etf,qwen_peer_joint,z,jump,score_without_Financials,552,-0.2452831747,-0.1718831862
+t2_etf,qwen_peer_lag,z,jump,score_without_Financials,552,-0.0732740428,0.0000000000
+t2_etf,direct_industry_joint,z,ordinary,score_without_Financials,8748,-0.0259477607,-0.0295639048
+t2_etf,direct_industry_lag,z,ordinary,score_without_Financials,8748,0.0036150754,0.0000000000
+t2_etf,qwen_peer_joint,z,ordinary,score_without_Financials,8748,-0.1554586416,-0.0490546827
+t2_etf,qwen_peer_lag,z,ordinary,score_without_Financials,8748,-0.1063517883,0.0000000000
+t2_etf,direct_industry_joint,rho,all,score_without_Financials,11640,-0.0112547238,-0.0103730181
+t2_etf,direct_industry_lag,rho,all,score_without_Financials,11640,-0.0008816142,0.0000000000
+t2_etf,qwen_peer_joint,rho,all,score_without_Financials,11640,-0.0893032062,-0.0310197624
+t2_etf,qwen_peer_lag,rho,all,score_without_Financials,11640,-0.0582653699,0.0000000000
+t2_etf,direct_industry_joint,rho,jump,score_without_Financials,552,0.1567725957,0.1966435698
+t2_etf,direct_industry_lag,rho,jump,score_without_Financials,552,-0.0399495322,0.0000000000
+t2_etf,qwen_peer_joint,rho,jump,score_without_Financials,552,-0.1681254680,-0.1439055862
+t2_etf,qwen_peer_lag,rho,jump,score_without_Financials,552,-0.0241850782,0.0000000000
+t2_etf,direct_industry_joint,rho,ordinary,score_without_Financials,8748,-0.0296175402,-0.0318034513
+t2_etf,direct_industry_lag,rho,ordinary,score_without_Financials,8748,0.0021852161,0.0000000000
+t2_etf,qwen_peer_joint,rho,ordinary,score_without_Financials,8748,-0.1132048566,-0.0319433599
+t2_etf,qwen_peer_lag,rho,ordinary,score_without_Financials,8748,-0.0812355474,0.0000000000
+t2_etf,direct_industry_joint,z,all,refit_without_Financials,11640,-0.0163477961,-0.0119366038
+t2_etf,direct_industry_lag,z,all,refit_without_Financials,11640,-0.0044106658,0.0000000000
+t2_etf,qwen_peer_joint,z,all,refit_without_Financials,11640,-0.1017515350,-0.0411413489
+t2_etf,qwen_peer_lag,z,all,refit_without_Financials,11640,-0.0605852605,0.0000000000
+t2_etf,direct_industry_joint,z,jump,refit_without_Financials,552,0.0406786610,0.0443192131
+t2_etf,direct_industry_lag,z,jump,refit_without_Financials,552,-0.0036421663,0.0000000000
+t2_etf,qwen_peer_joint,z,jump,refit_without_Financials,552,-0.2114141815,-0.1506921768
+t2_etf,qwen_peer_lag,z,jump,refit_without_Financials,552,-0.0606306391,0.0000000000
+t2_etf,direct_industry_joint,z,ordinary,refit_without_Financials,8748,-0.0326063911,-0.0266855413
+t2_etf,direct_industry_lag,z,ordinary,refit_without_Financials,8748,-0.0059192702,0.0000000000
+t2_etf,qwen_peer_joint,z,ordinary,refit_without_Financials,8748,-0.1114721875,-0.0322264147
+t2_etf,qwen_peer_lag,z,ordinary,refit_without_Financials,8748,-0.0792202430,0.0000000000
+t2_etf,direct_industry_joint,rho,all,refit_without_Financials,11640,-0.0036839933,-0.0059946169
+t2_etf,direct_industry_lag,rho,all,refit_without_Financials,11640,0.0023104851,0.0000000000
+t2_etf,qwen_peer_joint,rho,all,refit_without_Financials,11640,-0.0636263101,-0.0211996224
+t2_etf,qwen_peer_lag,rho,all,refit_without_Financials,11640,-0.0424176953,0.0000000000
+t2_etf,direct_industry_joint,rho,jump,refit_without_Financials,552,0.1751623359,0.1278293343
+t2_etf,direct_industry_lag,rho,jump,refit_without_Financials,552,0.0473935845,0.0000000000
+t2_etf,qwen_peer_joint,rho,jump,refit_without_Financials,552,-0.1244339608,-0.1121592982
+t2_etf,qwen_peer_lag,rho,jump,refit_without_Financials,552,-0.0122609109,0.0000000000
+t2_etf,direct_industry_joint,rho,ordinary,refit_without_Financials,8748,-0.0203773655,-0.0195932281
+t2_etf,direct_industry_lag,rho,ordinary,refit_without_Financials,8748,-0.0007839837,0.0000000000
+t2_etf,qwen_peer_joint,rho,ordinary,refit_without_Financials,8748,-0.0802546497,-0.0206410262
+t2_etf,qwen_peer_lag,rho,ordinary,refit_without_Financials,8748,-0.0596013211,0.0000000000
+t2_etf,direct_industry_joint,z,all,score_without_Health Care,11640,0.0500355839,0.0123894114
+t2_etf,direct_industry_lag,z,all,score_without_Health Care,11640,0.0376508372,0.0000000000
+t2_etf,qwen_peer_joint,z,all,score_without_Health Care,11640,-0.1179375290,-0.0441287287
+t2_etf,qwen_peer_lag,z,all,score_without_Health Care,11640,-0.0737762437,0.0000000000
+t2_etf,direct_industry_joint,z,jump,score_without_Health Care,552,0.0359254284,0.0117175644
+t2_etf,direct_industry_lag,z,jump,score_without_Health Care,552,0.0242107009,0.0000000000
+t2_etf,qwen_peer_joint,z,jump,score_without_Health Care,552,-0.1392808258,-0.1149333693
+t2_etf,qwen_peer_lag,z,jump,score_without_Health Care,552,-0.0243195053,0.0000000000
+t2_etf,direct_industry_joint,z,ordinary,score_without_Health Care,9004,0.0659631520,0.0157961123
+t2_etf,direct_industry_lag,z,ordinary,score_without_Health Care,9004,0.0501749654,0.0000000000
+t2_etf,qwen_peer_joint,z,ordinary,score_without_Health Care,9004,-0.1450542249,-0.0422789655
+t2_etf,qwen_peer_lag,z,ordinary,score_without_Health Care,9004,-0.1027318255,0.0000000000
+t2_etf,direct_industry_joint,rho,all,score_without_Health Care,11640,-0.0035471365,-0.0112750047
+t2_etf,direct_industry_lag,rho,all,score_without_Health Care,11640,0.0077269970,0.0000000000
+t2_etf,qwen_peer_joint,rho,all,score_without_Health Care,11640,-0.0883997229,-0.0223624365
+t2_etf,qwen_peer_lag,rho,all,score_without_Health Care,11640,-0.0660225221,0.0000000000
+t2_etf,direct_industry_joint,rho,jump,score_without_Health Care,552,0.2670952005,0.1685527470
+t2_etf,direct_industry_lag,rho,jump,score_without_Health Care,552,0.0987088299,0.0000000000
+t2_etf,qwen_peer_joint,rho,jump,score_without_Health Care,552,-0.1175694696,-0.0822151572
+t2_etf,qwen_peer_lag,rho,jump,score_without_Health Care,552,-0.0353252696,0.0000000000
+t2_etf,direct_industry_joint,rho,ordinary,score_without_Health Care,9004,-0.0250873634,-0.0283657610
+t2_etf,direct_industry_lag,rho,ordinary,score_without_Health Care,9004,0.0032774679,0.0000000000
+t2_etf,qwen_peer_joint,rho,ordinary,score_without_Health Care,9004,-0.1138655536,-0.0248396260
+t2_etf,qwen_peer_lag,rho,ordinary,score_without_Health Care,9004,-0.0890038194,0.0000000000
+t2_etf,direct_industry_joint,z,all,refit_without_Health Care,11640,0.0639597686,0.0167104761
+t2_etf,direct_industry_lag,z,all,refit_without_Health Care,11640,0.0472571893,0.0000000000
+t2_etf,qwen_peer_joint,z,all,refit_without_Health Care,11640,-0.1187704840,-0.0447372787
+t2_etf,qwen_peer_lag,z,all,refit_without_Health Care,11640,-0.0740000997,0.0000000000
+t2_etf,direct_industry_joint,z,jump,refit_without_Health Care,552,0.1103275112,0.0413823505
+t2_etf,direct_industry_lag,z,jump,refit_without_Health Care,552,0.0689737036,0.0000000000
+t2_etf,qwen_peer_joint,z,jump,refit_without_Health Care,552,-0.1133063660,-0.1183737877
+t2_etf,qwen_peer_lag,z,jump,refit_without_Health Care,552,0.0050614303,0.0000000000
+t2_etf,direct_industry_joint,z,ordinary,refit_without_Health Care,9004,0.0720222895,0.0164222667
+t2_etf,direct_industry_lag,z,ordinary,refit_without_Health Care,9004,0.0556091551,0.0000000000
+t2_etf,qwen_peer_joint,z,ordinary,refit_without_Health Care,9004,-0.1512261100,-0.0425122619
+t2_etf,qwen_peer_lag,z,ordinary,refit_without_Health Care,9004,-0.1086676510,0.0000000000
+t2_etf,direct_industry_joint,rho,all,refit_without_Health Care,11640,-0.0090651080,-0.0132486218
+t2_etf,direct_industry_lag,rho,all,refit_without_Health Care,11640,0.0041829597,0.0000000000
+t2_etf,qwen_peer_joint,rho,all,refit_without_Health Care,11640,-0.1126479396,-0.0277885145
+t2_etf,qwen_peer_lag,rho,all,refit_without_Health Care,11640,-0.0848358504,0.0000000000
+t2_etf,direct_industry_joint,rho,jump,refit_without_Health Care,552,0.4121861592,0.2403039928
+t2_etf,direct_industry_lag,rho,jump,refit_without_Health Care,552,0.1722962011,0.0000000000
+t2_etf,qwen_peer_joint,rho,jump,refit_without_Health Care,552,-0.0735328585,-0.0554540508
+t2_etf,qwen_peer_lag,rho,jump,refit_without_Health Care,552,-0.0180687878,0.0000000000
+t2_etf,direct_industry_joint,rho,ordinary,refit_without_Health Care,9004,-0.0437014198,-0.0365005604
+t2_etf,direct_industry_lag,rho,ordinary,refit_without_Health Care,9004,-0.0071982320,0.0000000000
+t2_etf,qwen_peer_joint,rho,ordinary,refit_without_Health Care,9004,-0.1508577234,-0.0343894421
+t2_etf,qwen_peer_lag,rho,ordinary,refit_without_Health Care,9004,-0.1164282423,0.0000000000
+t2_etf,direct_industry_joint,z,all,score_without_Industrials,11640,0.0572130438,0.0206011499
+t2_etf,direct_industry_lag,z,all,score_without_Industrials,11640,0.0366194379,0.0000000000
+t2_etf,qwen_peer_joint,z,all,score_without_Industrials,11640,-0.1192395219,-0.0510468884
+t2_etf,qwen_peer_lag,z,all,score_without_Industrials,11640,-0.0681578411,0.0000000000
+t2_etf,direct_industry_joint,z,jump,score_without_Industrials,552,-0.0950304710,-0.0212607732
+t2_etf,direct_industry_lag,z,jump,score_without_Industrials,552,-0.0737540171,0.0000000000
+t2_etf,qwen_peer_joint,z,jump,score_without_Industrials,552,-0.2067686338,-0.1670441724
+t2_etf,qwen_peer_lag,z,jump,score_without_Industrials,552,-0.0396582147,0.0000000000
+t2_etf,direct_industry_joint,z,ordinary,score_without_Industrials,9009,0.0986148473,0.0332042347
+t2_etf,direct_industry_lag,z,ordinary,score_without_Industrials,9009,0.0654323389,0.0000000000
+t2_etf,qwen_peer_joint,z,ordinary,score_without_Industrials,9009,-0.1330892997,-0.0429241674
+t2_etf,qwen_peer_lag,z,ordinary,score_without_Industrials,9009,-0.0901264463,0.0000000000
+t2_etf,direct_industry_joint,rho,all,score_without_Industrials,11640,0.0531427767,0.0243159678
+t2_etf,direct_industry_lag,rho,all,score_without_Industrials,11640,0.0288338202,0.0000000000
+t2_etf,qwen_peer_joint,rho,all,score_without_Industrials,11640,-0.0904026203,-0.0374735581
+t2_etf,qwen_peer_lag,rho,all,score_without_Industrials,11640,-0.0529092353,0.0000000000
+t2_etf,direct_industry_joint,rho,jump,score_without_Industrials,552,-0.0227390191,0.1239674996
+t2_etf,direct_industry_lag,rho,jump,score_without_Industrials,552,-0.1468886128,0.0000000000
+t2_etf,qwen_peer_joint,rho,jump,score_without_Industrials,552,-0.2670324191,-0.2231678566
+t2_etf,qwen_peer_lag,rho,jump,score_without_Industrials,552,-0.0437668888,0.0000000000
+t2_etf,direct_industry_joint,rho,ordinary,score_without_Industrials,9009,0.0728321744,0.0235658441
+t2_etf,direct_industry_lag,rho,ordinary,score_without_Industrials,9009,0.0492779431,0.0000000000
+t2_etf,qwen_peer_joint,rho,ordinary,score_without_Industrials,9009,-0.1017183128,-0.0340007046
+t2_etf,qwen_peer_lag,rho,ordinary,score_without_Industrials,9009,-0.0676945915,0.0000000000
+t2_etf,direct_industry_joint,z,all,refit_without_Industrials,11640,0.0453728745,0.0166838352
+t2_etf,direct_industry_lag,z,all,refit_without_Industrials,11640,0.0286938265,0.0000000000
+t2_etf,qwen_peer_joint,z,all,refit_without_Industrials,11640,-0.1009884057,-0.0416750109
+t2_etf,qwen_peer_lag,z,all,refit_without_Industrials,11640,-0.0592886863,0.0000000000
+t2_etf,direct_industry_joint,z,jump,refit_without_Industrials,552,-0.1430072263,-0.0531045095
+t2_etf,direct_industry_lag,z,jump,refit_without_Industrials,552,-0.0898549997,0.0000000000
+t2_etf,qwen_peer_joint,z,jump,refit_without_Industrials,552,-0.0964072182,-0.1107423120
+t2_etf,qwen_peer_lag,z,jump,refit_without_Industrials,552,0.0143192364,0.0000000000
+t2_etf,direct_industry_joint,z,ordinary,refit_without_Industrials,9009,0.0903103165,0.0333213163
+t2_etf,direct_industry_lag,z,ordinary,refit_without_Industrials,9009,0.0570079960,0.0000000000
+t2_etf,qwen_peer_joint,z,ordinary,refit_without_Industrials,9009,-0.1268027346,-0.0396345973
+t2_etf,qwen_peer_lag,z,ordinary,refit_without_Industrials,9009,-0.0871336022,0.0000000000
+t2_etf,direct_industry_joint,rho,all,refit_without_Industrials,11640,0.0504705147,0.0247738227
+t2_etf,direct_industry_lag,rho,all,refit_without_Industrials,11640,0.0257030596,0.0000000000
+t2_etf,qwen_peer_joint,rho,all,refit_without_Industrials,11640,-0.0552252962,-0.0257522271
+t2_etf,qwen_peer_lag,rho,all,refit_without_Industrials,11640,-0.0294654811,0.0000000000
+t2_etf,direct_industry_joint,rho,jump,refit_without_Industrials,552,-0.0244529436,0.1238239796
+t2_etf,direct_industry_lag,rho,jump,refit_without_Industrials,552,-0.1484607531,0.0000000000
+t2_etf,qwen_peer_joint,rho,jump,refit_without_Industrials,552,-0.2140528414,-0.1796801469
+t2_etf,qwen_peer_lag,rho,jump,refit_without_Industrials,552,-0.0343110444,0.0000000000
+t2_etf,direct_industry_joint,rho,ordinary,refit_without_Industrials,9009,0.0693771296,0.0241895903
+t2_etf,direct_industry_lag,rho,ordinary,refit_without_Industrials,9009,0.0451984726,0.0000000000
+t2_etf,qwen_peer_joint,rho,ordinary,refit_without_Industrials,9009,-0.0584432266,-0.0214566477
+t2_etf,qwen_peer_lag,rho,ordinary,refit_without_Industrials,9009,-0.0369786446,0.0000000000
+t2_etf,direct_industry_joint,z,all,score_without_Semiconductors,11640,0.0734436468,0.0193615505
+t2_etf,direct_industry_lag,z,all,score_without_Semiconductors,11640,0.0540925695,0.0000000000
+t2_etf,qwen_peer_joint,z,all,score_without_Semiconductors,11640,0.0045483930,0.0015818198
+t2_etf,qwen_peer_lag,z,all,score_without_Semiconductors,11640,0.0029666202,0.0000000000
+t2_etf,direct_industry_joint,z,jump,score_without_Semiconductors,552,0.2478436713,0.1045530089
+t2_etf,direct_industry_lag,z,jump,score_without_Semiconductors,552,0.1434406339,0.0000000000
+t2_etf,qwen_peer_joint,z,jump,score_without_Semiconductors,552,0.2375402533,0.0588011658
+t2_etf,qwen_peer_lag,z,jump,score_without_Semiconductors,552,0.1788442500,0.0000000000
+t2_etf,direct_industry_joint,z,ordinary,score_without_Semiconductors,8856,0.0615840799,0.0087069847
+t2_etf,direct_industry_lag,z,ordinary,score_without_Semiconductors,8856,0.0528816997,0.0000000000
+t2_etf,qwen_peer_joint,z,ordinary,score_without_Semiconductors,8856,-0.0389410079,-0.0089383573
+t2_etf,qwen_peer_lag,z,ordinary,score_without_Semiconductors,8856,-0.0299999691,0.0000000000
+t2_etf,direct_industry_joint,rho,all,score_without_Semiconductors,11640,0.0007019669,-0.0119840197
+t2_etf,direct_industry_lag,rho,all,score_without_Semiconductors,11640,0.0126844665,0.0000000000
+t2_etf,qwen_peer_joint,rho,all,score_without_Semiconductors,11640,-0.0242717829,-0.0019641581
+t2_etf,qwen_peer_lag,rho,all,score_without_Semiconductors,11640,-0.0223071866,0.0000000000
+t2_etf,direct_industry_joint,rho,jump,score_without_Semiconductors,552,0.2341003487,0.1771276874
+t2_etf,direct_industry_lag,rho,jump,score_without_Semiconductors,552,0.0570737547,0.0000000000
+t2_etf,qwen_peer_joint,rho,jump,score_without_Semiconductors,552,0.2849959942,0.0822279202
+t2_etf,qwen_peer_lag,rho,jump,score_without_Semiconductors,552,0.2029349432,0.0000000000
+t2_etf,direct_industry_joint,rho,ordinary,score_without_Semiconductors,8856,-0.0194107993,-0.0325892072
+t2_etf,direct_industry_lag,rho,ordinary,score_without_Semiconductors,8856,0.0131741146,0.0000000000
+t2_etf,qwen_peer_joint,rho,ordinary,score_without_Semiconductors,8856,-0.0595865270,-0.0099627188
+t2_etf,qwen_peer_lag,rho,ordinary,score_without_Semiconductors,8856,-0.0496188648,0.0000000000
+t2_etf,direct_industry_joint,z,all,refit_without_Semiconductors,11640,0.0789393012,0.0182910693
+t2_etf,direct_industry_lag,z,all,refit_without_Semiconductors,11640,0.0606593271,0.0000000000
+t2_etf,qwen_peer_joint,z,all,refit_without_Semiconductors,11640,0.0145422956,0.0190036317
+t2_etf,qwen_peer_lag,z,all,refit_without_Semiconductors,11640,-0.0044621841,0.0000000000
+t2_etf,direct_industry_joint,z,jump,refit_without_Semiconductors,552,0.2455240862,0.1049292377
+t2_etf,direct_industry_lag,z,jump,refit_without_Semiconductors,552,0.1407425286,0.0000000000
+t2_etf,qwen_peer_joint,z,jump,refit_without_Semiconductors,552,-0.0699172647,-0.0211211313
+t2_etf,qwen_peer_lag,z,jump,refit_without_Semiconductors,552,-0.0487858293,0.0000000000
+t2_etf,direct_industry_joint,z,ordinary,refit_without_Semiconductors,8856,0.0702072857,0.0070403207
+t2_etf,direct_industry_lag,z,ordinary,refit_without_Semiconductors,8856,0.0631714125,0.0000000000
+t2_etf,qwen_peer_joint,z,ordinary,refit_without_Semiconductors,8856,0.0350909218,0.0323434276
+t2_etf,qwen_peer_lag,z,ordinary,refit_without_Semiconductors,8856,0.0027483831,0.0000000000
+t2_etf,direct_industry_joint,rho,all,refit_without_Semiconductors,11640,-0.0180071420,-0.0238279563
+t2_etf,direct_industry_lag,rho,all,refit_without_Semiconductors,11640,0.0058194276,0.0000000000
+t2_etf,qwen_peer_joint,rho,all,refit_without_Semiconductors,11640,-0.0280029892,0.0039412424
+t2_etf,qwen_peer_lag,rho,all,refit_without_Semiconductors,11640,-0.0319454907,0.0000000000
+t2_etf,direct_industry_joint,rho,jump,refit_without_Semiconductors,552,0.1477642355,0.1528006727
+t2_etf,direct_industry_lag,rho,jump,refit_without_Semiconductors,552,-0.0050441447,0.0000000000
+t2_etf,qwen_peer_joint,rho,jump,refit_without_Semiconductors,552,-0.1220145615,-0.0831778675
+t2_etf,qwen_peer_lag,rho,jump,refit_without_Semiconductors,552,-0.0388044174,0.0000000000
+t2_etf,direct_industry_joint,rho,ordinary,refit_without_Semiconductors,8856,-0.0386542338,-0.0474258356
+t2_etf,direct_industry_lag,rho,ordinary,refit_without_Semiconductors,8856,0.0087674437,0.0000000000
+t2_etf,qwen_peer_joint,rho,ordinary,refit_without_Semiconductors,8856,-0.0294314775,0.0128927816
+t2_etf,qwen_peer_lag,rho,ordinary,refit_without_Semiconductors,8856,-0.0423297165,0.0000000000
+t2_loo,direct_industry_joint,z,all,all,14550,0.0396505945,0.0076422792
+t2_loo,direct_industry_lag,z,all,all,14550,0.0320107617,0.0000000000
+t2_loo,qwen_peer_joint,z,all,all,14550,-0.1098607523,-0.0507247951
+t2_loo,qwen_peer_lag,z,all,all,14550,-0.0591059758,0.0000000000
+t2_loo,direct_industry_joint,z,jump,all,690,0.0631252077,0.0423204195
+t2_loo,direct_industry_lag,z,jump,all,690,0.0208135966,0.0000000000
+t2_loo,qwen_peer_joint,z,jump,all,690,-0.1618035397,-0.1398391324
+t2_loo,qwen_peer_lag,z,jump,all,690,-0.0219337354,0.0000000000
+t2_loo,direct_industry_joint,z,ordinary,all,11156,0.0462319228,0.0031090451
+t2_loo,direct_industry_lag,z,ordinary,all,11156,0.0431242185,0.0000000000
+t2_loo,qwen_peer_joint,z,ordinary,all,11156,-0.1306158197,-0.0477760770
+t2_loo,qwen_peer_lag,z,ordinary,all,11156,-0.0828001840,0.0000000000
+t2_loo,direct_industry_joint,rho,all,all,14550,0.0124104246,-0.0033180900
+t2_loo,direct_industry_lag,rho,all,all,14550,0.0157279927,0.0000000000
+t2_loo,qwen_peer_joint,rho,all,all,14550,-0.1014039756,-0.0377098286
+t2_loo,qwen_peer_lag,rho,all,all,14550,-0.0636701371,0.0000000000
+t2_loo,direct_industry_joint,rho,jump,all,690,0.1648501313,0.1442910369
+t2_loo,direct_industry_lag,rho,jump,all,690,0.0205888022,0.0000000000
+t2_loo,qwen_peer_joint,rho,jump,all,690,-0.2032537202,-0.1515063516
+t2_loo,qwen_peer_lag,rho,jump,all,690,-0.0516690866,0.0000000000
+t2_loo,direct_industry_joint,rho,ordinary,all,11156,0.0034007054,-0.0170095171
+t2_loo,direct_industry_lag,rho,ordinary,all,11156,0.0204067515,0.0000000000
+t2_loo,qwen_peer_joint,rho,ordinary,all,11156,-0.1255429054,-0.0401902560
+t2_loo,qwen_peer_lag,rho,ordinary,all,11156,-0.0853183597,0.0000000000
+t2_loo,direct_industry_joint,z,all,score_without_Energy,11640,0.0529425474,0.0159431236
+t2_loo,direct_industry_lag,z,all,score_without_Energy,11640,0.0370053236,0.0000000000
+t2_loo,qwen_peer_joint,z,all,score_without_Energy,11640,-0.1303580306,-0.0587240280
+t2_loo,qwen_peer_lag,z,all,score_without_Energy,11640,-0.0715919609,0.0000000000
+t2_loo,direct_industry_joint,z,jump,score_without_Energy,552,0.0179176100,0.0584716607
+t2_loo,direct_industry_lag,z,jump,score_without_Energy,552,-0.0405777772,0.0000000000
+t2_loo,qwen_peer_joint,z,jump,score_without_Energy,552,-0.2596971771,-0.2102868272
+t2_loo,qwen_peer_lag,z,jump,score_without_Energy,552,-0.0493066645,0.0000000000
+t2_loo,direct_industry_joint,z,ordinary,score_without_Energy,9007,0.0729677526,0.0119481208
+t2_loo,direct_industry_lag,z,ordinary,score_without_Energy,9007,0.0610269234,0.0000000000
+t2_loo,qwen_peer_joint,z,ordinary,score_without_Energy,9007,-0.1389680072,-0.0449886791
+t2_loo,qwen_peer_lag,z,ordinary,score_without_Energy,9007,-0.0939370671,0.0000000000
+t2_loo,direct_industry_joint,rho,all,score_without_Energy,11640,0.0192876251,-0.0002219510
+t2_loo,direct_industry_lag,rho,all,score_without_Energy,11640,0.0195095328,0.0000000000
+t2_loo,qwen_peer_joint,rho,all,score_without_Energy,11640,-0.1085219406,-0.0394410645
+t2_loo,qwen_peer_lag,rho,all,score_without_Energy,11640,-0.0690536406,0.0000000000
+t2_loo,direct_industry_joint,rho,jump,score_without_Energy,552,0.1444419435,0.1649911189
+t2_loo,direct_industry_lag,rho,jump,score_without_Energy,552,-0.0205831357,0.0000000000
+t2_loo,qwen_peer_joint,rho,jump,score_without_Energy,552,-0.2791401737,-0.1962304020
+t2_loo,qwen_peer_lag,rho,jump,score_without_Energy,552,-0.0827473962,0.0000000000
+t2_loo,direct_industry_joint,rho,ordinary,score_without_Energy,9007,0.0143112669,-0.0147272397
+t2_loo,direct_industry_lag,rho,ordinary,score_without_Energy,9007,0.0290342306,0.0000000000
+t2_loo,qwen_peer_joint,rho,ordinary,score_without_Energy,9007,-0.1271234503,-0.0379135810
+t2_loo,qwen_peer_lag,rho,ordinary,score_without_Energy,9007,-0.0891760595,0.0000000000
+t2_loo,direct_industry_joint,z,all,refit_without_Energy,11640,0.0498586824,0.0131555431
+t2_loo,direct_industry_lag,z,all,refit_without_Energy,11640,0.0367079685,0.0000000000
+t2_loo,qwen_peer_joint,z,all,refit_without_Energy,11640,-0.1432854295,-0.0609192413
+t2_loo,qwen_peer_lag,z,all,refit_without_Energy,11640,-0.0823160418,0.0000000000
+t2_loo,direct_industry_joint,z,jump,refit_without_Energy,552,0.0148557194,0.0596689443
+t2_loo,direct_industry_lag,z,jump,refit_without_Energy,552,-0.0448399805,0.0000000000
+t2_loo,qwen_peer_joint,z,jump,refit_without_Energy,552,-0.2017428418,-0.1932574845
+t2_loo,qwen_peer_lag,z,jump,refit_without_Energy,552,-0.0084689903,0.0000000000
+t2_loo,direct_industry_joint,z,ordinary,refit_without_Energy,9007,0.0690984311,0.0077004414
+t2_loo,direct_industry_lag,z,ordinary,refit_without_Energy,9007,0.0614027179,0.0000000000
+t2_loo,qwen_peer_joint,z,ordinary,refit_without_Energy,9007,-0.1685516910,-0.0513795383
+t2_loo,qwen_peer_lag,z,ordinary,refit_without_Energy,9007,-0.1171119810,0.0000000000
+t2_loo,direct_industry_joint,rho,all,refit_without_Energy,11640,0.0141419754,-0.0040169596
+t2_loo,direct_industry_lag,rho,all,refit_without_Energy,11640,0.0181582057,0.0000000000
+t2_loo,qwen_peer_joint,rho,all,refit_without_Energy,11640,-0.1223770604,-0.0432132292
+t2_loo,qwen_peer_lag,rho,all,refit_without_Energy,11640,-0.0791296368,0.0000000000
+t2_loo,direct_industry_joint,rho,jump,refit_without_Energy,552,0.1396022485,0.1579045872
+t2_loo,direct_industry_lag,rho,jump,refit_without_Energy,552,-0.0183312846,0.0000000000
+t2_loo,qwen_peer_joint,rho,jump,refit_without_Energy,552,-0.1402613221,-0.1569063509
+t2_loo,qwen_peer_lag,rho,jump,refit_without_Energy,552,0.0166189526,0.0000000000
+t2_loo,direct_industry_joint,rho,ordinary,refit_without_Energy,9007,0.0075503169,-0.0194059326
+t2_loo,direct_industry_lag,rho,ordinary,refit_without_Energy,9007,0.0269510194,0.0000000000
+t2_loo,qwen_peer_joint,rho,ordinary,refit_without_Energy,9007,-0.1585956298,-0.0466220936
+t2_loo,qwen_peer_lag,rho,ordinary,refit_without_Energy,9007,-0.1119213561,0.0000000000
+t2_loo,direct_industry_joint,z,all,score_without_Financials,11640,0.0164051943,0.0005294572
+t2_loo,direct_industry_lag,z,all,score_without_Financials,11640,0.0158758212,0.0000000000
+t2_loo,qwen_peer_joint,z,all,score_without_Financials,11640,-0.1530541705,-0.0677021638
+t2_loo,qwen_peer_lag,z,all,score_without_Financials,11640,-0.0852942606,0.0000000000
+t2_loo,direct_industry_joint,z,jump,score_without_Financials,552,0.0586028177,0.0737011891
+t2_loo,direct_industry_lag,z,jump,score_without_Financials,552,-0.0151095073,0.0000000000
+t2_loo,qwen_peer_joint,z,jump,score_without_Financials,552,-0.2680731297,-0.1936359206
+t2_loo,qwen_peer_lag,z,jump,score_without_Financials,552,-0.0742933504,0.0000000000
+t2_loo,direct_industry_joint,z,ordinary,score_without_Financials,8748,0.0130524937,-0.0139506303
+t2_loo,direct_industry_lag,z,ordinary,score_without_Financials,8748,0.0269993575,0.0000000000
+t2_loo,qwen_peer_joint,z,ordinary,score_without_Financials,8748,-0.1775232068,-0.0634967129
+t2_loo,qwen_peer_lag,z,ordinary,score_without_Financials,8748,-0.1139541368,0.0000000000
+t2_loo,direct_industry_joint,rho,all,score_without_Financials,11640,0.0096255690,-0.0044873520
+t2_loo,direct_industry_lag,rho,all,score_without_Financials,11640,0.0141122877,0.0000000000
+t2_loo,qwen_peer_joint,rho,all,score_without_Financials,11640,-0.1143994834,-0.0428662165
+t2_loo,qwen_peer_lag,rho,all,score_without_Financials,11640,-0.0715026164,0.0000000000
+t2_loo,direct_industry_joint,rho,jump,score_without_Financials,552,0.1578134535,0.1578048624
+t2_loo,direct_industry_lag,rho,jump,score_without_Financials,552,0.0000086047,0.0000000000
+t2_loo,qwen_peer_joint,rho,jump,score_without_Financials,552,-0.2483758556,-0.1790846679
+t2_loo,qwen_peer_lag,rho,jump,score_without_Financials,552,-0.0691673196,0.0000000000
+t2_loo,direct_industry_joint,rho,ordinary,score_without_Financials,8748,-0.0002154424,-0.0202140287
+t2_loo,direct_industry_lag,rho,ordinary,score_without_Financials,8748,0.0199945446,0.0000000000
+t2_loo,qwen_peer_joint,rho,ordinary,score_without_Financials,8748,-0.1402857324,-0.0450046888
+t2_loo,qwen_peer_lag,rho,ordinary,score_without_Financials,8748,-0.0952381820,0.0000000000
+t2_loo,direct_industry_joint,z,all,refit_without_Financials,11640,0.0005318659,-0.0086053643
+t2_loo,direct_industry_lag,z,all,refit_without_Financials,11640,0.0091364440,0.0000000000
+t2_loo,qwen_peer_joint,z,all,refit_without_Financials,11640,-0.1259425611,-0.0602131994
+t2_loo,qwen_peer_lag,z,all,refit_without_Financials,11640,-0.0656898077,0.0000000000
+t2_loo,direct_industry_joint,z,jump,refit_without_Financials,552,0.0271603536,0.0486973894
+t2_loo,direct_industry_lag,z,jump,refit_without_Financials,552,-0.0215475289,0.0000000000
+t2_loo,qwen_peer_joint,z,jump,refit_without_Financials,552,-0.2674543142,-0.1940015132
+t2_loo,qwen_peer_lag,z,jump,refit_without_Financials,552,-0.0733105774,0.0000000000
+t2_loo,direct_industry_joint,z,ordinary,refit_without_Financials,8748,-0.0046302473,-0.0227434384
+t2_loo,direct_industry_lag,z,ordinary,refit_without_Financials,8748,0.0181090725,0.0000000000
+t2_loo,qwen_peer_joint,z,ordinary,refit_without_Financials,8748,-0.1367013537,-0.0521144227
+t2_loo,qwen_peer_lag,z,ordinary,refit_without_Financials,8748,-0.0845428720,0.0000000000
+t2_loo,direct_industry_joint,rho,all,refit_without_Financials,11640,0.0046071686,-0.0074110512
+t2_loo,direct_industry_lag,rho,all,refit_without_Financials,11640,0.0120173292,0.0000000000
+t2_loo,qwen_peer_joint,rho,all,refit_without_Financials,11640,-0.0905694041,-0.0354369435
+t2_loo,qwen_peer_lag,rho,all,refit_without_Financials,11640,-0.0551129304,0.0000000000
+t2_loo,direct_industry_joint,rho,jump,refit_without_Financials,552,0.1171903464,0.1104223340
+t2_loo,direct_industry_lag,rho,jump,refit_without_Financials,552,0.0067754941,0.0000000000
+t2_loo,qwen_peer_joint,rho,jump,refit_without_Financials,552,-0.2178399812,-0.1593333227
+t2_loo,qwen_peer_lag,rho,jump,refit_without_Financials,552,-0.0584135863,0.0000000000
+t2_loo,direct_industry_joint,rho,ordinary,refit_without_Financials,8748,-0.0037597762,-0.0201953213
+t2_loo,direct_industry_lag,rho,ordinary,refit_without_Financials,8748,0.0164322266,0.0000000000
+t2_loo,qwen_peer_joint,rho,ordinary,refit_without_Financials,8748,-0.1092021580,-0.0362156187
+t2_loo,qwen_peer_lag,rho,ordinary,refit_without_Financials,8748,-0.0729601163,0.0000000000
+t2_loo,direct_industry_joint,z,all,score_without_Health Care,11640,0.0399512716,0.0068472676
+t2_loo,direct_industry_lag,z,all,score_without_Health Care,11640,0.0331062708,0.0000000000
+t2_loo,qwen_peer_joint,z,all,score_without_Health Care,11640,-0.1440460568,-0.0633468630
+t2_loo,qwen_peer_lag,z,all,score_without_Health Care,11640,-0.0806481058,0.0000000000
+t2_loo,direct_industry_joint,z,jump,score_without_Health Care,552,0.1060254798,0.0340556507
+t2_loo,direct_industry_lag,z,jump,score_without_Health Care,552,0.0719943473,0.0000000000
+t2_loo,qwen_peer_joint,z,jump,score_without_Health Care,552,-0.1961069832,-0.1454444798
+t2_loo,qwen_peer_lag,z,jump,score_without_Health Care,552,-0.0505889246,0.0000000000
+t2_loo,direct_industry_joint,z,ordinary,score_without_Health Care,9004,0.0371668827,0.0031473902
+t2_loo,direct_industry_lag,z,ordinary,score_without_Health Care,9004,0.0340205633,0.0000000000
+t2_loo,qwen_peer_joint,z,ordinary,score_without_Health Care,9004,-0.1718109591,-0.0635266337
+t2_loo,qwen_peer_lag,z,ordinary,score_without_Health Care,9004,-0.1082155796,0.0000000000
+t2_loo,direct_industry_joint,rho,all,score_without_Health Care,11640,-0.0069653353,-0.0109921037
+t2_loo,direct_industry_lag,rho,all,score_without_Health Care,11640,0.0040263258,0.0000000000
+t2_loo,qwen_peer_joint,rho,all,score_without_Health Care,11640,-0.1367338290,-0.0473685812
+t2_loo,qwen_peer_lag,rho,all,score_without_Health Care,11640,-0.0893229368,0.0000000000
+t2_loo,direct_industry_joint,rho,jump,score_without_Health Care,552,0.3413816925,0.1742679989
+t2_loo,direct_industry_lag,rho,jump,score_without_Health Care,552,0.1674054277,0.0000000000
+t2_loo,qwen_peer_joint,rho,jump,score_without_Health Care,552,-0.2987570769,-0.1746438549
+t2_loo,qwen_peer_lag,rho,jump,score_without_Health Care,552,-0.1238968437,0.0000000000
+t2_loo,direct_industry_joint,rho,ordinary,score_without_Health Care,9004,-0.0380865031,-0.0297650497
+t2_loo,direct_industry_lag,rho,ordinary,score_without_Health Care,9004,-0.0083189772,0.0000000000
+t2_loo,qwen_peer_joint,rho,ordinary,score_without_Health Care,9004,-0.1654592879,-0.0513851553
+t2_loo,qwen_peer_lag,rho,ordinary,score_without_Health Care,9004,-0.1140155455,0.0000000000
+t2_loo,direct_industry_joint,z,all,refit_without_Health Care,11640,0.0326457064,0.0030822276
+t2_loo,direct_industry_lag,z,all,refit_without_Health Care,11640,0.0295643900,0.0000000000
+t2_loo,qwen_peer_joint,z,all,refit_without_Health Care,11640,-0.1344209961,-0.0596754124
+t2_loo,qwen_peer_lag,z,all,refit_without_Health Care,11640,-0.0747010055,0.0000000000
+t2_loo,direct_industry_joint,z,jump,refit_without_Health Care,552,0.1491392131,0.0448786068
+t2_loo,direct_industry_lag,z,jump,refit_without_Health Care,552,0.1043074180,0.0000000000
+t2_loo,qwen_peer_joint,z,jump,refit_without_Health Care,552,-0.2050099834,-0.1641467219
+t2_loo,qwen_peer_lag,z,jump,refit_without_Health Care,552,-0.0407962957,0.0000000000
+t2_loo,direct_industry_joint,z,ordinary,refit_without_Health Care,9004,0.0176788882,-0.0045774817
+t2_loo,direct_industry_lag,z,ordinary,refit_without_Health Care,9004,0.0222553512,0.0000000000
+t2_loo,qwen_peer_joint,z,ordinary,refit_without_Health Care,9004,-0.1558619846,-0.0543402557
+t2_loo,qwen_peer_lag,z,ordinary,refit_without_Health Care,9004,-0.1014665916,0.0000000000
+t2_loo,direct_industry_joint,rho,all,refit_without_Health Care,11640,-0.0152985352,-0.0126238939
+t2_loo,direct_industry_lag,rho,all,refit_without_Health Care,11640,-0.0026743037,0.0000000000
+t2_loo,qwen_peer_joint,rho,all,refit_without_Health Care,11640,-0.1453810240,-0.0455224080
+t2_loo,qwen_peer_lag,rho,all,refit_without_Health Care,11640,-0.0998131786,0.0000000000
+t2_loo,direct_industry_joint,rho,jump,refit_without_Health Care,552,0.3878843242,0.1770934093
+t2_loo,direct_industry_lag,rho,jump,refit_without_Health Care,552,0.2111648739,0.0000000000
+t2_loo,qwen_peer_joint,rho,jump,refit_without_Health Care,552,-0.2571895582,-0.1531391422
+t2_loo,qwen_peer_lag,rho,jump,refit_without_Health Care,552,-0.1038913177,0.0000000000
+t2_loo,direct_industry_joint,rho,ordinary,refit_without_Health Care,9004,-0.0535522117,-0.0322610200
+t2_loo,direct_industry_lag,rho,ordinary,refit_without_Health Care,9004,-0.0212843252,0.0000000000
+t2_loo,qwen_peer_joint,rho,ordinary,refit_without_Health Care,9004,-0.1809515705,-0.0506059313
+t2_loo,qwen_peer_lag,rho,ordinary,refit_without_Health Care,9004,-0.1302797099,0.0000000000
+t2_loo,direct_industry_joint,z,all,score_without_Industrials,11640,0.0335763365,0.0095210505
+t2_loo,direct_industry_lag,z,all,score_without_Industrials,11640,0.0240575765,0.0000000000
+t2_loo,qwen_peer_joint,z,all,score_without_Industrials,11640,-0.1253911442,-0.0595817313
+t2_loo,qwen_peer_lag,z,all,score_without_Industrials,11640,-0.0657702259,0.0000000000
+t2_loo,direct_industry_joint,z,jump,score_without_Industrials,552,-0.1032879573,-0.0213533254
+t2_loo,direct_industry_lag,z,jump,score_without_Industrials,552,-0.0819171399,0.0000000000
+t2_loo,qwen_peer_joint,z,jump,score_without_Industrials,552,-0.2582843174,-0.2001745117
+t2_loo,qwen_peer_lag,z,jump,score_without_Industrials,552,-0.0579937171,0.0000000000
+t2_loo,direct_industry_joint,z,ordinary,score_without_Industrials,9009,0.0662250829,0.0174149715
+t2_loo,direct_industry_lag,z,ordinary,score_without_Industrials,9009,0.0488186131,0.0000000000
+t2_loo,qwen_peer_joint,z,ordinary,score_without_Industrials,9009,-0.1359449540,-0.0511962960
+t2_loo,qwen_peer_lag,z,ordinary,score_without_Industrials,9009,-0.0847052920,0.0000000000
+t2_loo,direct_industry_joint,rho,all,score_without_Industrials,11640,0.0389382344,0.0156657279
+t2_loo,direct_industry_lag,rho,all,score_without_Industrials,11640,0.0232761529,0.0000000000
+t2_loo,qwen_peer_joint,rho,all,score_without_Industrials,11640,-0.1152208645,-0.0448872668
+t2_loo,qwen_peer_lag,rho,all,score_without_Industrials,11640,-0.0703020410,0.0000000000
+t2_loo,direct_industry_joint,rho,jump,score_without_Industrials,552,-0.1454818989,0.0653481618
+t2_loo,direct_industry_lag,rho,jump,score_without_Industrials,552,-0.2109679243,0.0000000000
+t2_loo,qwen_peer_joint,rho,jump,score_without_Industrials,552,-0.5074595820,-0.3359689492
+t2_loo,qwen_peer_lag,rho,jump,score_without_Industrials,552,-0.1709164067,0.0000000000
+t2_loo,direct_industry_joint,rho,ordinary,score_without_Industrials,9009,0.0647986323,0.0167661327
+t2_loo,direct_industry_lag,rho,ordinary,score_without_Industrials,9009,0.0480405542,0.0000000000
+t2_loo,qwen_peer_joint,rho,ordinary,score_without_Industrials,9009,-0.1213550945,-0.0368696145
+t2_loo,qwen_peer_lag,rho,ordinary,score_without_Industrials,9009,-0.0844543420,0.0000000000
+t2_loo,direct_industry_joint,z,all,refit_without_Industrials,11640,0.0279668118,0.0108152658
+t2_loo,direct_industry_lag,z,all,refit_without_Industrials,11640,0.0171534011,0.0000000000
+t2_loo,qwen_peer_joint,z,all,refit_without_Industrials,11640,-0.0956412284,-0.0468186111
+t2_loo,qwen_peer_lag,z,all,refit_without_Industrials,11640,-0.0487997699,0.0000000000
+t2_loo,direct_industry_joint,z,jump,refit_without_Industrials,552,-0.1630440824,-0.0484950387
+t2_loo,direct_industry_lag,z,jump,refit_without_Industrials,552,-0.1144935201,0.0000000000
+t2_loo,qwen_peer_joint,z,jump,refit_without_Industrials,552,-0.1748147602,-0.1493249299
+t2_loo,qwen_peer_lag,z,jump,refit_without_Industrials,552,-0.0254518244,0.0000000000
+t2_loo,direct_industry_joint,z,ordinary,refit_without_Industrials,9009,0.0684791895,0.0239822968
+t2_loo,direct_industry_lag,z,ordinary,refit_without_Industrials,9009,0.0445075667,0.0000000000
+t2_loo,qwen_peer_joint,z,ordinary,refit_without_Industrials,9009,-0.1075284922,-0.0416121197
+t2_loo,qwen_peer_lag,z,ordinary,refit_without_Industrials,9009,-0.0658889547,0.0000000000
+t2_loo,direct_industry_joint,rho,all,refit_without_Industrials,11640,0.0394777344,0.0200857726
+t2_loo,direct_industry_lag,rho,all,refit_without_Industrials,11640,0.0193958576,0.0000000000
+t2_loo,qwen_peer_joint,rho,all,refit_without_Industrials,11640,-0.0603512594,-0.0308041333
+t2_loo,qwen_peer_lag,rho,all,refit_without_Industrials,11640,-0.0295380271,0.0000000000
+t2_loo,direct_industry_joint,rho,jump,refit_without_Industrials,552,-0.1430989538,0.0870100574
+t2_loo,direct_industry_lag,rho,jump,refit_without_Industrials,552,-0.2303094035,0.0000000000
+t2_loo,qwen_peer_joint,rho,jump,refit_without_Industrials,552,-0.5781251358,-0.3232938143
+t2_loo,qwen_peer_lag,rho,jump,refit_without_Industrials,552,-0.2540101226,0.0000000000
+t2_loo,direct_industry_joint,rho,ordinary,refit_without_Industrials,9009,0.0653663398,0.0212530582
+t2_loo,direct_industry_lag,rho,ordinary,refit_without_Industrials,9009,0.0441226590,0.0000000000
+t2_loo,qwen_peer_joint,rho,ordinary,refit_without_Industrials,9009,-0.0401259475,-0.0183107564
+t2_loo,qwen_peer_lag,rho,ordinary,refit_without_Industrials,9009,-0.0218111973,0.0000000000
+t2_loo,direct_industry_joint,z,all,score_without_Semiconductors,11640,0.0569331146,0.0049697360
+t2_loo,direct_industry_lag,z,all,score_without_Semiconductors,11640,0.0519659612,0.0000000000
+t2_loo,qwen_peer_joint,z,all,score_without_Semiconductors,11640,0.0162133688,0.0009969539
+t2_loo,qwen_peer_lag,z,all,score_without_Semiconductors,11640,0.0152165665,0.0000000000
+t2_loo,direct_industry_joint,z,jump,score_without_Semiconductors,552,0.2384641430,0.0640453449
+t2_loo,direct_industry_lag,z,jump,score_without_Semiconductors,552,0.1745305769,0.0000000000
+t2_loo,qwen_peer_joint,z,jump,score_without_Semiconductors,552,0.2034152992,0.0668072736
+t2_loo,qwen_peer_lag,z,jump,score_without_Semiconductors,552,0.1366993508,0.0000000000
+t2_loo,direct_industry_joint,z,ordinary,score_without_Semiconductors,8856,0.0383545443,-0.0052318869
+t2_loo,direct_industry_lag,z,ordinary,score_without_Semiconductors,8856,0.0435841509,0.0000000000
+t2_loo,qwen_peer_joint,z,ordinary,score_without_Semiconductors,8856,-0.0160218763,-0.0117638324
+t2_loo,qwen_peer_lag,z,ordinary,score_without_Semiconductors,8856,-0.0042575431,0.0000000000
+t2_loo,direct_industry_joint,rho,all,score_without_Semiconductors,11640,0.0023981462,-0.0160770687
+t2_loo,direct_industry_lag,rho,all,score_without_Semiconductors,11640,0.0184722451,0.0000000000
+t2_loo,qwen_peer_joint,rho,all,score_without_Semiconductors,11640,-0.0229989663,-0.0110703044
+t2_loo,qwen_peer_lag,rho,all,score_without_Semiconductors,11640,-0.0119273416,0.0000000000
+t2_loo,direct_industry_joint,rho,jump,score_without_Semiconductors,552,0.2784846381,0.1376874635
+t2_loo,direct_industry_lag,rho,jump,score_without_Semiconductors,552,0.1409913020,0.0000000000
+t2_loo,qwen_peer_joint,rho,jump,score_without_Semiconductors,552,0.3014116358,0.1182495349
+t2_loo,qwen_peer_lag,rho,jump,score_without_Semiconductors,552,0.1833789456,0.0000000000
+t2_loo,direct_industry_joint,rho,ordinary,score_without_Semiconductors,8856,-0.0225372755,-0.0363988657
+t2_loo,direct_industry_lag,rho,ordinary,score_without_Semiconductors,8856,0.0138565466,0.0000000000
+t2_loo,qwen_peer_joint,rho,ordinary,score_without_Semiconductors,8856,-0.0618643972,-0.0272402569
+t2_loo,qwen_peer_lag,rho,ordinary,score_without_Semiconductors,8856,-0.0346147112,0.0000000000
+t2_loo,direct_industry_joint,z,all,refit_without_Semiconductors,11640,0.0566005391,0.0002055648
+t2_loo,direct_industry_lag,z,all,refit_without_Semiconductors,11640,0.0563950903,0.0000000000
+t2_loo,qwen_peer_joint,z,all,refit_without_Semiconductors,11640,-0.0022573723,-0.0018898014
+t2_loo,qwen_peer_lag,z,all,refit_without_Semiconductors,11640,-0.0003675640,0.0000000000
+t2_loo,direct_industry_joint,z,jump,refit_without_Semiconductors,552,0.2642168518,0.0656958963
+t2_loo,direct_industry_lag,z,jump,refit_without_Semiconductors,552,0.1986514614,0.0000000000
+t2_loo,qwen_peer_joint,z,jump,refit_without_Semiconductors,552,-0.0804314856,-0.0198737858
+t2_loo,qwen_peer_lag,z,jump,refit_without_Semiconductors,552,-0.0605456671,0.0000000000
+t2_loo,direct_industry_joint,z,ordinary,refit_without_Semiconductors,8856,0.0327327430,-0.0127335412
+t2_loo,direct_industry_lag,z,ordinary,refit_without_Semiconductors,8856,0.0454604954,0.0000000000
+t2_loo,qwen_peer_joint,z,ordinary,refit_without_Semiconductors,8856,0.0125924909,0.0011072382
+t2_loo,qwen_peer_lag,z,ordinary,refit_without_Semiconductors,8856,0.0114853799,0.0000000000
+t2_loo,direct_industry_joint,rho,all,refit_without_Semiconductors,11640,-0.0180980048,-0.0300586265
+t2_loo,direct_industry_lag,rho,all,refit_without_Semiconductors,11640,0.0119570276,0.0000000000
+t2_loo,qwen_peer_joint,rho,all,refit_without_Semiconductors,11640,-0.0155238233,-0.0056955498
+t2_loo,qwen_peer_lag,rho,all,refit_without_Semiconductors,11640,-0.0098277138,0.0000000000
+t2_loo,direct_industry_joint,rho,jump,refit_without_Semiconductors,552,0.2500212376,0.1334667287
+t2_loo,direct_industry_lag,rho,jump,refit_without_Semiconductors,552,0.1167102783,0.0000000000
+t2_loo,qwen_peer_joint,rho,jump,refit_without_Semiconductors,552,-0.0927782694,-0.0710377483
+t2_loo,qwen_peer_lag,rho,jump,refit_without_Semiconductors,552,-0.0217250881,0.0000000000
+t2_loo,direct_industry_joint,rho,ordinary,refit_without_Semiconductors,8856,-0.0498823062,-0.0564751184
+t2_loo,direct_industry_lag,rho,ordinary,refit_without_Semiconductors,8856,0.0065890910,0.0000000000
+t2_loo,qwen_peer_joint,rho,ordinary,refit_without_Semiconductors,8856,-0.0140495555,-0.0016931612
+t2_loo,qwen_peer_lag,rho,ordinary,refit_without_Semiconductors,8856,-0.0123561851,0.0000000000

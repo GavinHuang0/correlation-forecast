@@ -35,7 +35,9 @@ The [5E comparison](news/extractors/README.md) measures event, scope and
 company classification on later stories. The [5F study](news/providers/README.md)
 checks additional news and issuer disclosures on the same forecast mornings.
 The [5G forecast study](news/forecast/README.md) tests 31 news designs on all
-four targets. Keep v1 while investigating whether news timing and breadth add value.
+four targets. The [5H.1–5H.3 study](news/relative/README.md) compares unusual
+news activity, event breadth and the value of current versus delayed reports.
+Keep v1 on all four targets and defer price interactions and regime adjustments.
 
 **Use regular-session history in the next direct forecasts. Keep the post-earnings terms. Test recency weighting on ETFs with a short list of fixed alternatives.** The component and broad market-condition models gave no consistent incremental benefit.
 

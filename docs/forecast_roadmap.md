@@ -1,6 +1,6 @@
 # Correlation forecast research roadmap
 
-The [research summary](forecast_progress.md) covers the earnings calendar, calibration, training history, overnight shocks, macro releases, quantitative selection and the news studies through 5G. The next question is whether unusual news activity across independent companies tells us anything beyond yesterday's news and overnight price movements.
+The [research summary](forecast_progress.md) covers the earnings calendar, calibration, training history, overnight shocks, macro releases, quantitative selection and news studies through 5H.3. Keep all four v1 forecasts. The next priority is to establish when new information first reached the archive.
 
 ## Reference for all tests
 
@@ -17,17 +17,20 @@ Keep the [four v1 forecasts](../experiments/forecast_transfer/selection/frozen/v
 | [5E](../experiments/forecast_transfer/news/extractors/README.md) | Complete | Use Qwen3 4B for event type and compare a fixed average with the 0.6B encoder for scope, factual status and company relevance. Keep uncertain repeat, preview and surprise labels out of the main test. |
 | [5F](../experiments/forecast_transfer/news/providers/README.md) | Complete | Test non-earnings 8-K evidence on the full grid. Fiscal.ai improves short-period name coverage, with significant timing concerns. Defer a paid backfill. |
 | [5G](../experiments/forecast_transfer/news/forecast/README.md) | Complete | Keep v1 on all four targets. Current news failed to beat v1 or delayed news reliably. The largest five-session losses came from differences in industry corrections. |
-| 5H | Proposed | Test relative intensity and breadth first. Continue to news and price interactions only with a credible candidate. |
+| [5H.1](../experiments/forecast_transfer/news/relative/README.md) | Complete | Measuring coverage relative to the prior 63 sessions improved on level features. Both direct and hybrid relative designs still lost to v1 on every target. |
+| [5H.2](../experiments/forecast_transfer/news/relative/BREADTH.md) | Complete | Shared, isolated and industry-wide exposure provided no reliable improvement. Combining breadth with unusual activity hurt both five-session targets. |
+| [5H.3](../experiments/forecast_transfer/news/relative/README.md) | Complete | Adding today's full inputs to yesterday's increased Fisher-z error in all four direct and all four hybrid comparisons. |
+| 5H.4 | Defer | News and overnight prices. Reopen if a current signal beats v1, its own lag and assignment controls on fresh data. |
+| 5H.5 | Defer | Market-regime adjustments. Only five five-session jump episodes occurred after warm-up. The current hybrid won two on ETF and none on LOO. |
 
-## Proposed 5H experiments
+## Next research decisions
 
-1. **5H.1 — Separate unusual coverage from typical coverage.** For each issuer and industry, compare log counts with their previous 63 sessions, with no current-day values in the reference window. Count distinct affected issuers and industries after collapsing repeated stories. Separate the market-wide average, industry deviations and the issuer's deviation from its other five peers. Fit them individually against v1. Record contributions on ordinary and jump days. Start with deterministic mentions and compare the cached 0.6B and 4B probabilities on the same articles.
-2. **5H.2 — Test whether the information is timely.** For those same features compare the current morning, the previous morning and both together. Require current information to improve on the delayed version. Repeat with dates drawn from the past, rotated issuers and the earlier cutoff screens. The [5G episode analysis](../experiments/forecast_transfer/news/forecast/episode_summary.csv) shows why the delay is important. A gain confined to jump dates known only afterward cannot trigger a live adjustment.
-3. **5H.3 — Conditional on evidence from 5H.1–2, test price interactions.** Compare the same model with overnight price features alone, with news alone and with a few fixed interactions. Test broad participation alongside the pre-08:45 SPY move and issuer-specific activity alongside the stock's overnight move relative to its peers. Control separately for industry price dispersion. Keep outside-earnings evaluation and both forecast horizons. Avoid learning a separate crisis model from eight five-session jump episodes.
+1. **Establish when new information arrived.** Prioritize independently dated first disclosures. Record first receipt, the original text and each revision alongside publication time. Keep company attribution, provider tags and repeat stories separate. Avoid a paid backfill or further extractor tuning until this can be checked.
+2. **Validate one narrow hypothesis on fresh data.** Freeze the previous morning's direct measure of unusual industry coverage relative to the other four industries. Compare it with v1, rotated industries and the version that adds today's coverage. On the current archive, the lag alone reduced five-session Fisher-z error by 0.034% for ETF and 0.032% for LOO. The primary intervals crossed zero and a rotation beat the correct assignment. Treat this as a diagnostic only. Keep the sealed 2027 evaluation separate.
+3. **Reassess 5H.4 only after independent evidence.** Require a current signal that improves both error scales across periods, survives omission of a major shock and adds value over delayed and misassigned inputs. Then compare prices alone, news alone and a short list of interactions with pre-08:45 SPY moves or peer-relative overnight returns. Keep industry price dispersion as a separate control.
+4. **Reassess 5H.5 separately.** Require repeatable gains across independent market shocks and a trigger observable before 09:00. Check ordinary-day cost and performance after leaving out each major episode. Realized jumps are available only afterward.
 
-**Stopping rule.** Advance a candidate for a target only if it reduces overall Fisher-z MSE versus both v1 and the relevant simpler control, shows compatible raw-correlation results, and remains useful across periods including an exclusion of spring from fitting and scoring. Report paired uncertainty and episode concentration. If these tests fail, pause broad news modeling. Prioritize dated first disclosures, logged receipt times and revision histories before more LLM fitting, a decay search, paid history or learned novelty, preview and surprise features.
-
-The [5G plan](../experiments/forecast_transfer/news/forecast/PLAN.md) and [methods](../experiments/forecast_transfer/news/forecast/METHOD.md) document the historical design. The 5E classifiers use January–March 2026 articles labeled later. Treat the full comparison and even the post-March results as development evidence. Freeze choices before independent evaluation.
+[5H plan](../experiments/forecast_transfer/news/relative/PLAN.md) · [Methods](../experiments/forecast_transfer/news/relative/METHOD.md) · [Results and decision](../experiments/forecast_transfer/news/relative/README.md)
 
 ## Decision criteria
 

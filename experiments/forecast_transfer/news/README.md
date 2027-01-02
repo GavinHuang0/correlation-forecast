@@ -1,6 +1,6 @@
 # 5A–5B. What the news archive can tell us
 
-**Latest forecast result.** The [5G comparison](forecast/README.md) found no dependable improvement over the four frozen quantitative forecasts. The [5H proposal](../../../docs/forecast_roadmap.md) focuses on unusual reporting activity, event breadth and the value of current versus delayed news.
+**Latest forecast result.** The [5G comparison](forecast/README.md) and [5H.1–5H.3 coverage and timing study](relative/README.md) found no dependable improvement over the four frozen quantitative forecasts. Adding the current morning's full inputs to the previous morning's increased Fisher-z error on all four targets. The [roadmap](../../../docs/forecast_roadmap.md) defers price interactions and regime adjustments.
 
 **Follow-up studies** [5C company and market routing](routing/README.md) and [5D chronological reference](reference/README.md) test attribution, novelty, surprise and conflict using the same archive.
 
