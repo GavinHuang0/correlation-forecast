@@ -1,0 +1,24 @@
+{
+  "files": {
+    "data/external/earnings_calendar/events.csv": "2ca4ecd562b41e577041701103e877f083d32543d447d6f7d680eb950fc2fd81",
+    "data/external/news5_filings/ziplime/manifest.json": "662e0938dc93647662bd297f2ba4fbdcc1f44ac9f7c8d5b79409902d609e8f8d",
+    "data/prices/alpaca/calendar/2016-01-01_2026-06-30.json": "941056352b9ef21db689ea91787e6903f2ebb65017301ddfa1f518c6887c42e0",
+    "experiments/forecast_transfer/news/providers/filings/candidates.csv": "f016b49690537df435768c8ecc6fe97eceec7bd2c0c75273f333b89d4c20fe5b",
+    "experiments/forecast_transfer/news/timing/disclosures/amendments.csv": "af973f4dc9e2e86473ff4020d64f554f248bd199d8d586cef7f995f026c1b4c0",
+    "experiments/forecast_transfer/news/timing/disclosures/clocks.csv": "00104891861f6c16965a811eacd8af55fbdaae3f7ba352a427ebc09f4b992501",
+    "experiments/forecast_transfer/news/timing/disclosures/companies.csv": "3ba5428affbac9385f06019c1bd9a7e600ce9d4f2571dfb8f58c061b0b85312c",
+    "experiments/forecast_transfer/news/timing/disclosures/nonresults.csv": "8c4c3de2da78d6866cd2fbe41439595f81e3666b4fd5551e58872de12e8c1681",
+    "outputs/forecast_transfer/news/timing/disclosures/matched.parquet": "1df6198328686851a5f218e42899e585aec980fd47135860dfeb4c57477ce70f",
+    "scripts/news5i_disclosures.py": "8638ef34614f57ffd9a8b2a5b9f26d505ca6bb292ffc3457acdbadf61fbe183e"
+  },
+  "summary": {
+    "accessions": 782,
+    "amendment_pairs": 7,
+    "distinct_ingests": 1,
+    "first_seen": 0,
+    "held_over": 13,
+    "ingest_after_sample": 782,
+    "primary_stocks": 14,
+    "raw_hashes": 0
+  }
+}

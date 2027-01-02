@@ -1,0 +1,17 @@
+{
+  "files": {
+    "experiments/forecast_transfer/news/timing/PRICE_PLAN.md": "d98ff95d4e30c3d71224f0797da4fec66208df6d3a8410233d447ccbdb704069",
+    "experiments/forecast_transfer/news/timing/evaluation.json": "1e6270760d2ca094d714e1aa885d9126b0fc03c7d01510005fa1a33410d24e63",
+    "experiments/forecast_transfer/news/timing/price_coverage.csv": "8d7d220ac447de22050ff62958cd13e082933aea16ed4025fc3a7af4c42ba6d3",
+    "experiments/forecast_transfer/news/timing/price_scores.csv": "253eb52fcaab6ad7b58ff1ad59a6a71ffd622330ce03d11d59f51d5f9646f6a1",
+    "experiments/forecast_transfer/news/timing/price_segments.csv": "f5efd84a0e504d3a45b7397eab9857b58c621a3fd8ba7c902a84755e99b0e1d4",
+    "experiments/forecast_transfer/shocks/features/audit.json": "d49aa466a5845305ce2bdcd823057b7d4076840b2fb4b2f5a5bff03f1f649955",
+    "outputs/forecast_transfer/news/timing/designs.json": "33e16ae7c3e6680d871f1b0b6ce926b02e3184d84b5498d822a383a9a7f8d82b",
+    "outputs/forecast_transfer/news/timing/predictions.parquet": "16811ab07d3447d2d78087f5fc1e780c3e4a3968c019f735b76e32a37763fa07",
+    "outputs/forecast_transfer/news/timing/prices.parquet": "251fdfaf7621efb18f72a99dd97705843c042adc0a3cdee84dc2e3ca42d2c9b4",
+    "outputs/forecast_transfer/news/timing/timing.parquet": "a7579fb574bc9d2c269b27de009029f9ccc4834262838a813664d6acaec711eb",
+    "outputs/forecast_transfer/shocks/features/market.parquet": "35168307accc921894ca66cd3c0c9d30fc49e26dd897dc4b194c34c7809b90bc",
+    "outputs/forecast_transfer/shocks/features/stocks.parquet": "b394142000c9e629f460a65dd50646c1c2921bc6cbdec5fce1e5a64efd0a5dd3",
+    "scripts/news5i_prices.py": "e3acd6abee75d96bf1f9979720d5c74480b4cf01ee5de3e1a24ce4fc6c40dbe3"
+  }
+}

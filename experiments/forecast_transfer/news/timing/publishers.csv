@@ -1,0 +1,5 @@
+host,retrieved,pub_known,mod_known,conflicting,within_minute,pub_past_cutoff,mod_past_cutoff,sample
+www.benzinga.com,0,0,0,0,0,0,0,16
+www.fool.com,16,16,16,0,16,0,1,16
+www.globenewswire.com,0,0,0,0,0,0,0,16
+www.investing.com,13,13,13,0,13,0,0,16

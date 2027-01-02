@@ -1,0 +1,27 @@
+# Independent feed snapshots and collector clocks
+
+**Free historical examples exist. They provide little support for repairing the 5H sample.** Three dated snapshots of [MeridianAlgo FinDB](https://github.com/MeridianAlgo/FinDB) contained 23,739 distinct URLs and four observable changes in stored text. Across the overlapping 4,408 selected Massive excerpts, none matched by normalized URL. Matching by normalized title returned 28, including 24 with a third-party insertion timestamp before the forecast cutoff. A title match can represent a syndicated copy or repeated template. It cannot verify the version that Massive distributed.
+
+## What we retrieved
+
+We downloaded three historical databases from commits on [March 31](https://github.com/MeridianAlgo/FinDB/tree/5566b76472532bb85b2665ff16fe821f2b319640), [April 21](https://github.com/MeridianAlgo/FinDB/tree/488187e2d505ee1acfcbc033ff52493760966855) and [June 30, 2026](https://github.com/MeridianAlgo/FinDB/tree/830d6957f3efce93794ebbacc0248288549e119e). Their latest database insertions were two, two and four seconds before the respective commit clocks. The [collector](https://github.com/MeridianAlgo/FinDB/blob/830d6957f3efce93794ebbacc0248288549e119e/scraper.py#L388-L405) substitutes its current time when a publication timestamp is unavailable. The [database schema](https://github.com/MeridianAlgo/FinDB/blob/830d6957f3efce93794ebbacc0248288549e119e/models.py#L19-L20) generates a separate insertion time using [SQLite's UTC clock](https://www.sqlite.org/lang_datefunc.html). We interpreted the naive publication field as UTC only to check for coincident timestamps.
+
+* **Collection.** The 23,739 URLs were recorded in 330 distinct insertion seconds. For 18,540 URLs the reported publication and insertion times differ by less than one second. This is consistent with the time fallback. No latency estimate can be based on those differences. The insertion clock approximates collection by this particular third party. The commit clock indicates the sampled archive version. Neither measures when the user's provider delivered the article. Only 757 URLs had a sampled commit before the same morning's cutoff as their insertion. Sampling three commits skips intervening versions.
+* **Text.** 20,158 URLs included more than 100 characters of content. Some content consists of summaries or aggregated snippets. The capture does not attest to the publisher's first version. We hashed each stored title, summary and body together. Among 7,333 repeat URL observations across snapshots, four had a new hash and a later insertion time. Three were BBC business explainers and one a Guardian rail article. The interval bounds a change in what was stored. A new extraction alone can change the hash. We cannot infer the actual edit time or how many revisions occurred. A stable hash may simply reflect an unchanged stored record.
+* **Coverage.** Retaining the earliest sampled row per exact URL, we assigned insertions to the next strictly later 09:00 New York cutoff using the frozen 501-date calendar. Data occur on 94 of the 101 mornings from February 4 through June 30, 2026. All 30 stocks appear somewhere in the 1,386 matching headlines. The 5C visible-name rule applied to headlines identified 650 distinct stock-days. A mentioned company can be incidental. Missing collection days are unknown. Even the full 101 dates cannot supply the 64 dates of input history plus 63 completed dates required to start fitting the 5H correction.
+* **Cross-check.** We applied the same 5H exclusion and duplicate decisions, then matched against the earliest independent insertion and sampled commit for each normalized URL or title. Only one of the 28 normalized title matches was present in one of the three sampled commits by the relevant cutoff. We did not assign any third-party version to the Massive archive.
+
+## Other sources checked
+
+[Alpaca's historical API](https://docs.alpaca.markets/us/reference/news-3) identifies creation and update timestamps. The [existing 5F pilot](../../providers/alpaca/README.md) found no earlier history than April 2026 on the account and identical clocks on 3,100 eligible stories. The [stream](https://docs.alpaca.markets/us/v1.1/docs/streaming-real-time-news) could support a new client-side log. [NewsDiffs](https://www.newsdiffs.org/) lists five general-interest publishers. [NewsEdits](https://openreview.net/pdf?id=EpXKbPSsYqL) ends in 2021. Neither offers a source-wide revision log for our financial feed. The [Yahoo Finance research corpus](https://huggingface.co/datasets/denisalpino/YahooFinanceNews/commits/main) showed bulk uploads with a long gap between March 2025 and December 2026. We found no complete client receipt history in these checks.
+
+## Reproduction
+
+[Audit script](../../../../../scripts/news5i_vendors.py) · [Tests](../../../../../tests/test_news5i_vendors.py) · [Hashes](audit.json) · [Snapshots](versions.csv) · [Sources](sources.csv) · [Mornings](mornings.csv) · [Stocks](coverage.csv) · [Overlap](overlap.csv)
+
+Run from the repository root with the frozen forecast grid and the 5H source caches. The optional fetch flag only obtains missing pinned public databases and verifies their digests. All downloaded databases stay in the ignored local output directory. No forecast outcomes are used.
+
+~~~powershell
+.\.venv-training\Scripts\python.exe -m scripts.news5i_vendors --fetch
+.\.venv-training\Scripts\python.exe -m unittest tests.test_news5i_vendors
+~~~

@@ -1,0 +1,9 @@
+target,minutes,active_exposed,valid_price,dates
+t1_etf,30,166,162,129
+t1_etf,60,166,161,128
+t1_loo,30,166,162,129
+t1_loo,60,166,161,128
+t2_etf,30,139,135,109
+t2_etf,60,139,134,108
+t2_loo,30,139,135,109
+t2_loo,60,139,134,108

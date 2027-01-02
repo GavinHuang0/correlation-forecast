@@ -1,6 +1,6 @@
 # 5A–5B. What the news archive can tell us
 
-**Latest forecast result.** The [5G comparison](forecast/README.md) and [5H.1–5H.3 coverage and timing study](relative/README.md) found no dependable improvement over the four frozen quantitative forecasts. Adding the current morning's full inputs to the previous morning's increased Fisher-z error on all four targets. The [roadmap](../../../docs/forecast_roadmap.md) defers price interactions and regime adjustments.
+**Latest forecast result.** The [historical timing audit and 5H.4–5H.5](timing/README.md) recover some early versions and show small gains from timing industry coverage. No candidate warrants a change to v1. See the [5G comparison](forecast/README.md), [5H.1–5H.3 study](relative/README.md) and [roadmap](../../../docs/forecast_roadmap.md).
 
 **Follow-up studies** [5C company and market routing](routing/README.md) and [5D chronological reference](reference/README.md) test attribution, novelty, surprise and conflict using the same archive.
 

@@ -1,0 +1,65 @@
+sample,host,half,last_hour,status,feed_utc,cutoff_utc,page_utc,modified_utc,pub_known,mod_known,conflicting,within_minute,pub_past_cutoff,mod_past_cutoff,gap_seconds
+00049748b73d,www.fool.com,2026H1,False,200,2026-02-16 14:10:00+00:00,2026-02-17 14:00:00+00:00,2026-02-16 14:10:00+00:00,2026-02-16 14:10:04+00:00,True,True,False,True,False,False,0.0000000000
+000ab0220182,www.globenewswire.com,2025H1,False,403,2025-01-20 10:53:00+00:00,2025-01-21 14:00:00+00:00,,,False,False,False,False,False,False,
+000ab3042700,www.fool.com,2024H2,False,200,2024-08-29 00:13:01+00:00,2024-08-29 13:00:00+00:00,2024-08-29 00:13:01+00:00,2024-08-29 00:13:01+00:00,True,True,False,True,False,False,0.0000000000
+001694607ef6,www.fool.com,2025H2,True,200,2025-10-22 12:04:00+00:00,2025-10-22 13:00:00+00:00,2025-10-22 12:04:00+00:00,2025-10-22 12:04:03+00:00,True,True,False,True,False,False,0.0000000000
+00231569a1f8,www.fool.com,2025H1,False,200,2025-03-07 12:45:00+00:00,2025-03-07 14:00:00+00:00,2025-03-07 12:45:00+00:00,2025-03-07 12:45:04+00:00,True,True,False,True,False,False,0.0000000000
+002e4aba6a3b,www.benzinga.com,2026H1,False,403,2026-01-22 17:51:48+00:00,2026-01-23 14:00:00+00:00,,,False,False,False,False,False,False,
+00339ff7ef51,www.fool.com,2026H1,False,200,2026-02-18 21:05:35+00:00,2026-02-19 14:00:00+00:00,2026-02-18 21:05:35+00:00,2026-02-18 21:05:35+00:00,True,True,False,True,False,False,0.0000000000
+003a02832318,www.benzinga.com,2026H1,False,403,2026-05-06 13:09:38+00:00,2026-05-07 13:00:00+00:00,,,False,False,False,False,False,False,
+003b227cd0e8,www.fool.com,2025H1,False,200,2025-05-04 14:05:00+00:00,2025-05-05 13:00:00+00:00,2025-05-04 14:05:00+00:00,2025-05-04 14:05:03+00:00,True,True,False,True,False,False,0.0000000000
+003f0ee842ff,www.fool.com,2024H2,False,200,2024-07-05 15:48:53+00:00,2024-07-08 13:00:00+00:00,2024-07-05 15:48:53+00:00,2024-07-05 15:48:53+00:00,True,True,False,True,False,False,0.0000000000
+0042a053a4c0,www.fool.com,2025H2,False,200,2025-09-10 00:24:00+00:00,2025-09-10 13:00:00+00:00,2025-09-10 00:24:00+00:00,2025-09-10 00:24:02+00:00,True,True,False,True,False,False,0.0000000000
+0043d16cb055,www.globenewswire.com,2025H2,False,403,2025-10-13 11:00:00+00:00,2025-10-13 13:00:00+00:00,,,False,False,False,False,False,False,
+004a35dae3fe,www.fool.com,2025H2,False,200,2025-11-24 00:09:18+00:00,2025-11-24 14:00:00+00:00,2025-11-24 00:09:18+00:00,2025-11-24 00:09:18+00:00,True,True,False,True,False,False,0.0000000000
+004ce7116d70,www.benzinga.com,2024H2,False,403,2024-11-05 11:38:20+00:00,2024-11-05 14:00:00+00:00,,,False,False,False,False,False,False,
+004d35431e0e,www.investing.com,2025H2,False,200,2025-08-29 09:23:00+00:00,2025-08-29 13:00:00+00:00,2025-08-29 09:23:19+00:00,2025-08-29 09:23:19+00:00,True,True,False,True,False,False,19.0000000000
+0050791358b3,www.globenewswire.com,2024H2,False,403,2024-11-25 11:00:00+00:00,2024-11-25 14:00:00+00:00,,,False,False,False,False,False,False,
+00599347d08c,www.globenewswire.com,2025H2,False,403,2025-10-09 13:00:00+00:00,2025-10-10 13:00:00+00:00,,,False,False,False,False,False,False,
+005d1e53426b,www.benzinga.com,2025H2,False,403,2025-09-19 20:15:00+00:00,2025-09-22 13:00:00+00:00,,,False,False,False,False,False,False,
+007050fd63b4,www.benzinga.com,2024H2,False,403,2024-12-10 21:30:00+00:00,2024-12-11 14:00:00+00:00,,,False,False,False,False,False,False,
+0072d4393311,www.globenewswire.com,2026H1,False,403,2026-02-09 06:15:00+00:00,2026-02-09 14:00:00+00:00,,,False,False,False,False,False,False,
+007c3aff328c,www.benzinga.com,2026H1,True,403,2026-02-02 13:29:35+00:00,2026-02-02 14:00:00+00:00,,,False,False,False,False,False,False,
+00819f19a602,www.globenewswire.com,2025H1,False,403,2025-05-07 17:00:00+00:00,2025-05-08 13:00:00+00:00,,,False,False,False,False,False,False,
+00820b2cde56,www.investing.com,2025H2,False,200,2025-12-16 12:30:00+00:00,2025-12-16 14:00:00+00:00,2025-12-16 12:30:37+00:00,2025-12-16 12:30:37+00:00,True,True,False,True,False,False,37.0000000000
+0085a6db7938,www.benzinga.com,2025H2,False,403,2025-10-09 18:26:14+00:00,2025-10-10 13:00:00+00:00,,,False,False,False,False,False,False,
+00a57e04d1d4,www.globenewswire.com,2026H1,False,403,2026-02-02 19:30:00+00:00,2026-02-03 14:00:00+00:00,,,False,False,False,False,False,False,
+00caabe9de59,www.globenewswire.com,2024H2,True,403,2024-08-22 12:44:00+00:00,2024-08-22 13:00:00+00:00,,,False,False,False,False,False,False,
+00e42b0fdc68,www.investing.com,2024H2,False,403,2024-07-12 11:02:11+00:00,2024-07-12 13:00:00+00:00,,,False,False,False,False,False,False,
+00efc2096f6a,www.investing.com,2025H1,True,200,2025-05-08 12:48:00+00:00,2025-05-08 13:00:00+00:00,2025-05-08 12:48:38+00:00,2025-05-08 12:48:38+00:00,True,True,False,True,False,False,38.0000000000
+0112db39d38f,www.benzinga.com,2026H1,True,403,2026-01-13 13:58:48+00:00,2026-01-13 14:00:00+00:00,,,False,False,False,False,False,False,
+01234abc5df2,www.investing.com,2026H1,False,200,2026-06-30 06:41:00+00:00,2026-06-30 13:00:00+00:00,2026-06-30 06:41:56+00:00,2026-06-30 06:41:56+00:00,True,True,False,True,False,False,56.0000000000
+013c452b8e9b,www.fool.com,2025H1,True,200,2025-03-24 12:45:00+00:00,2025-03-24 13:00:00+00:00,2025-03-24 12:45:00+00:00,2025-03-24 12:45:03+00:00,True,True,False,True,False,False,0.0000000000
+0144480e06e8,www.fool.com,2024H2,True,200,2024-07-10 12:15:00+00:00,2024-07-10 13:00:00+00:00,2024-07-10 12:15:00+00:00,2024-07-10 12:15:04+00:00,True,True,False,True,False,False,0.0000000000
+0154d6c06c88,www.fool.com,2024H2,True,200,2024-12-24 13:45:00+00:00,2024-12-24 14:00:00+00:00,2024-12-24 13:45:00+00:00,2024-12-24 13:45:06+00:00,True,True,False,True,False,False,0.0000000000
+0160748fd8f5,www.investing.com,2026H1,False,200,2026-06-08 17:42:00+00:00,2026-06-09 13:00:00+00:00,2026-06-08 17:42:27+00:00,2026-06-08 17:42:27+00:00,True,True,False,True,False,False,27.0000000000
+01ceac660dc0,www.benzinga.com,2025H1,False,403,2025-05-08 17:00:28+00:00,2025-05-09 13:00:00+00:00,,,False,False,False,False,False,False,
+01fe4800f51e,www.fool.com,2026H1,True,200,2026-02-24 13:30:00+00:00,2026-02-24 14:00:00+00:00,2026-02-24 13:30:00+00:00,2026-02-24 13:30:05+00:00,True,True,False,True,False,False,0.0000000000
+020aa7231e59,www.globenewswire.com,2024H2,False,403,2024-08-12 21:00:00+00:00,2024-08-13 13:00:00+00:00,,,False,False,False,False,False,False,
+0219fde6b2e4,www.investing.com,2024H2,False,200,2024-11-05 20:20:00+00:00,2024-11-06 14:00:00+00:00,2024-11-05 20:20:41+00:00,2024-11-05 20:20:41+00:00,True,True,False,True,False,False,41.0000000000
+022326b1beff,www.investing.com,2025H2,True,200,2025-11-03 13:48:00+00:00,2025-11-03 14:00:00+00:00,2025-11-03 13:48:16+00:00,2025-11-03 13:48:16+00:00,True,True,False,True,False,False,16.0000000000
+0306461f24bf,www.benzinga.com,2025H1,False,403,2025-02-23 15:45:17+00:00,2025-02-24 14:00:00+00:00,,,False,False,False,False,False,False,
+03617ec8d290,www.fool.com,2026H1,True,200,2026-01-20 13:10:00+00:00,2026-01-20 14:00:00+00:00,2026-01-20 13:10:00+00:00,2026-01-20 18:49:18+00:00,True,True,False,True,False,True,0.0000000000
+036e555de72a,www.investing.com,2025H1,False,200,2025-02-11 12:18:00+00:00,2025-02-11 14:00:00+00:00,2025-02-11 12:18:52+00:00,2025-02-11 12:18:52+00:00,True,True,False,True,False,False,52.0000000000
+04084e03ff2d,www.globenewswire.com,2025H2,True,403,2025-10-22 12:00:00+00:00,2025-10-22 13:00:00+00:00,,,False,False,False,False,False,False,
+043116b92d2f,www.investing.com,2025H1,False,200,2025-05-27 14:07:00+00:00,2025-05-28 13:00:00+00:00,2025-05-27 14:07:22+00:00,2025-05-27 14:07:22+00:00,True,True,False,True,False,False,22.0000000000
+0446d5e8d1ce,www.benzinga.com,2025H1,True,403,2025-01-16 13:04:57+00:00,2025-01-16 14:00:00+00:00,,,False,False,False,False,False,False,
+045ca847f989,www.globenewswire.com,2026H1,True,403,2026-06-17 12:00:00+00:00,2026-06-17 13:00:00+00:00,,,False,False,False,False,False,False,
+04c22b59bc86,www.investing.com,2025H2,True,200,2025-07-23 12:31:00+00:00,2025-07-23 13:00:00+00:00,2025-07-23 12:31:32+00:00,2025-07-23 12:31:32+00:00,True,True,False,True,False,False,32.0000000000
+050a9baf988d,www.benzinga.com,2024H2,True,403,2024-10-10 12:47:41+00:00,2024-10-10 13:00:00+00:00,,,False,False,False,False,False,False,
+051ff2df6de2,www.fool.com,2025H1,True,200,2025-01-30 13:30:00+00:00,2025-01-30 14:00:00+00:00,2025-01-30 13:30:00+00:00,2025-01-30 13:30:03+00:00,True,True,False,True,False,False,0.0000000000
+0523ce1132f6,www.fool.com,2025H2,True,200,2025-10-22 12:30:00+00:00,2025-10-22 13:00:00+00:00,2025-10-22 12:30:00+00:00,2025-10-22 12:30:09+00:00,True,True,False,True,False,False,0.0000000000
+053cbfb098c4,www.investing.com,2024H2,True,403,2024-07-23 12:10:50+00:00,2024-07-23 13:00:00+00:00,,,False,False,False,False,False,False,
+05f36229c904,www.globenewswire.com,2026H1,True,403,2026-01-28 13:00:00+00:00,2026-01-28 14:00:00+00:00,,,False,False,False,False,False,False,
+063c55b4e098,www.benzinga.com,2025H2,True,403,2025-12-31 13:59:37+00:00,2025-12-31 14:00:00+00:00,,,False,False,False,False,False,False,
+0685018c810b,www.globenewswire.com,2025H2,True,403,2025-08-27 12:00:00+00:00,2025-08-27 13:00:00+00:00,,,False,False,False,False,False,False,
+076cf228fbc0,www.benzinga.com,2025H2,True,403,2025-09-10 12:26:36+00:00,2025-09-10 13:00:00+00:00,,,False,False,False,False,False,False,
+09e34b9f39bc,www.benzinga.com,2024H2,True,403,2024-09-25 12:04:01+00:00,2024-09-25 13:00:00+00:00,,,False,False,False,False,False,False,
+0ed498353ed1,www.globenewswire.com,2024H2,True,403,2024-08-27 12:49:00+00:00,2024-08-27 13:00:00+00:00,,,False,False,False,False,False,False,
+118b54d9179b,www.benzinga.com,2025H1,True,403,2025-02-13 13:49:56+00:00,2025-02-13 14:00:00+00:00,,,False,False,False,False,False,False,
+132b22ae8d70,www.investing.com,2024H2,True,403,2024-07-12 12:48:06+00:00,2024-07-12 13:00:00+00:00,,,False,False,False,False,False,False,
+18aee8ab0a7f,www.investing.com,2026H1,True,200,2026-05-08 12:36:00+00:00,2026-05-08 13:00:00+00:00,2026-05-08 12:36:10+00:00,2026-05-08 12:36:10+00:00,True,True,False,True,False,False,10.0000000000
+1908a0ccb702,www.globenewswire.com,2025H1,True,403,2025-01-16 13:00:00+00:00,2025-01-16 14:00:00+00:00,,,False,False,False,False,False,False,
+19af06f506ea,www.globenewswire.com,2025H1,True,403,2025-03-20 12:00:00+00:00,2025-03-20 13:00:00+00:00,,,False,False,False,False,False,False,
+1c2deabc22cf,www.investing.com,2026H1,True,200,2026-05-05 12:42:00+00:00,2026-05-05 13:00:00+00:00,2026-05-05 12:42:21+00:00,2026-05-05 12:42:21+00:00,True,True,False,True,False,False,21.0000000000
+28c686fc6fb6,www.investing.com,2025H1,True,200,2025-04-15 12:22:00+00:00,2025-04-15 13:00:00+00:00,2025-04-15 12:22:19+00:00,2025-04-15 12:22:19+00:00,True,True,False,True,False,False,19.0000000000

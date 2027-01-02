@@ -1,0 +1,29 @@
+{
+  "excerpts": 17530,
+  "manifest_page_keys": [
+    "gzip_sha256",
+    "has_next_page",
+    "json_sha256",
+    "page_number",
+    "path",
+    "request_cursor_sha256",
+    "request_id",
+    "result_count",
+    "ticker"
+  ],
+  "query_copies": 25080,
+  "record_keys": [
+    "amp_url",
+    "article_url",
+    "author",
+    "description",
+    "id",
+    "image_url",
+    "insights",
+    "keywords",
+    "published_utc",
+    "publisher",
+    "tickers",
+    "title"
+  ]
+}

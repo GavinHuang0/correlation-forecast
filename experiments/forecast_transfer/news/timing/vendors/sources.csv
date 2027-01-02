@@ -1,0 +1,8 @@
+source,urls,insertion_seconds,dates,same_second,within_second,bodies_over_100_chars,named_titles
+bbc_business,782,108,44,758,782,781,2
+cnbc,4019,258,94,3881,3989,4019,173
+google_finance,7191,112,39,7102,7191,7191,670
+guardian_business,3470,268,94,3360,3431,3470,12
+marketwatch,1522,229,92,1510,1512,1305,72
+seeking_alpha,1642,244,94,1635,1635,1077,74
+yahoo_finance,5113,219,92,0,0,2315,383

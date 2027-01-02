@@ -1,0 +1,41 @@
+{
+  "files": {
+    "config/news_deterministic_v2_static_rules.json": "3f507da8ebbee8c2237962ea24c6bb62c66050b0e11d1f0c3cc6a988adcccd66",
+    "config/news_target_universe_30.json": "18075f33e372e47cd4cddfc33936435797bff682bc55ad5ee927f50704b286c8",
+    "data/features/news_deterministic/massive_v1/normalized_articles.csv.gz": "9d20803816f8cf63fe02b0b4d6e95ce3f3df735f3ef71a930904e80c6928d220",
+    "experiments/forecast_transfer/news/timing/vendors/coverage.csv": "754cec6c998a786895ea1f0a803234c25a44908167cd550674b6e7ff4cd06f53",
+    "experiments/forecast_transfer/news/timing/vendors/mornings.csv": "5e6d0289448949d7bc3e29424226678c4b49c2f790ebc05ed64a97f823342223",
+    "experiments/forecast_transfer/news/timing/vendors/overlap.csv": "e2ef41906f1bd3401739826e0be65b40206f4f08b6ba51ee2da4a31dc37f39c9",
+    "experiments/forecast_transfer/news/timing/vendors/sources.csv": "2dee61f78380bb456326ae83e9d8ae5b10e380688854fa5d52cecc3536691888",
+    "experiments/forecast_transfer/news/timing/vendors/versions.csv": "e91e37bd96621ad7a75b188f6e571f548025d432b737719cd9e8cff190d64982",
+    "experiments/forecast_transfer/selection/frozen/v1/manifest.json": "9b1d6475e75b66e629bf0da9146b44af83db4e7bc5a00ed1c9a15ce3bf200a7c",
+    "outputs/forecast_transfer/news/forecast/exclude.parquet": "b7175e68d0129651ce5f4170c3c310904807887dba4c9be53a6b6932783ad1ed",
+    "outputs/forecast_transfer/news/forecast/filters/duplicate_decisions.parquet": "26b297474bba083d3730247013cc438c97b9a08e22f525340778e56f7d85a9b5",
+    "outputs/forecast_transfer/news/routing/articles.parquet": "13cf9664b3aadf058af6c86d9eabb02bee113682b709114f053f698ec67fbe03",
+    "outputs/forecast_transfer/news/timing/vendors/488187e2d505ee1acfcbc033ff52493760966855.db": "f55b88156c2596957685af3b64db22712de2c9d657ac0578d8be9ffef5dd8952",
+    "outputs/forecast_transfer/news/timing/vendors/5566b76472532bb85b2665ff16fe821f2b319640.db": "218a417dcb06aafddc8d3a17907892784d2ea804e8d61fa7098c7adefef48450",
+    "outputs/forecast_transfer/news/timing/vendors/830d6957f3efce93794ebbacc0248288549e119e.db": "d6235121bff823def67b21c92ed9f6824552e0f7422f4ab9655a887bae6e2307",
+    "outputs/forecast_transfer/selection/frozen/v1/t1_etf.csv": "ac5e5cc844909fcd30ba173d490e986ea29572d5f45c7583502ea11865c5471f",
+    "scripts/news5i_vendors.py": "88b54a771813a26fff728155e5199aa55837bbafd3afcc91102a701627398cb7"
+  },
+  "insertion_seconds": 330,
+  "pins": {
+    "488187e2d505ee1acfcbc033ff52493760966855": [
+      "2026-04-21T11:03:54Z",
+      "f55b88156c2596957685af3b64db22712de2c9d657ac0578d8be9ffef5dd8952"
+    ],
+    "5566b76472532bb85b2665ff16fe821f2b319640": [
+      "2026-03-31T10:51:32Z",
+      "218a417dcb06aafddc8d3a17907892784d2ea804e8d61fa7098c7adefef48450"
+    ],
+    "830d6957f3efce93794ebbacc0248288549e119e": [
+      "2026-06-30T12:07:48Z",
+      "d6235121bff823def67b21c92ed9f6824552e0f7422f4ab9655a887bae6e2307"
+    ]
+  },
+  "sessions_with_names": 94,
+  "sessions_with_rows": 94,
+  "unique_urls": 23739,
+  "urls_on_insertion_morning_commits": 757,
+  "utc_days_with_rows": 135
+}

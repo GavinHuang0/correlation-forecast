@@ -1,0 +1,6 @@
+source,reports,stocks,minute_known,known_before_cutoff,sec_before_cutoff,sec_plus30_before,sec_earlier_minute,sec_same_minute,sec_later_minute,sec_30min_from_start,median_seconds_from_start
+all,240,30,239,239,232,230,31,13,195,28,200.0000000000
+issuer,16,2,16,16,16,16,2,0,14,0,118.5000000000
+syndicated,174,24,174,174,167,165,24,8,142,28,271.0000000000
+uncertain,1,1,0,0,0,0,0,0,0,0,
+wire,49,12,49,49,49,49,5,5,39,0,105.0000000000

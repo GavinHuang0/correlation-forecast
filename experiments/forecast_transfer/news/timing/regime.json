@@ -1,0 +1,18 @@
+{
+  "files": {
+    "experiments/forecast_transfer/news/timing/REGIME_PLAN.md": "0fe948ccafc391cf5fabde35afadbe5a23d88b621cd83b2a0fd3e085919a1d59",
+    "experiments/forecast_transfer/news/timing/alerts.csv": "426f72aa27f55527b88bd1255994b7be640bd6ede10758121a6cd8f945166efe",
+    "experiments/forecast_transfer/news/timing/evaluation.json": "1e6270760d2ca094d714e1aa885d9126b0fc03c7d01510005fa1a33410d24e63",
+    "experiments/forecast_transfer/news/timing/regime_jumps.csv": "203d2317c9cc85613ad8a3a4534188fcb7fb83368e871d8e46c71fc90c61ee52",
+    "experiments/forecast_transfer/news/timing/regime_scores.csv": "656799e77a0e83686820c4859ce997288e6a04f6ebee239de288eb2538390747",
+    "experiments/forecast_transfer/news/timing/regime_segments.csv": "0440e72869abdf4623f6606d80d8b34d791031eeb76979b4d01f0ce4c3c7d2f0",
+    "experiments/forecast_transfer/shocks/detection/models.json": "bcf0266f7b773d573a2afa5f379d35690d2e35b3e962b923db0f4fadbb9609ba",
+    "outputs/forecast_transfer/news/timing/regimes.parquet": "00b84ac6ece9ffb906c55f2f21695eafe6e8aa8ffea12006111ed0a32e8b5607",
+    "outputs/forecast_transfer/shocks/detection/full1.parquet": "df16672f4b73c60e6e2475e84e17513e13fc02859fc179b44fecc97f16d02f4f",
+    "outputs/forecast_transfer/shocks/detection/full5.parquet": "5fb7841f60c279549aed9752d51f8ee85515e927374e11e816d1c51b5b6df72f",
+    "outputs/forecast_transfer/shocks/detection/h1.parquet": "07a00b8fc6632cc5734dbaf2ceac6459c95815125a38ce5d7890580309b5ad44",
+    "outputs/forecast_transfer/shocks/detection/h5.parquet": "c71aceeef6171e7be21c6d552f2bc35ae1e096bb0d3fdc5549db8bad5ae66255",
+    "scripts/news5i_regimes.py": "929f9eb448aed69f31f0efe09857962515b280c8f7dae096f96e073c61e779a8",
+    "scripts/shock_detect.py": "bc35b853e45f9fa17aa6c1dbf7bcc6d4859c4d67134888c271a8787ab33aa6fc"
+  }
+}

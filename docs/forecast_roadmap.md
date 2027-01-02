@@ -1,6 +1,6 @@
 # Correlation forecast research roadmap
 
-The [research summary](forecast_progress.md) covers the earnings calendar, calibration, training history, overnight shocks, macro releases, quantitative selection and news studies through 5H.3. Keep all four v1 forecasts. The next priority is to establish when new information first reached the archive.
+The [research summary](forecast_progress.md) covers quantitative selection and the news experiments through 5H.5 and the historical timing audit. Keep all four v1 forecasts. The next priority is an independently timestamped news archive.
 
 ## Reference for all tests
 
@@ -20,17 +20,17 @@ Keep the [four v1 forecasts](../experiments/forecast_transfer/selection/frozen/v
 | [5H.1](../experiments/forecast_transfer/news/relative/README.md) | Complete | Measuring coverage relative to the prior 63 sessions improved on level features. Both direct and hybrid relative designs still lost to v1 on every target. |
 | [5H.2](../experiments/forecast_transfer/news/relative/BREADTH.md) | Complete | Shared, isolated and industry-wide exposure provided no reliable improvement. Combining breadth with unusual activity hurt both five-session targets. |
 | [5H.3](../experiments/forecast_transfer/news/relative/README.md) | Complete | Adding today's full inputs to yesterday's increased Fisher-z error in all four direct and all four hybrid comparisons. |
-| 5H.4 | Defer | News and overnight prices. Reopen if a current signal beats v1, its own lag and assignment controls on fresh data. |
-| 5H.5 | Defer | Market-regime adjustments. Only five five-session jump episodes occurred after warm-up. The current hybrid won two on ETF and none on LOO. |
+| [Historical timing](../experiments/forecast_transfer/news/timing/README.md) | Complete | Verified selected publication clocks, SEC disclosures and archived pages. Historical feed receipt and full revision histories remain unavailable. |
+| [5H.4](../experiments/forecast_transfer/news/timing/PRICE_PLAN.md) | Limited test complete | Same-date non-results filing × overnight peer-relative move. The full correction lost to v1 on all four forecasts. Defer broader article interactions. |
+| [5H.5](../experiments/forecast_transfer/news/timing/REGIME_PLAN.md) | Limited test complete | A fixed prior-market warning modestly helped time industry coverage. Wrong industry assignments sometimes performed better. Keep v1. |
 
 ## Next research decisions
 
-1. **Establish when new information arrived.** Prioritize independently dated first disclosures. Record first receipt, the original text and each revision alongside publication time. Keep company attribution, provider tags and repeat stories separate. Avoid a paid backfill or further extractor tuning until this can be checked.
-2. **Validate one narrow hypothesis on fresh data.** Freeze the previous morning's direct measure of unusual industry coverage relative to the other four industries. Compare it with v1, rotated industries and the version that adds today's coverage. On the current archive, the lag alone reduced five-session Fisher-z error by 0.034% for ETF and 0.032% for LOO. The primary intervals crossed zero and a rotation beat the correct assignment. Treat this as a diagnostic only. Keep the sealed 2027 evaluation separate.
-3. **Reassess 5H.4 only after independent evidence.** Require a current signal that improves both error scales across periods, survives omission of a major shock and adds value over delayed and misassigned inputs. Then compare prices alone, news alone and a short list of interactions with pre-08:45 SPY moves or peer-relative overnight returns. Keep industry price dispersion as a separate control.
-4. **Reassess 5H.5 separately.** Require repeatable gains across independent market shocks and a trigger observable before 09:00. Check ordinary-day cost and performance after leaving out each major episode. Realized jumps are available only afterward.
+1. **Collect actual receipt evidence.** Record immutable versions, provider IDs, first local receipt, subsequent changes and unsuccessful polls. Preserve each 09:00 snapshot and pair independently timed company disclosures by issuer and event. Avoid assigning a simulated delay to a real receipt field.
+2. **Validate the two five-session signals on fresh observations.** Use yesterday's direct relative industry coverage normally and add today only on the existing 2B prior-market warning. Compare against v1, yesterday alone and every industry rotation. Keep the previous morning's overnight 8-K indicator as a separate diagnostic for five-session LOO. Neither result warrants a model change. Preserve the independent 2027 holdout.
+3. **Pause broader news modeling.** Require evidence across both scales, several independent episodes and correct company assignments. Avoid new interaction searches, regime thresholds, paid backfills and further LLM tuning on the same archive.
 
-[5H plan](../experiments/forecast_transfer/news/relative/PLAN.md) · [Methods](../experiments/forecast_transfer/news/relative/METHOD.md) · [Results and decision](../experiments/forecast_transfer/news/relative/README.md)
+[Historical sources, tests and results](../experiments/forecast_transfer/news/timing/README.md) · [Reproduction](../experiments/forecast_transfer/news/timing/METHOD.md)
 
 ## Decision criteria
 
