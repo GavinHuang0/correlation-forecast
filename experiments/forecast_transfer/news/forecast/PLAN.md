@@ -1,0 +1,18 @@
+# 5G. News versus four frozen forecasts
+
+Written before scoring the 5G forecasts. Use the [v1 benchmarks](../../selection/frozen/v1/manifest.json) on all 30 stocks, the two reference portfolios and both horizons. Preserve the July 2024–June 2026 grids, days without articles, the 09:00 New York cutoff and protected earnings forecasts. Leave the 2027 holdout and trading untouched.
+
+## Questions
+
+1. Does basic text availability improve v1? Compare any coverage, raw and deduplicated volume, explicit company mentions, peer evidence, market news, revised routing and a split at the previous close. Separate newly recovered SPY reports. Include controls without the extractor training exclusions.
+2. Does the extractor matter on matched stories? Compare the existing W17 event group scores with TF-IDF and both Qwen methods on the original selected articles. Compare more complete feature sets using the same revised queue. Evaluate probability-weighted relevance, event composition, scope and factual status. Use deterministic duplicate checks. The main semantic candidate is Qwen3 4B events plus equal Qwen weights for the other fields, with unscaled probabilities from 5E. Retain the original W17 daily fields as a separate sensitivity. Avoid a search over classifiers or thresholds.
+3. Do filings add information beyond text? Compare broad non-results filings and narrower overnight flags alone and with timing and semantic inputs. Test Fiscal.ai only on its matched 41/37 mornings by transferring a relationship learned on existing name coverage. Check timing, issuer identity and duplicate sensitivity. Do not treat the missing provider history as zero.
+4. Does the effect survive shared market shocks and controls? Test the combined Qwen model against delayed inputs, randomly reassigned earlier dates and wrong issuers within industry. Compare with and without spring 2025. Report jumps and ordinary dates separately. Show dates after the extractor training period.
+
+## Evaluation
+
+Fit each target separately. Use an expanding, pooled ridge regression on unprotected v1 Fisher-z errors. Refit monthly with at least 63 completed dates and require the outcome end date to precede the first forecast of the month. Use centered training features scaled by their training standard deviations, clip at five standard deviations, center residuals and omit the intercept. Set the ridge penalty to the training row count. Apply half the fitted correction, capped at ±0.10 Fisher z. Use v1 while warming up and for every protected row. Repeat at full strength as a sensitivity. Compare on all dates first, then on active dates. No error-based model tuning.
+
+Report percentage reduction in paired mean squared error against the relevant reference. Use Fisher z as the main scale and raw correlation as the cross-check. Resample whole dates in blocks of 10 and 20 sessions within evaluation periods with 2,000 paired draws. Report simultaneous intervals for the main candidate family per target. Require consistency over periods and sensitivity checks for advancing a feature. Favor a simpler feature if the more complex one fails to improve on it. No promotion from a reused development period.
+
+The January–March 2026 training labels were created later. Exclude matching development and contextual articles by ID, normalized title, title cluster or long matching body across the primary arms. Treat full-history scores as retrospective. Even later dates cannot establish historical delivery, revision timing or the availability of the fitted classifier. The analysis measures incremental forecasting value conditional on these archived inputs.

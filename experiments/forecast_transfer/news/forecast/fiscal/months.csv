@@ -1,0 +1,17 @@
+target,month,model,reference,rows,gain
+t1_etf,2026-05,combined,massive,600,-0.0143285489
+t1_etf,2026-05,massive,v1,600,0.0187170073
+t1_etf,2026-06,combined,massive,630,-0.0153298609
+t1_etf,2026-06,massive,v1,630,-0.0081847314
+t1_loo,2026-05,combined,massive,600,-0.0011758127
+t1_loo,2026-05,massive,v1,600,0.0019514996
+t1_loo,2026-06,combined,massive,630,-0.0025643969
+t1_loo,2026-06,massive,v1,630,-0.0009106167
+t2_etf,2026-05,combined,massive,600,-0.0330741750
+t2_etf,2026-05,massive,v1,600,0.0000962772
+t2_etf,2026-06,combined,massive,510,-0.0654059788
+t2_etf,2026-06,massive,v1,510,0.1256393378
+t2_loo,2026-05,combined,massive,600,0.0076441357
+t2_loo,2026-05,massive,v1,600,0.0063456409
+t2_loo,2026-06,combined,massive,510,-0.0772993020
+t2_loo,2026-06,massive,v1,510,0.1145284955

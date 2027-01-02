@@ -1,6 +1,6 @@
 # Correlation forecast research roadmap
 
-The [research summary](forecast_progress.md) covers the earnings calendar, calibration, training history, overnight shocks, macro releases, quantitative selection and the news studies through 5F. The main open question is whether a timely account of a new event can reduce the large errors when correlations jump together.
+The [research summary](forecast_progress.md) covers the earnings calendar, calibration, training history, overnight shocks, macro releases, quantitative selection and the news studies through 5G. The next question is whether unusual news activity across independent companies tells us anything beyond yesterday's news and overnight price movements.
 
 ## Reference for all tests
 
@@ -16,14 +16,18 @@ Keep the [four v1 forecasts](../experiments/forecast_transfer/selection/frozen/v
 | [5D](../experiments/forecast_transfer/news/reference/README.md) | Complete | Use the new 320-article chronological reference and separate release cases. Keep novelty conditional on earlier reports. Materiality needs further review. |
 | [5E](../experiments/forecast_transfer/news/extractors/README.md) | Complete | Use Qwen3 4B for event type and compare a fixed average with the 0.6B encoder for scope, factual status and company relevance. Keep uncertain repeat, preview and surprise labels out of the main test. |
 | [5F](../experiments/forecast_transfer/news/providers/README.md) | Complete | Test non-earnings 8-K evidence on the full grid. Fiscal.ai improves short-period name coverage, with significant timing concerns. Defer a paid backfill. |
-| 5G | Next | Measure changes in all four forecasts when adding news to frozen v1. Separate gains from routing, event extraction and filing coverage. |
+| [5G](../experiments/forecast_transfer/news/forecast/README.md) | Complete | Keep v1 on all four targets. Current news failed to beat v1 or delayed news reliably. The largest five-session losses came from differences in industry corrections. |
+| 5H | Proposed | Test relative intensity and breadth first. Continue to news and price interactions only with a credible candidate. |
 
-## Design for 5G
+## Proposed 5H experiments
 
-1. **Establish controls.** On the July 2024–June 2026 grids compare v1, basic news counts, direct company mentions, simple word features and the existing FLAN fields. Keep every stock-day, including no-news mornings. Fit adjustments chronologically with only completed outcomes and preserve the earnings protection rules.
-2. **Test the extraction choices.** Add event probabilities from Qwen3 4B, then test the equal-weight Qwen blend for company relevance, scope and factual status. Compare the fast encoder alone. Keep market-wide stories and direct issuer reports separate. Use deterministic duplicate checks. Include delayed stories, shuffled dates and mismatched companies as controls for timing and attribution.
-3. **Isolate source value.** Compare the overnight 8-K flag and a broader non-results flag separately and with the text features. Restrict Fiscal.ai to its matched 41 mornings and 37 five-session starts for exploratory work. Check issuer, reporting period and original disclosure time. Treat absent provider history as missing. Record first receipt and revisions prospectively before relying on this source.
-4. **Separate historical diagnostics from implementable forecasts.** The 5E classifiers use January–March 2026 labels. Applying them to earlier dates is a retrospective exercise. Show the dates after the training cutoff separately, exclude any overlapping training stories, and document the actual availability of labels and models. The labels were created later, so even the later-date analysis needs prospective confirmation. Freeze choices before independent evaluation.
+1. **5H.1 — Separate unusual coverage from typical coverage.** For each issuer and industry, compare log counts with their previous 63 sessions, with no current-day values in the reference window. Count distinct affected issuers and industries after collapsing repeated stories. Separate the market-wide average, industry deviations and the issuer's deviation from its other five peers. Fit them individually against v1. Record contributions on ordinary and jump days. Start with deterministic mentions and compare the cached 0.6B and 4B probabilities on the same articles.
+2. **5H.2 — Test whether the information is timely.** For those same features compare the current morning, the previous morning and both together. Require current information to improve on the delayed version. Repeat with dates drawn from the past, rotated issuers and the earlier cutoff screens. The [5G episode analysis](../experiments/forecast_transfer/news/forecast/episode_summary.csv) shows why the delay is important. A gain confined to jump dates known only afterward cannot trigger a live adjustment.
+3. **5H.3 — Conditional on evidence from 5H.1–2, test price interactions.** Compare the same model with overnight price features alone, with news alone and with a few fixed interactions. Test broad participation alongside the pre-08:45 SPY move and issuer-specific activity alongside the stock's overnight move relative to its peers. Control separately for industry price dispersion. Keep outside-earnings evaluation and both forecast horizons. Avoid learning a separate crisis model from eight five-session jump episodes.
+
+**Stopping rule.** Advance a candidate for a target only if it reduces overall Fisher-z MSE versus both v1 and the relevant simpler control, shows compatible raw-correlation results, and remains useful across periods including an exclusion of spring from fitting and scoring. Report paired uncertainty and episode concentration. If these tests fail, pause broad news modeling. Prioritize dated first disclosures, logged receipt times and revision histories before more LLM fitting, a decay search, paid history or learned novelty, preview and surprise features.
+
+The [5G plan](../experiments/forecast_transfer/news/forecast/PLAN.md) and [methods](../experiments/forecast_transfer/news/forecast/METHOD.md) document the historical design. The 5E classifiers use January–March 2026 articles labeled later. Treat the full comparison and even the post-March results as development evidence. Freeze choices before independent evaluation.
 
 ## Decision criteria
 

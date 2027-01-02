@@ -1,5 +1,7 @@
 # 5A–5B. What the news archive can tell us
 
+**Latest forecast result.** The [5G comparison](forecast/README.md) found no dependable improvement over the four frozen quantitative forecasts. The [5H proposal](../../../docs/forecast_roadmap.md) focuses on unusual reporting activity, event breadth and the value of current versus delayed news.
+
 **Follow-up studies** [5C company and market routing](routing/README.md) and [5D chronological reference](reference/README.md) test attribution, novelty, surprise and conflict using the same archive.
 
 The [5E classifier comparison](extractors/README.md) favors Qwen3 4B for event type and a combination of both Qwen models for scope and factual status. The [5F source comparison](providers/README.md) finds a modest increase in full-period coverage from 8-K filings and a large increase in company mentions over a short Fiscal.ai sample.

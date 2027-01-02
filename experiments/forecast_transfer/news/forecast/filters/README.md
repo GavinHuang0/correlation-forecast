@@ -1,0 +1,13 @@
+# 5G supplement. Repeated and late stories
+
+We added these checks after reviewing the initial count and text controls. The [primary plan](../PLAN.md) remains unchanged. The original exact-text filter removed only 24 stock assignments. This supplement tests a stronger definition and two earlier publication thresholds separately.
+
+* **base** keeps the 09:00 New York inputs from the [main comparison](../FEATURES.md). The script verifies that it reproduces the saved feature columns.
+* **near72** removes a morning–excerpt pair if an earlier input within 72 hours has the same normalized headline or cosine similarity of at least 0.80. Compare all retained source inputs from the start of the sample, including earlier reports that the screen itself would drop. Resolve identical timestamps by article ID. Search the combined stock and market queues only after the main study's training exclusions. Apply the same decisions to both queues. As in [5F](../../providers/alpaca/README.md), use the headline twice and bounded description once, L2 normalization, unsigned hashing into 524,288 bins, English stop words and unigrams and bigrams. Template similarity can hide a genuine update.
+* **before0845** and **before0800** retain reports published strictly before the respective New York time. Remove later reports without shifting them to another day or filling vacated slots. Keep the original 09:00 selection fixed. These are sensitivity tests conditional on that selection. An earlier live ranking might select different reports.
+
+For each screen refit the deduplicated count, the six timing measures and the 23-column hybrid design independently on the same stock-days as 5G. Retain the same monthly fitting, earnings protection, warm-up, spring exclusion and dated block resampling. In [scores](scores.csv), the contrasts family compares each screen with the original version of the same model. The v1 family compares each version with the frozen quantitative forecast. A positive gain means lower squared error. Intervals cover this supplementary family within each target and sample. They cannot account for deciding to run the supplement after seeing preliminary results.
+
+[Coverage](screens.csv) · [Conditional results](segments.csv) · [Input hashes](audit.json)
+
+From the project root, after the main feature build, run `.venv-training\Scripts\python.exe -m scripts.news5g_filters`. The [script](../../../../../scripts/news5g_filters.py) keeps per-article decisions and forecast rows under the local output directory. The optional `--tag emb` performs a separate implementation check using the encoder and writes only to that local directory.

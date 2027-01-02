@@ -1,0 +1,49 @@
+{
+  "files": {
+    "data/features/news_semantic/massive_v3/flan_w17_lite_k16/daily_features.parquet": "6e451ddfdb09d92506e91713387e804315b11b4fb348d0e27c57303f08cf4c67",
+    "experiments/forecast_transfer/news/forecast/feature_columns.csv": "640d98e2276580ed449766747c3a4681a072afc089308dc682c0d20686510de6",
+    "experiments/forecast_transfer/news/forecast/feature_sets.csv": "c99557e0cc062f1231da9032b5fe33102aa2e29f727d66ebbe3cc4437ca57760",
+    "experiments/forecast_transfer/selection/frozen/v1/manifest.json": "9b1d6475e75b66e629bf0da9146b44af83db4e7bc5a00ed1c9a15ce3bf200a7c",
+    "outputs/forecast_transfer/news/forecast/emb_article.parquet": "449504580193a6e4a0d01a28b560cce15f53b1fbe2a7589af65bdaa52aa176d1",
+    "outputs/forecast_transfer/news/forecast/emb_firm.parquet": "173ea432b7b6135fa3f60b15da0b9fa7aa779870cbaa59371773225acdadf823",
+    "outputs/forecast_transfer/news/forecast/exclude.parquet": "b7175e68d0129651ce5f4170c3c310904807887dba4c9be53a6b6932783ad1ed",
+    "outputs/forecast_transfer/news/forecast/features.parquet": "7a1701f79712491444a614b34abeaf73d8e060df5cbb2cd3086d676d4bea5507",
+    "outputs/forecast_transfer/news/forecast/hybrid_article.parquet": "6f1d625987dcee219a800d52680b0bb030068c48da34c2bc3d22019739045996",
+    "outputs/forecast_transfer/news/forecast/hybrid_firm.parquet": "924c9d62ecaa6ab93ae17c84e9cdb2942d7aa304f91acf6705ad4d8ed521e422",
+    "outputs/forecast_transfer/news/forecast/pairs.json": "db0682684256273b514bde3c9c366f1a13a89f6a15839c2566fd5110d0895f51",
+    "outputs/forecast_transfer/news/forecast/qwen_article.parquet": "70bff6717988ed762540d79df18033b9ab2f31fc91b199868965861bf88b6a8f",
+    "outputs/forecast_transfer/news/forecast/qwen_firm.parquet": "99a650d29af2a9a1d9c08d218acfb73e929f576ae942e57184b68dc543ac8760",
+    "outputs/forecast_transfer/news/forecast/sets.json": "36d81f41ff508d2fead0adfdf54630830787ac6153ff45cdc3ae229c9179b7fe",
+    "outputs/forecast_transfer/news/forecast/w17_article.parquet": "8fecff2abd0aab8ecd176e251934b49990e1fe19b3a631037fb32e4b4f8318a2",
+    "outputs/forecast_transfer/news/forecast/words_article.parquet": "0cd4d8afe7d4d52f5b3bdae36e3269ebcbb7a021f682f8d6a605a2bebbdd5dda",
+    "outputs/forecast_transfer/news/forecast/words_firm.parquet": "35e49ac8a724a924a9caae0931997d9fb209b961fa71555d79095a535a74debe",
+    "outputs/forecast_transfer/news/providers/filings/flags.parquet": "8d75b0ae4b8864ad93fff9391f5b60b820cdd3494af47e934d4e61ace5ac7abf",
+    "outputs/forecast_transfer/news/routing/articles.parquet": "13cf9664b3aadf058af6c86d9eabb02bee113682b709114f053f698ec67fbe03",
+    "outputs/forecast_transfer/news/routing/assignments.parquet": "dc4ce9b8aeee38634af16c91affc04497ad9188e3a92c1838b1284f3d7e8ffe2",
+    "outputs/forecast_transfer/selection/frozen/v1/t1_etf.csv": "ac5e5cc844909fcd30ba173d490e986ea29572d5f45c7583502ea11865c5471f",
+    "scripts/news5g_features.py": "ba882a7af1a7370c62af9a2108c5614bf3a2368a1b95171d1f700442b69ecbf3"
+  },
+  "inventory": {
+    "assigned_rows": 146664,
+    "dates": 501,
+    "exact_copies": 24,
+    "excluded_excerpts": 332,
+    "filing_broad": 497,
+    "filing_overnight": 188,
+    "market_full": 2238,
+    "market_selected": 1957,
+    "no_assignment": 228,
+    "selected_after": 17321,
+    "selected_before": 17643,
+    "stock_days": 15030,
+    "visible_pairs": 12744,
+    "visible_stock_days": 5366
+  },
+  "methods": [
+    "w17",
+    "words",
+    "emb",
+    "qwen",
+    "hybrid"
+  ]
+}

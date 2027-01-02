@@ -1,0 +1,5 @@
+screen,excerpts,stock_excerpts,market_excerpts,unique_assignments,stock_days,issuer_days,peer_days,market_mornings,unassigned,dedup_changed_rows,timing_changed_rows,hybrid_changed_rows
+base,17602,17321,2238,146640,15030,5366,11881,481,228,0,0,0
+near72,17530,17249,2229,146022,15030,5358,11866,481,228,600,492,492
+before0845,17442,17167,2184,144636,15030,5343,11842,481,228,1782,1794,1794
+before0800,16585,16323,2060,136938,15030,5185,11651,478,264,6696,6300,6300
