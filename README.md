@@ -2,7 +2,7 @@
 
 **How closely will a stock move with its sector, and can morning news improve the forecast?**
 
-[Results](#results) · [Research design](#research-design) · [How it works](#how-it-works) · [Evaluation](#evaluation) · [Experiments](#experiments) · [Next improvements](#next-improvements) · [Get started](#get-started)
+[Results](#results) · [Research design](#research-design) · [How it works](#how-it-works) · [Evaluation](#evaluation) · [Experiments](#experiments) · [Next improvements](#next-improvements) · [Get started](#get-started) · [License](#license)
 
 At 09:00 New York time, we forecast how closely each of 30 U.S. stocks will
 move with its sector exchange-traded fund (**ETF**) and with an equal-weight
@@ -327,9 +327,10 @@ python3.12 -m venv .venv-training
 
 To reproduce the results, start with the [data and training guide](docs/reproducibility.md)
 and [benchmark instructions](experiments/forecast_transfer/selection/METHOD.md).
-The repository includes code, protocols, tests and summary results. Provider
-data, generated predictions, model weights and credentials stay outside Git.
-Copy [`.env.example`](.env.example) to `.env` for the providers you use.
+The repository includes code, protocols, tests and summary results. Raw provider
+data, generated predictions, third-party model weights and credentials stay
+outside Git. Review [data licensing](#data-licensing) and copy
+[`.env.example`](.env.example) to `.env` for the providers you use.
 
 Once you have the four local forecast CSVs in
 `outputs/forecast_transfer/selection/frozen/v1/`, run
@@ -351,3 +352,34 @@ covers the separate model weights, GPU extraction and forecast comparisons.
 | [Documentation](docs/README.md) · [Experiments](experiments/README.md) | Research records, reproducibility guides and economic tests |
 | [`scripts/`](scripts/) · [`config/`](config/) | Data pipelines, models, protocols and schemas |
 | [`tests/`](tests/) · [`annotations/`](annotations/README.md) | Timing and consistency checks, plus reference labels |
+
+## License
+
+The project’s original source code and accompanying documentation are
+available under the [MIT License](LICENSE).
+
+### Data licensing
+
+Third-party market data, news articles and model weights remain subject to
+their providers’ terms. The MIT License grants no rights to those materials.
+To [reproduce the experiments](docs/reproducibility.md), obtain access from
+the relevant providers and check their terms for storage, use and redistribution.
+
+### Research disclaimer
+
+This project is for research and educational purposes. Nothing here constitutes
+investment advice or a recommendation to trade. Reported returns come from
+historical simulations with assumptions about execution, transaction costs and
+borrowing. Live results may differ. Past performance does not guarantee future
+results.
+
+### Citation
+
+If you build on the code, methods or results, we welcome a citation.
+
+> Huang, Gavin (2027). *Forecasting Stock–Sector Correlation*.
+> GitHub. [GavinHuang0/correlation-forecast](https://github.com/GavinHuang0/correlation-forecast).
+
+Include the commit hash or release tag you used so readers can find the
+same version. For a specific result, link to the corresponding experiment
+report. Citation is optional and separate from the MIT notice requirements.
