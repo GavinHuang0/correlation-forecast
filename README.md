@@ -19,16 +19,26 @@ and the correlation over the previous five completed sessions for T2.
 
 ### Selected quantitative models
 
+One-session forecasts (**T1**) combine a linear model, **Elastic Net**, with
+**XGBoost** trees that capture interactions between inputs. Five-session
+forecasts (**T2**) use **Lasso**, a linear model that can drop less useful
+inputs by setting their coefficients to zero.
+
+All four models blend estimates across all stocks (75%) and within each
+sector (25%), then adjust for past errors and overnight price moves.
+**ETF forecasts** average several variants. **Peer forecasts** choose a
+low- or high-risk model for each stock each morning.
+
 The root mean squared error (RMSE) columns read **persistence → frozen v1**.
 The last two columns show the MSE reduction on the Fisher-z scale
 (out-of-sample R²) and in raw correlation units.
 
-| Forecast | Selected v1 baseline | Fisher-z RMSE | Raw correlation RMSE | OOS R² | Raw MSE reduction |
-|---|---|---:|---:|---:|---:|
-| **T1 ETF** | Three-way blend (`mix_three`) | 0.4772 → **0.3549** | 0.2645 → **0.1983** | **44.68%** | 43.77% |
-| **T1 LOO** | Risk model (`hy_path252`) | 0.4864 → **0.3630** | 0.2892 → **0.2185** | **44.31%** | 42.91% |
-| **T2 ETF** | Four-way blend (`mix_four`) | 0.2710 → **0.2128** | 0.1452 → **0.1133** | **38.37%** | 39.16% |
-| **T2 LOO** | Risk model (`hy_path252`) | 0.2896 → **0.2252** | 0.1723 → **0.1334** | **39.52%** | 40.07% |
+| Forecast | Selected model | Key mechanism | Fisher-z RMSE | Raw correlation RMSE | OOS R² | Raw MSE reduction |
+|---|---|---|---:|---:|---:|---:|
+| **T1 ETF** | [Elastic Net + XGBoost ensemble](#t1-etf-ensemble) | Three-way blend of overnight, longer-history and risk forecasts | 0.4772 → **0.3549** | 0.2645 → **0.1983** | **44.68%** | 43.77% |
+| **T1 LOO** | [Risk-adaptive Elastic Net + XGBoost](#t1-loo-risk-model) | Daily risk selection and bias correction | 0.4864 → **0.3630** | 0.2892 → **0.2185** | **44.31%** | 42.91% |
+| **T2 ETF** | [Lasso ensemble](#t2-etf-ensemble) | Four-way blend across histories and calibration speeds | 0.2710 → **0.2128** | 0.1452 → **0.1133** | **38.37%** | 39.16% |
+| **T2 LOO** | [Risk-adaptive Lasso](#t2-loo-risk-model) | Daily risk selection and bias correction | 0.2896 → **0.2252** | 0.1723 → **0.1334** | **39.52%** | 40.07% |
 
 From **July 2024 through June 2026**, each T1 comparison covers 501 dates
 (15,030 rows) and each T2 comparison covers 485 starts (14,550 rows).
@@ -157,20 +167,37 @@ experiments preserve those 8,744 predictions.
 
 ### 3. Assemble the four baselines
 
-The ETF models average their components with equal weights in Fisher z.
-The peer models share a risk selection rule but train separately for each
-horizon.
+#### T1 ETF ensemble
 
-- **T1 ETF** (`mix_three`) combines the original overnight forecast, a
-  variant with 25% weight on longer history where available, and a risk
-  model with a 252-session calibration half-life.
-- **T2 ETF** (`mix_four`) combines two history blends and two risk models.
-  One blend varies the weight on longer history with prior market risk.
-  The other fixes it at 25% where available. The risk models use calibration
-  half-lives of 252 and 63 sessions.
-- **T1 LOO and T2 LOO** (`hy_path252`) use the risk model with a 252-session
-  half-life and apply the full overnight adjustment. The risk components
-  of the ETF blends apply half of their estimated adjustments.
+`mix_three` averages three forecasts in Fisher z. Each combines Elastic Net
+and XGBoost. The first adjusts for overnight moves. The second gives 25% weight
+to a model trained on longer history where available. The third selects a
+fit by risk, updates its calibration daily with a 252-session half-life and
+applies half the estimated overnight adjustment.
+
+#### T1 LOO risk model
+
+`hy_path252` chooses between two Elastic Net and XGBoost blends for the
+coming session. The [risk score](experiments/forecast_transfer/adaptation/METHOD.md)
+gives 50% weight to lagged VIX, 25% to stock volatility and 25% to peer
+correlation. A score of 0.5 or above selects the higher-risk blend. Both
+use daily calibration with a 252-session half-life and the full overnight
+adjustment.
+
+#### T2 ETF ensemble
+
+`mix_four` gives four Lasso forecasts equal weight in Fisher z. Two combine
+different lengths of price history. One varies the weight on longer history
+with prior market risk, while the other fixes it at 25% where available.
+The two risk models use calibration half-lives of 252 and 63 sessions and
+apply half their estimated overnight adjustments.
+
+#### T2 LOO risk model
+
+`hy_path252` uses the same [risk score](#t1-loo-risk-model) to choose between
+two Lasso models trained specifically on five-session outcomes. It updates
+calibration daily with a 252-session half-life, using only forecast windows
+that have ended, and applies the full overnight adjustment.
 
 ## Evaluation
 
