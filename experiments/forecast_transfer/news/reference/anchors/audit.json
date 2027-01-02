@@ -1,0 +1,13 @@
+{
+  "candidates": 19,
+  "dates": 17,
+  "numeric_articles": 4,
+  "numeric_dates": 4,
+  "verified_values": 5,
+  "consistent_numeric_articles": 3,
+  "early_numeric_articles": 1,
+  "early_consistent_numeric": 0,
+  "comparisons_without_matched_print": 8,
+  "conflicts": 8,
+  "text_pin": "7b7b8d0af7bb1134cd46b40e453eb4604f6aeffdcd581c7b5e0067e047399080"
+}

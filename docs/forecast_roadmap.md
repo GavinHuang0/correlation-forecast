@@ -1,6 +1,6 @@
 # Correlation forecast research roadmap
 
-The [research summary](forecast_progress.md) covers the earnings calendar, calibration, training history, overnight shocks, macro releases, quantitative selection and the 5A–5B news audit. The main open question is whether a timely account of a new event can reduce the large errors when correlations jump together.
+The [research summary](forecast_progress.md) covers the earnings calendar, calibration, training history, overnight shocks, macro releases, quantitative selection and the news studies through 5D. The main open question is whether a timely account of a new event can reduce the large errors when correlations jump together.
 
 ## Reference for all tests
 
@@ -12,9 +12,9 @@ Keep the [four v1 forecasts](../experiments/forecast_transfer/selection/frozen/v
 |---|---|---|
 | [5A](../experiments/forecast_transfer/news/coverage/README.md) | Complete | Can the extractor see the relevant event? Company mentions are scarce and uneven. Check event timing independently of topic labels. |
 | [5B](../experiments/forecast_transfer/news/README.md) | Complete | Can local models classify articles better? Advance Qwen3 4B for event probabilities and the 0.6B encoder for speed. Retain FLAN and simple text controls. |
-| 5C | Next | Restore SPY-only stories and preserve company and peer evidence in shared articles. Reconcile counts to the old router, avoid duplicate weights and measure coverage on both grids. |
-| 5D | Next | Build a broader, time-ordered reference for novelty, surprise, materiality and repetition. Include previews, conflicts and unknowns. Preserve the evidence for each decision and isolate related stories across splits. |
-| 5E | Planned | Compare extraction methods on fresh labels. Fit and calibrate using earlier evidence only. Report per-class performance, probability error and sensitivity to publisher, industry and missing evidence. |
+| [5C](../experiments/forecast_transfer/news/routing/README.md) | Complete | Retain named company and peer evidence within shared stories and a separate SPY review queue. Keep the original cap as the main comparison. |
+| [5D](../experiments/forecast_transfer/news/reference/README.md) | Complete | Use the new 320-article chronological reference and separate release cases. Keep novelty conditional on earlier reports. Materiality needs further review. |
+| 5E | Next | Refit Qwen3 4B and the 0.6B encoder on earlier labels only. Compare FLAN, OLMo and simple controls on the [locked partition](../experiments/forecast_transfer/news/reference/partition.csv). Test central company involvement, event type, status, scope and repetition. Report per-class performance, probability error, abstention and publisher sensitivity. |
 | 5F | Planned | Compare complementary free feeds on matched dates and stocks, including thinly covered names. Measure timely additional evidence after deduplication before considering a large backfill. |
 | 5G | Planned | Test the incremental forecast value of the surviving features on all four matched panels. Compare against metadata, simple words, delayed articles, shuffled dates and wrong-company controls. |
 

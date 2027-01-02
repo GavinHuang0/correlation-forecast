@@ -1,0 +1,32 @@
+{
+  "adjudicated": 30,
+  "decisions": 320,
+  "files": {
+    "data/features/news_semantic/massive_v2/article_target_assignments.parquet": "f53b3141ad00a25a6c9757027a63e7a5f49375efc18bc94d18d6d4d0b5efc1d6",
+    "experiments/forecast_transfer/news/reference/PLAN.md": "b668c49cc7da823563cdedad307301f2f066dcd96ccc9bc9bc72298ebe992fe0",
+    "experiments/forecast_transfer/news/reference/PROTOCOL.md": "51eeaa52f579a32a5c2bc3de86dfac348da57be18adf6072e5b0ce2dfb4f085b",
+    "experiments/forecast_transfer/news/reference/a.psv": "ebbb54fa4ab6ff24df246596e0d4fdd53a0ed6040c0f27f0d03109323126bb82",
+    "experiments/forecast_transfer/news/reference/agreement.csv": "a8ec86092a51be41f4bd5d53f886ada134c73c71f40694e6a40f3b62f625bd22",
+    "experiments/forecast_transfer/news/reference/attribution.csv": "9ea57c142a6adedfbcb4edcc97efaa118fba1d1a24dba1932fe471e1ab8839ed",
+    "experiments/forecast_transfer/news/reference/b.psv": "855c9b06a5b8594dda74c63930407babd5ed3ea2bc8cd41a5f746ec58dcd2e16",
+    "experiments/forecast_transfer/news/reference/cues.csv": "221aea225ba6d793b493cc961e407be851d223c9f464b556e583e3fd8431f3d6",
+    "experiments/forecast_transfer/news/reference/decisions.psv": "f5d7d0c4bb924e6a6566fd1b11beab5d60e37b18c85674443471ba9e68657b19",
+    "experiments/forecast_transfer/news/reference/extra_mentions.csv": "7c9852f233746b9d04a08a6e995bad665ad93ea2cc737299d34c5c2c5d26859b",
+    "experiments/forecast_transfer/news/reference/labels.csv": "d102e7ac445829de3533007572b41965f104662ddfb1149ce8007ea2f1452d89",
+    "experiments/forecast_transfer/news/reference/market.csv": "884a8a6a4bc114d4b6fd55e6cf0ca4448f27ba369e9ebbd286b2765080548258",
+    "experiments/forecast_transfer/news/reference/market_review.psv": "fe57b9bdee8461ecac4dd727b42a99cf2407c8c2fe3a8175df178d2fddec5206",
+    "experiments/forecast_transfer/news/reference/paired.csv": "2d43b3a25c8476cf17b5538bf844007d2cff88b7708ad7997553a42143b1b79e",
+    "experiments/forecast_transfer/news/reference/partition.csv": "3b1612cd2bae636e76ea0e7e6397f6b01a418fa2b3ef0a31d12ccbcea31df464",
+    "experiments/forecast_transfer/news/reference/route_match.csv": "95724903e08b878819c69fdcf74c1d8ef73744dd32c8e5241838f1ce00d5e6ca",
+    "experiments/forecast_transfer/news/reference/sample.json": "3b91d3b81b17423ea64271da8125814f1a5333dea14888f6f5129fe9e3168fbb",
+    "experiments/forecast_transfer/news/reference/summary.csv": "3515ff71c8d834116916230a23fc9e743f867f7e8291d7ebb19bcca7c934e46a",
+    "experiments/forecast_transfer/news/reference/support.csv": "113e4903eab6e8139c06ef4c9b8a0ed476679f374f9dcdccb145cbed1e65ba47",
+    "outputs/forecast_transfer/news/reference/source.parquet": "c986a9074e60d46657edad744a6ef30c38d5440b93e4b4dbc0ec1907fdc08c42",
+    "outputs/forecast_transfer/news/routing/articles.parquet": "13cf9664b3aadf058af6c86d9eabb02bee113682b709114f053f698ec67fbe03",
+    "outputs/forecast_transfer/news/routing/assignments.parquet": "dc4ce9b8aeee38634af16c91affc04497ad9188e3a92c1838b1284f3d7e8ffe2",
+    "scripts/news5_decisions.py": "f489fe03bb14d6c25bba868cd6b3669d5d59f7be2c06517f58a10c4f999ad013",
+    "scripts/news5_reference.py": "7ad408410f4948edc6cef69ec37315647c8b09fc8ae49a86b308cb790e87fe46"
+  },
+  "human_verified": false,
+  "replicated": 80
+}

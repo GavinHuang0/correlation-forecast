@@ -1,4 +1,4 @@
-# Correlation forecast research through 5B
+# Correlation forecast research through 5D
 
 **The largest gains came at five sessions.** The frozen v1 forecasts cut mean squared error on Fisher-transformed correlations by 14–17% at five sessions and 4–5% at one session. They still underestimate sharp market-wide increases. The news experiments have identified better article classifiers. Their effect on forecast error remains untested.
 
@@ -26,5 +26,9 @@ The [matched comparisons](../experiments/forecast_transfer/selection/chosen.csv)
 **5A.** The [coverage audit](../experiments/forecast_transfer/news/coverage/README.md) found selected stories on 98.6% of one-session stock-days, but only 36.2% had a visible company mention. On 1,601 stock-days the sole evidence came through shared stories. Routing also omitted 291 SPY-only articles. [Publication timestamps](../experiments/forecast_transfer/news/events/README.md) cannot establish when a provider first delivered a story or which version existed at 09:00.
 
 **5B.** On [158 matched evaluation articles](../experiments/forecast_transfer/news/README.md), four-group macro-F1 rose from 0.388 for FLAN to 0.620 for Qwen3 4B and 0.631 for Qwen3-Embedding-0.6B. Both used classifiers trained on 50 examples. The 4B model had lower probability error and the small encoder was faster. The references came from full-text GPT labels across only two publishers. No model met all four broader extraction thresholds.
+
+**5C.** The [new router](../experiments/forecast_transfer/news/routing/README.md) preserves explicit company involvement within shared stories. It recovered 1,601 one-session and 1,549 five-session stock-days for the company stream. A separate queue recovered all 291 SPY-only omissions. The extra headlines covered two additional one-session jumps and no five-session jumps.
+
+**5D.** The [new reference](../experiments/forecast_transfer/news/reference/README.md) covers 320 excerpts from four publishers. On 241 exact input matches the revised route recovered 139 of 149 central company links, up from 76. Most of the market-wide candidates described market reactions. The labels are AI judgments, with 80 duplicate reviews. The primary 5E partition separates 160 development articles from 133 later examples after removing cross-period groups.
 
 The [frozen research benchmarks](../experiments/forecast_transfer/selection/frozen/v1/manifest.json) remain separate from the [active registry](../models/active/registry.json). [Trading](trading_checkpoint.md) remains paused and the independent 2027 holdout remains sealed. See the [research roadmap](forecast_roadmap.md) for the next tests.

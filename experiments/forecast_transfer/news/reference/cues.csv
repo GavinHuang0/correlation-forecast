@@ -1,0 +1,13 @@
+sample,cue,label,n,calls,tp,positive,precision,recall
+all,headline_cue,market_review,320,41,23,34,0.5609756098,0.6764705882
+all,expectation_cue,surprise,320,41,19,30,0.4634146341,0.6333333333
+all,similarity_40,same_event,320,54,19,52,0.3518518519,0.3653846154
+all,similarity_40,repeat,320,54,16,26,0.2962962963,0.6153846154
+uniform,headline_cue,market_review,120,6,3,8,0.5000000000,0.3750000000
+uniform,expectation_cue,surprise,120,2,1,8,0.5000000000,0.1250000000
+uniform,similarity_40,same_event,120,6,1,15,0.1666666667,0.0666666667
+uniform,similarity_40,repeat,120,6,0,4,0.0000000000,0.0000000000
+evaluation,headline_cue,market_review,160,19,10,17,0.5263157895,0.5882352941
+evaluation,expectation_cue,surprise,160,20,10,16,0.5000000000,0.6250000000
+evaluation,similarity_40,same_event,160,27,16,34,0.5925925926,0.4705882353
+evaluation,similarity_40,repeat,160,27,14,21,0.5185185185,0.6666666667

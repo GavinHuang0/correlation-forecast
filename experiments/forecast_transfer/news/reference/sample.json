@@ -1,0 +1,34 @@
+{
+  "counts": {
+    "broad": 12,
+    "expectations": 16,
+    "issuer": 30,
+    "related": 20,
+    "spy": 10,
+    "uniform": 60,
+    "wire": 12
+  },
+  "files": {
+    "C:/Users/gavin/correlation-forecast/data/benchmarks/news_text_ablation_300/v1/massive_description.jsonl": "24dc9de18dc6123ad26ad5fd21b4e46175b695a220fbd85a089d9394c74ce2a4",
+    "config/news_deterministic_v2_static_rules.json": "3f507da8ebbee8c2237962ea24c6bb62c66050b0e11d1f0c3cc6a988adcccd66",
+    "config/news_target_universe_30.json": "18075f33e372e47cd4cddfc33936435797bff682bc55ad5ee927f50704b286c8",
+    "data/features/news_deterministic/massive_v1/normalized_articles.csv.gz": "9d20803816f8cf63fe02b0b4d6e95ce3f3df735f3ef71a930904e80c6928d220",
+    "experiments/forecast_transfer/news/events/release_articles.csv": "d2b17001bff1a2499d742e6fafe976da137e48b98df2ec830aa956fab4cdf1b0",
+    "experiments/forecast_transfer/news/events/trace.csv": "b67e606ccbcecb94387a5ef0cc25222257cfa51d58be696c2016597e4338bc58",
+    "experiments/forecast_transfer/news/reference/manifest.csv": "76caaf3500c847ccfa32605fd114b39428bb8f3a53e74e5c6762f575059d0018",
+    "outputs/forecast_transfer/news/reference/a.txt": "3729f92cb9717024abf89974d0332e7e91f39fc08514ecbe9311d403f60667a9",
+    "outputs/forecast_transfer/news/reference/b.txt": "13af6c5b2761df400c75b3061a7c8d5f0c140221037e31ca24b210b55bd63990",
+    "outputs/forecast_transfer/news/reference/inputs.parquet": "74d8915420774c45e6936cdc51536ed72e0c98851762c70133cc5cf869d30901"
+  },
+  "periods": {
+    "development": [
+      "2026-01-12",
+      "2026-04-01"
+    ],
+    "evaluation": [
+      "2026-04-12",
+      "2026-07-27"
+    ]
+  },
+  "seed": "5D-reference-1"
+}

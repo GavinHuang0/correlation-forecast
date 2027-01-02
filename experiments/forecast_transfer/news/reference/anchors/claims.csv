@@ -1,0 +1,9 @@
+article_id,release_date,field,role,indicator,period,unit,excerpt_value,first_print,consensus_date,dated_consensus,release_id,check
+eed06eaa681af0b8e4578c4f5bcff80b4e038464dc245f48010796dbb24a22ac,2025-02-12,description,actual,cpi,2025-01,percent,0.5,0.5,2025-02-10,0.3,USDL-25-0174,first_print_match
+54d7830b82daf8c7321842028173c7a3253662b9a867c888777c16cfbbaee803,2026-03-06,headline,actual,nfp,2026-02,thousands,-92.0,-92.0,2026-03-02,60.0,USDL-26-0367,first_print_match
+54d7830b82daf8c7321842028173c7a3253662b9a867c888777c16cfbbaee803,2026-03-06,description,expectation,nfp,2026-02,thousands,55.0,-92.0,2026-03-02,60.0,USDL-26-0367,different_estimate
+54d7830b82daf8c7321842028173c7a3253662b9a867c888777c16cfbbaee803,2026-03-06,description,expectation,unemployment,2026-02,percent,4.3,4.4,2026-03-02,4.3,USDL-26-0367,same_estimate
+33a31a42964914b9b310c63c205e7b51e9c735c128d54860543ea13073d4b186,2026-04-10,description,actual,cpi,2026-03,percent,0.9,0.9,2026-04-06,1.0,USDL-26-0599,first_print_match
+33a31a42964914b9b310c63c205e7b51e9c735c128d54860543ea13073d4b186,2026-04-10,description,inferred_period,core_cpi,2026-03,percent,0.2,0.2,2026-04-06,0.3,USDL-26-0599,conditional_match
+3811be5fd132a27507b6b87a6797dce03446730affc7cb030ac031077f987f83,2026-06-05,headline,actual,nfp,2026-05,thousands,172.0,172.0,2026-06-01,85.0,USDL-26-0786,first_print_match
+3811be5fd132a27507b6b87a6797dce03446730affc7cb030ac031077f987f83,2026-06-05,headline,actual,unemployment,2026-05,percent,4.3,4.3,2026-06-01,4.3,USDL-26-0786,first_print_match

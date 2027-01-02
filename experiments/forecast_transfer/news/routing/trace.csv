@@ -1,0 +1,13 @@
+article_id,forecast_date,published_et,selected,broad,broad_text,restored,primary,wide,market_candidate,macro_raw,macro_seen,updated
+c35d69e743506eb629dee21a6898e63cb455d7fea09448bd395e5a50e3a9eb73,2024-12-18,2024-12-18 04:00:00-05:00,True,False,True,False,True,True,True,True,True,False
+54c98c21f008678db35f0b3ed79138a4ddc5692c8bb88ecab3904a0fd3cf9adb,2024-12-19,2024-12-18 09:18:48-05:00,True,True,True,False,True,True,True,True,True,False
+12664169d1bfa1617af56ef32c5f8bb74074cd3d2ca3c474f0f62d228117933f,2024-12-27,2024-12-27 07:35:24-05:00,False,True,True,True,True,True,True,False,False,False
+44aa6413805e29973e0509ad35a8538a0bcd545f9221d6178cc63e7fdb715b6f,2025-04-03,2025-04-02 15:24:00-04:00,True,True,True,False,True,True,True,True,True,False
+9f9c58226349b93485c4f8a796b03d103d74f74336db646644f7223e9734d123,2025-04-03,2025-04-02 17:35:44-04:00,True,True,True,False,True,True,True,False,False,False
+6c6b901c2cbf3c715bfd52b47a7262ca3d2f77512b7b8d1645dbd7f8c20cd7f6,2025-04-04,2025-04-03 17:23:47-04:00,False,True,True,True,True,True,True,False,False,False
+555f386a467c7e2018b5f5ae5eff52f03f9c32817fce51cf2ff478b16612a19c,2025-04-07,2025-04-07 06:37:40-04:00,True,True,True,False,True,True,True,True,True,False
+661162a12c602ca1e73c436990501377171df3be01bfda84c42e1ad55ca39211,2025-05-22,2025-05-21 13:14:49-04:00,True,False,True,False,True,True,True,True,True,False
+60e9a47c0593ebae9d2a327d564ce0bae361be5e052a0ba9e8373ec91bdfc2a6,2025-10-10,2025-10-09 15:33:12-04:00,True,True,True,False,True,True,True,False,False,False
+b65227e9657dd02b7822f355c426af847fccc679326e7df9011a39fc6b7b6523,2025-10-10,2025-10-10 03:18:00-04:00,True,True,True,False,True,True,True,False,False,False
+4a34f5e8d26848992c197cfeabf6166c9bd17c3c457261c968304b03af91a0d9,2025-10-13,2025-10-10 11:47:51-04:00,True,True,True,False,True,True,True,False,False,False
+54d7830b82daf8c7321842028173c7a3253662b9a867c888777c16cfbbaee803,2026-03-06,2026-03-06 08:42:44-05:00,True,True,True,False,True,True,True,True,False,True

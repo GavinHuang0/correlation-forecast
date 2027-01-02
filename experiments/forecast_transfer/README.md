@@ -28,6 +28,9 @@ The [quantitative model comparison and freeze](selection/README.md)
 selects the four v1 research forecasts for testing news features.
 The [5A–5B news study](news/README.md) checks historical news coverage
 and timing, then compares local models for event and company classification.
+The [5C router](news/routing/README.md) preserves company involvement in shared
+reports. The [5D reference](news/reference/README.md) checks incoming stories
+against earlier reports and tests whether the router retains central firms.
 
 **Use regular-session history in the next direct forecasts. Keep the post-earnings terms. Test recency weighting on ETFs with a short list of fixed alternatives.** The component and broad market-condition models gave no consistent incremental benefit.
 

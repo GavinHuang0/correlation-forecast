@@ -1,0 +1,13 @@
+sample,components,method,base,metric,delta,lo,hi,valid
+all,187,visible,old_named,recall,0.4228187919,0.3055555556,0.5294117647,4000
+all,187,visible,old_named,precision,-0.0086486486,-0.0751058300,0.0543502296,4000
+all,187,uncapped,visible,recall,0.0671140940,0.0241887097,0.1192694783,4000
+all,187,uncapped,visible,precision,0.0127512128,0.0044320256,0.0238103047,4000
+uniform,77,visible,old_named,recall,0.4385964912,0.2708333333,0.5789473684,4000
+uniform,77,visible,old_named,precision,-0.0875000000,-0.1864239349,0.0196089993,4000
+uniform,77,uncapped,visible,recall,0.0877192982,0.0217391304,0.1587391775,4000
+uniform,77,uncapped,visible,precision,0.0135869565,0.0031441017,0.0277777778,4000
+evaluation,88,visible,old_named,recall,0.4137931034,0.2280646236,0.5901639344,4000
+evaluation,88,visible,old_named,precision,-0.0300000000,-0.1422016279,0.0857515371,4000
+evaluation,88,uncapped,visible,recall,0.0689655172,0.0000000000,0.1538732394,4000
+evaluation,88,uncapped,visible,precision,0.0141772152,0.0000000000,0.0328489321,4000

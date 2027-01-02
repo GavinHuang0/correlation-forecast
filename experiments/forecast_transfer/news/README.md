@@ -1,5 +1,7 @@
 # 5A–5B. What the news archive can tell us
 
+**Follow-up studies** [5C company and market routing](routing/README.md) and [5D chronological reference](reference/README.md) test attribution, novelty, surprise and conflict using the same archive.
+
 **Take Qwen3 4B forward for the probability-weighted features and test Qwen3-Embedding-0.6B for high-volume event tagging.** Both beat the existing FLAN extractor on matched articles. The larger gains came from training a small classifier on a frozen representation of each article. The archive often lacks a timely report naming the company in question. We need to address that before testing whether better labels improve the four correlation forecasts.
 
 [Coverage by stock and date](coverage/README.md) · [Event visibility](events/README.md) · [Benchmark audit](labels/README.md) · [Study plan](PLAN.md) · [Method and reproduction](METHOD.md) · [Verification](verification.json)

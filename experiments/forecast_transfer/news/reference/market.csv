@@ -1,0 +1,35 @@
+uid,split,lead,comparison,detail,published_et,forecast_date,age,market_candidate,restored
+47d81297457ba794,development,action,none,Senator pledges to block future Fed nominees.,2026-01-12 01:31:08-05:00,2026-01-12,7.4811111111,True,False
+60a9b8f3f283f135,development,reaction,none,Metals reach records in the wake of a Fed dispute.,2026-01-12 12:43:22-05:00,2026-01-13,20.2772222222,True,False
+07ba0a3d9cefe56b,development,reaction,inline,Futures decline before a possible court ruling. Headline CPI met forecasts.,2026-01-14 08:36:05-05:00,2026-01-14,0.3986111111,True,False
+29795e486dc7a686,development,reaction,none,Prior drawdown and position unwinding dominate. Check date against local publication time.,2026-01-21 01:42:00-05:00,2026-01-21,7.3000000000,False,False
+cd650086d3d4ece9,development,action,none,Withdrawal of a tariff threat follows a meeting with NATO leadership.,2026-01-21 18:15:43-05:00,2026-01-22,14.7380555556,True,True
+647d8a8c3bbea318,development,reaction,macro,Futures digest earlier tariff and GDP news.,2026-01-23 08:38:13-05:00,2026-01-23,0.3630555556,True,False
+0a0314b7e614788f,development,reaction,none,Futures continue reacting to a prior Fed nomination.,2026-02-02 08:42:47-05:00,2026-02-02,0.2869444444,True,False
+2159ab8de9e4ab03,development,reaction,none,Market preview updates futures after a decline.,2026-02-06 08:37:30-05:00,2026-02-06,0.3750000000,True,False
+0b6d90e3f3274813,development,reaction,company,The cited profit beat concerns Amazon.,2026-02-06 13:25:10-05:00,2026-02-09,67.5805555556,True,False
+5010015215615b48,development,context,none,Retrospective comments on Fed leadership revisit the nomination.,2026-02-10 02:42:02-05:00,2026-02-10,6.2994444444,True,False
+d1d023a62c376ec4,development,reaction,none,Divergence among major equity indices is the focus.,2026-02-26 14:10:12-05:00,2026-02-27,18.8300000000,False,False
+2bdeb753d5bedcc7,development,release,macro,The leading claim reports an upside producer price surprise.,2026-02-27 10:56:26-05:00,2026-03-02,70.0594444444,True,False
+3570142d67001300,development,context,none,A summary of job cuts and prior payroll figures challenges a public comment.,2026-03-07 09:00:44-05:00,2026-03-09,46.9877777778,True,False
+23b4bf01a2e2f46e,development,context,none,Analysis combines oil disruption with previously released employment data.,2026-03-12 11:40:00-04:00,2026-03-13,21.3333333333,True,False
+3d628944c292c153,development,reaction,none,Market snapshot before derivatives expiration.,2026-03-20 08:51:31-04:00,2026-03-20,0.1413888889,True,True
+fa34e42d5fe06102,development,action,none,Announcement of a temporary military pause drives a relief rally.,2026-03-23 13:18:06-04:00,2026-03-24,19.6983333333,True,False
+324b1bf3eb146b2d,development,reaction,none,Equity futures move after renewed military threats.,2026-03-26 08:46:05-04:00,2026-03-26,0.2319444444,True,True
+f58112ba79fdc3a0,evaluation,reaction,none,Market summary contrasts index gains and energy disruption.,2026-04-13 17:20:02-04:00,2026-04-14,15.6661111111,False,False
+18364e279d6acfe7,evaluation,reaction,none,Record index level during supply disruption.,2026-04-15 14:11:12-04:00,2026-04-16,18.8133333333,True,True
+ee38d9a1c853e437,evaluation,reaction,none,Index recovery is framed against the earlier ceasefire and economic data.,2026-04-16 09:23:38-04:00,2026-04-17,23.6061111111,True,False
+bc330abca1406e1f,evaluation,reaction,none,Small futures gains before negotiations.,2026-04-21 05:15:25-04:00,2026-04-21,3.7430555556,True,True
+3daedb1c8e78504b,evaluation,reaction,none,Index breadth and high oil prices after disrupted talks.,2026-04-27 12:09:00-04:00,2026-04-28,20.8500000000,True,False
+ae853affcaae7bcb,evaluation,reaction,none,Oil and Treasury moves ahead of a policy decision.,2026-04-29 12:34:44-04:00,2026-04-30,20.4211111111,True,False
+26fcffbaf28b6900,evaluation,reaction,none,Monthly performance recap.,2026-05-01 09:14:00-04:00,2026-05-04,71.7666666667,True,False
+5ef09ae4b8547c89,evaluation,reaction,none,Company results drive a broad technology rally.,2026-05-01 13:11:59-04:00,2026-05-04,67.8002777778,False,False
+fe84045f3494b554,evaluation,reaction,macro,Semiconductor gains accompany an upside producer price reading.,2026-05-13 13:38:46-04:00,2026-05-14,19.3538888889,True,False
+672a26f5b787765b,evaluation,reaction,company,The profit comparison concerns Cisco.,2026-05-14 17:04:08-04:00,2026-05-15,15.9311111111,False,False
+2d161909c33bc65d,evaluation,reaction,none,Week in review combines policy expectations and index gains.,2026-05-22 15:00:52-04:00,2026-05-26,89.9855555556,True,False
+38d2fe2841c5a1f9,evaluation,release,none,The leading claim is an annual inflation reading.,2026-06-10 10:39:21-04:00,2026-06-11,22.3441666667,True,False
+2a7788bf2f5012c7,evaluation,context,none,Commentary cites an extended decline in real wages.,2026-06-11 06:10:12-04:00,2026-06-11,2.8300000000,True,False
+28d6145096ed8f2e,evaluation,reaction,macro,An equity rebound fades amid inflation concerns.,2026-06-11 13:01:33-04:00,2026-06-12,19.9741666667,True,False
+2e21e8433eb51d61,evaluation,reaction,none,Rotation across industries and an oil decline.,2026-06-16 13:12:55-04:00,2026-06-17,19.7847222222,True,False
+6e0a3f7689f78359,evaluation,context,none,Historical valuation comparison around a new peak.,2026-06-30 15:12:00-04:00,,,,
+01a8fe1dc2f13cd1,evaluation,reaction,macro,Index gains accompany a downside producer price reading.,2026-07-15 09:35:00-04:00,,,,
