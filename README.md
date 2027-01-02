@@ -1,64 +1,72 @@
 # Forecasting Stock–Sector Correlation
 
-**Learning how tightly a stock moves with its sector, using market history and financial news.**
+**How closely will a stock move with its sector, and can morning news improve the forecast?**
 
-[Research design](#research-design) · [Architecture](#how-it-works) · [Results](#results) · [Get started](#get-started) · [Next improvements](#next-improvements)
+[Results](#results) · [Research design](#research-design) · [How it works](#how-it-works) · [Evaluation](#evaluation) · [Experiments](#experiments) · [Next improvements](#next-improvements) · [Get started](#get-started)
 
-A stock's relationship with its sector changes over time. Broad market news
-can move companies together; a firm-specific event can pull one company away
-from its peers. Forecasting this relationship matters for hedge construction,
-diversification, and portfolio risk.
+At 09:00 New York time, we forecast how closely each of 30 U.S. stocks will
+move with its sector exchange-traded fund (**ETF**) and with an equal-weight
+basket of its five peers (**LOO**, for *leave one out*). We estimate both
+correlations for the coming session (**T1**) and for the five sessions
+starting that morning (**T2**).
 
-This project investigates two questions: **how much of future stock–sector
-correlation can be predicted from market data, and does the meaning of
-financial news improve that forecast?** It combines interpretable statistical
-baselines, tree models, and a compact language-model-based correction in an
-auditable, chronological research pipeline.
+## Results
 
-| Universe | Price history | Forecast horizons | Quant evaluation |
-|---|---|---|---|
-| **30 U.S. stocks · 5 sectors** | **2016–June 2026** | **1 and 5 sessions** | **13 half-year test folds** |
+**Against persistence, the four selected models reduced Fisher-z mean squared
+error (MSE) by 44–45% at one session and 38–40% at five sessions.**
+Persistence carries forward the last regular session’s correlation for T1
+and the correlation over the previous five completed sessions for T2.
 
-> **Main finding:** the four selected quantitative models reduce Fisher-z
-> mean squared error by **22–39% versus persistence**. A six-feature news
-> correction reduces MSE by **1.38%** on the five-session stock/ETF target versus its
-> matched XGBoost baseline. These are retrospective development results;
-> the exact comparisons are reported below.
+### Selected quantitative models
 
-> **[Research progress](docs/forecast_progress.md) · [Roadmap](docs/forecast_roadmap.md)**
->
-> On the matched July 2024–June 2026 sample, the [frozen v1 research
-> forecasts](experiments/forecast_transfer/selection/README.md) cut Fisher-z
-> MSE by 4–5% at one session and 14–17% at five sessions versus the
-> registered quantitative forecasts. The [news study](experiments/forecast_transfer/news/README.md)
-> found better local event classifiers. Their forecasting value is still open.
-> The registered models remain unchanged.
+The root mean squared error (RMSE) columns read **persistence → frozen v1**.
+The last two columns show the MSE reduction on the Fisher-z scale
+(out-of-sample R²) and in raw correlation units.
+
+| Forecast | Selected v1 baseline | Fisher-z RMSE | Raw correlation RMSE | OOS R² | Raw MSE reduction |
+|---|---|---:|---:|---:|---:|
+| **T1 ETF** | Three-way blend (`mix_three`) | 0.4772 → **0.3549** | 0.2645 → **0.1983** | **44.68%** | 43.77% |
+| **T1 LOO** | Risk model (`hy_path252`) | 0.4864 → **0.3630** | 0.2892 → **0.2185** | **44.31%** | 42.91% |
+| **T2 ETF** | Four-way blend (`mix_four`) | 0.2710 → **0.2128** | 0.1452 → **0.1133** | **38.37%** | 39.16% |
+| **T2 LOO** | Risk model (`hy_path252`) | 0.2896 → **0.2252** | 0.1723 → **0.1334** | **39.52%** | 40.07% |
+
+From **July 2024 through June 2026**, each T1 comparison covers 501 dates
+(15,030 rows) and each T2 comparison covers 485 starts (14,550 rows).
+All four models beat persistence on both scales in every half-year and
+in every sector. We used these dates for model selection, so the results
+are retrospective.
+
+**The models still underestimate sharp increases in correlation.** Across
+23 five-session windows spanning eight [market-wide jump episodes](experiments/forecast_transfer/selection/robustness/README.md),
+the forecasts fell short by an average of 0.081 for ETF and 0.097 for LOO
+in raw correlation units.
+
+[Persistence errors](experiments/forecast_transfer/scorecard/metrics.csv) · [Model errors](experiments/forecast_transfer/selection/metrics.csv) · [Model selection](experiments/forecast_transfer/selection/README.md) · [Frozen specifications](experiments/forecast_transfer/selection/frozen/v1/manifest.json)
 
 ## Research design
 
-The prediction target is **realized correlation**: how closely a stock's
-intraday returns move with a sector reference. Two horizons and two reference
-portfolios produce four tasks:
+### What we forecast
 
-| Target | Horizon | Sector reference | What it measures |
+We follow [six stocks in each of five sectors](config/news_target_universe_30.json).
+The ETF forecast measures how closely a stock moves with a fund that could
+hedge sector exposure. The peer forecast excludes the stock from the basket
+so its own returns cannot mechanically raise the measured correlation.
+
+For example, the four forecasts for AMD use the following references and windows.
+
+| AMD forecast | Reference returns | Current session | Current + next four sessions |
 |---|---|---|---|
-| **T1 ETF** | Current session | Sector exchange-traded fund | Same-day stock/fund coupling |
-| **T1 LOO** | Current session | Equal-weight basket of the other five sector stocks | Same-day coupling to peers |
-| **T2 ETF** | Current + next four sessions | Sector exchange-traded fund | Five-session stock/fund coupling |
-| **T2 LOO** | Current + next four sessions | Equal-weight basket of the other five sector stocks | Five-session coupling to peers |
+| Sector fund | SOXX | **T1 ETF** | **T2 ETF** |
+| Peer basket | Equal weights in NVDA, INTC, MU, AVGO and QCOM | **T1 LOO** | **T2 LOO** |
 
-**LOO** means *leave one out*: the target stock is excluded from its peer
-basket. The ETF reference represents a tradable sector exposure; the LOO
-reference separates peer co-movement from the stock's own ETF membership.
+We align 15-minute returns on the official trading calendar, including early
+closes. For T2 we sum covariance and variance components over all five
+sessions and normalize once. A volatile session can therefore have more
+influence than it would in a simple average of daily correlations.
 
-Targets use aligned 15-minute regular-session returns, respecting official
-trading calendars and early closes. T2 sums covariance and variance
-components across all five sessions, then normalizes once. It is not an
-average of five daily correlations.
-
-Models learn in Fisher-z space, with correlations clipped away from the
-endpoints for numerical stability, and predictions mapped back with the
-inverse transform:
+We fit and combine forecasts on the Fisher-z scale, which gives more weight
+to errors near the limits of correlation. Clipping keeps the transform finite.
+The inverse transform returns a forecast in raw correlation units.
 
 ```math
 z_{i,t}=\mathrm{atanh}\!\left(\mathrm{clip}(\rho_{i,t},-0.995,0.995)\right),
@@ -66,233 +74,227 @@ z_{i,t}=\mathrm{atanh}\!\left(\mathrm{clip}(\rho_{i,t},-0.995,0.995)\right),
 \widehat\rho_{i,t}=\tanh(\widehat z_{i,t}).
 ```
 
+The **09:00 ET cutoff** applies to every forecast. The new overnight price
+adjustments use observations through **08:45 ET**. Some inherited features
+use bars ending at 09:00. The historical archive cannot establish when every
+bar or article version actually arrived.
+
+### What we tested
+
+The [selection study](experiments/forecast_transfer/selection/README.md)
+compared 42 specifications per target. These are the main mechanisms we
+explored, including alternatives to the four selected models.
+
+| Mechanism | How it works |
+|---|---|
+| [Correlation history](docs/methodology.md#model-ladder) | HAR combines daily, weekly and monthly history. SHAR adds downside co-movement. DCC-GARCH models changing volatility and correlation together. |
+| [Estimation](experiments/forecast_transfer/components/README.md) | Compare direct correlation forecasts from linear models and boosted trees with forecasts built from separate covariance and variance estimates. |
+| [Pooling](experiments/forecast_transfer/industry/README.md) | Combine predictions from a model trained on all stocks with predictions from one trained on a single sector. |
+| [Risk and recency](experiments/forecast_transfer/adaptation/METHOD.md) | Give recent observations or similar market conditions more weight. Select a low- or high-risk fit or blend the two as risk changes. |
+| [Calibration](experiments/forecast_transfer/calibration/README.md) | Use past forecast errors to correct recurring biases by stock, sector and proximity to earnings. Compare daily updates with half-yearly refits. |
+| [Overnight adjustments](experiments/forecast_transfer/shocks/README.md) | Revise forecasts using premarket moves in SPY, the sector fund and the stock. Test whether [macroeconomic surprises](experiments/forecast_transfer/macro/README.md) add information beyond prices. |
+| [Blending](experiments/forecast_transfer/selection/METHOD.md) | Average forecasts with different histories or calibration speeds. Compare fixed weights with weights learned from completed half-years. |
+
 ## How it works
 
-The quantitative branch learns persistent market structure. The news branch
-tests whether target-relative event information explains some of the errors
-left by an already out-of-sample quantitative forecast.
+The selected models forecast correlation directly. We freeze their predictions
+before testing whether news can explain the remaining errors.
 
 ```mermaid
 flowchart TB
-    accTitle: Correlation forecasting pipeline
-    accDescr: Market data produces four quantitative forecasts. Cached news scores become six semantic features that correct out-of-sample XGBoost forecasts for the five-session ETF target.
-    P["Market history<br/>15-minute bars + context"] --> Q["Long-Q<br/>Quantitative model ladder"]
-    Q --> F["Selected forecasts<br/>Four target-specific models"]
-    N["Financial news<br/>Headlines + descriptions"] --> L["FLAN-T5-XL<br/>Relative event scores"]
-    L --> C["Coupling6<br/>Six semantic features"]
-    Q -->|Saved OOS XGBoost forecasts| R["Elastic-Net<br/>Residual correction"]
-    C --> R
-    R --> S["RRES-C6<br/>T2 ETF research overlay"]
+    accTitle: Forecast construction and evaluation
+    accDescr: Models blend pooled and sector estimates, calibrate on past errors and adjust for overnight moves. We compare the four forecasts with persistence and test news separately.
+    H["Different lengths of price history"] --> B["Blend pooled and sector fits<br/>75% and 25%"]
+    R["Low- and high-risk models"] --> B
+    B --> C["Calibrate on past errors<br/>Protect earnings windows"]
+    C --> O["Adjust for overnight moves"]
+    O --> E["ETF forecasts<br/>Average 3 or 4 estimates"]
+    O --> L["Peer forecasts<br/>Select by risk at each horizon"]
+    E --> F["Four frozen v1 baselines"]
+    L --> F
+    D["Persistence<br/>Prior 1 or 5 sessions"] --> S["Score v1 against persistence"]
+    F --> S
+    F --> T["Test news corrections against v1"]
+    N["Event labels and<br/>industry coverage"] --> T
     classDef quant fill:#eff6ff,stroke:#2563eb,color:#172554
     classDef news fill:#fff7ed,stroke:#c2410c,color:#431407
     classDef result fill:#f0fdfa,stroke:#0f766e,color:#134e4a
-    class P,Q quant
-    class N,L,C news
-    class F,R,S result
+    class B,H,R,C,O,E,L quant
+    class N,T news
+    class F,D,S result
 ```
 
-### 1. Learn the market-data baseline
+### 1. Fit the base models
 
-**Long-Q** is the full-history quantitative experiment. Its 58,500 eligible
-stock-date rows cover 2,136 dates from December 2017 to June 2026, after a
-500-session feature warm-up. Inputs come from adjusted Alpaca SIP bars,
-market/rate series, and official release calendars.
+We fit [pooled and sector models](experiments/forecast_transfer/industry/base/README.md)
+at each horizon. The pooled forecast gets **75%** of the weight and the sector
+forecast gets **25%**. Both use regular-session correlations from the last
+[1, 5 and 21 sessions](experiments/forecast_transfer/transfer/README.md).
 
-| Feature group | Information captured |
-|---|---|
-| **Core 22** | Daily, weekly, and monthly correlation/downside states; exponential pair and sector states |
-| **Volatility and activity** | Realized volatility, relative volume, and within-sector return dispersion |
-| **Extended hours** | Overnight and premarket returns/volume, prior aftermarket state, and availability flags |
-| **Market context** | VIX, Treasury yields, and scheduled macro releases |
+| Horizon | Base estimators | Main inputs |
+|---|---|---|
+| **T1** | Elastic Net and shallow XGBoost | 59 inputs covering correlation history, volatility, trading activity, extended hours and market conditions |
+| **T2** | Lasso | 22 core correlation features plus the three regular-session measures |
 
-The model ladder compares persistence and HAR/SHAR regressions, OLS, LASSO,
-Elastic Net, shallow XGBoost, linear/tree ensembles, and a DCC-GARCH
-benchmark. HAR/SHAR summarize correlation at several time scales, including
-downside behavior; DCC-GARCH supplies a conditional-correlation benchmark.
-Regularized linear models provide compact baselines, while boosted trees
-capture nonlinear interactions. Model selection is performed separately for
-each target.
+The original price history starts in 2016. Some ETF components also use
+[prices back to 2013](experiments/forecast_transfer/extension/README.md)
+for 24 stocks. Gaps in SOXX history keep the six semiconductor stocks on
+the original window.
 
-Completed-session features are lagged. Same-day premarket data and news use
-the **09:00 ET information cutoff**; publication lags are applied to slower
-market-context sources. Missing inputs have explicit availability handling.
-See the [core feature equations](docs/bollerslev_core_features.md) and
-[additional feature definitions](docs/additional_quant_features.md).
+### 2. Calibrate and adjust the forecasts
 
-### 2. Represent news relative to the target stock
+The risk models use lagged VIX, stock volatility and peer correlation to
+[choose a lower- or higher-risk fit](experiments/forecast_transfer/adaptation/METHOD.md)
+for each stock. They update the bias estimate daily using completed forecasts.
+With a 252-session half-life, an error from 252 sessions ago receives half
+the weight of a new one.
 
-The semantic experiment uses Massive ordinary-news headlines and descriptions.
-FLAN-T5-XL scores event classes from the supplied text; numerical forecasting
-remains with the downstream statistical models. The latest experiment reuses
-**50,488 cached article inferences**, so feature redesign and forecast
-comparisons require no new language-model inference.
+We estimate [overnight adjustments](experiments/forecast_transfer/selection/hybrid/README.md)
+from earlier errors and premarket price moves. During
+[protected earnings windows](experiments/forecast_transfer/protected/README.md),
+we keep the forecast calibrated for earnings. All four models and the news
+experiments preserve those 8,744 predictions.
 
-Scores from canonical and reversed label orders are normalized within each
-order and averaged. These are **relative candidate weights**, rather than
-calibrated event probabilities. Three event families—**operating/financial**,
-**policy/corporate**, and **macro/market**—are aggregated across three
-mutually exclusive roles:
+### 3. Assemble the four baselines
 
-- **Target-specific (I):** news about the stock being forecast.
-- **Peer-specific (P):** news about another company in its sector.
-- **Common (C):** sector-wide or macro news.
+The ETF models average their components with equal weights in Fisher z.
+The peer models share a risk selection rule but train separately for each
+horizon.
 
-The resulting *SoftRoute19* representation contains nine current event/role
-masses, nine changes relative to prior history, and a no-selected-article
-flag. **Coupling6** compresses it into six predictors: common minus target-
-and peer-specific mass for each event family, plus the corresponding change
-from its historical baseline.
-
-<details>
-<summary><strong>The six-feature construction</strong></summary>
-
-For stock $`i`$, date $`t`$, role $`r`$, and event family $`k`$, let $`p_{a,k}`$
-be article $`a`$'s consensus score and $`w_{i,a,t}`$ its frozen recency and
-duplication weight. The event/role mass is
-
-```math
-M_{i,t,r,k}=
-\frac{\sum_a w_{i,a,t}\,\mathbf{1}[r_{i,a,t}=r]p_{a,k}}
-{\sum_a w_{i,a,t}}.
-```
-
-The denominator includes all selected articles and the `other_or_unclear`
-score class. For each mass, $`\Delta M`$ is its difference from a prior-only
-63-session exponentially weighted baseline with a 21-session half-life.
-The current session never enters that baseline. The six predictors are
-
-```math
-K_{i,t,k}=M_{i,t,C,k}-M_{i,t,I,k}-M_{i,t,P,k},
-\qquad
-\Delta K_{i,t,k}=\Delta M_{i,t,C,k}-\Delta M_{i,t,I,k}-\Delta M_{i,t,P,k}.
-```
-
-Three event families × two contrasts give six features. Full definitions and
-aggregation rules are in the [methodology](docs/methodology.md).
-
-</details>
-
-### 3. Correct the remaining forecast error
-
-**RRES-C6** fits an Elastic Net to earlier out-of-sample XGBoost forecast
-errors using the six semantic predictors. It adds a validation-selected
-fraction of that estimated error to the quantitative forecast:
-
-```math
-\widehat z^{\mathrm{RRES}}_{i,t}
-=\widehat z^{Q,\mathrm{long}}_{i,t}
-+\lambda\,\widehat e^{\mathrm{C6}}_{i,t},
-\qquad \lambda\in\{0,0.25,0.5,0.75,1\}.
-```
-
-This keeps the long-history quantitative model as the anchor while learning
-a small news correction from the shorter semantic sample. A shrinkage of
-zero retains the original forecast. Residual training uses only earlier
-out-of-sample errors, so the corrector never learns from in-sample quant fits.
-
-The research progressed from deterministic news counts, through hard event
-labels, to soft role-conditioned features and this compact residual model.
-The [experiment index](experiments/README.md) and
-[full comparison record](docs/results.md) retain the alternatives, ablations,
-and controls behind that selection.
+- **T1 ETF** (`mix_three`) combines the original overnight forecast, a
+  variant with 25% weight on longer history where available, and a risk
+  model with a 252-session calibration half-life.
+- **T2 ETF** (`mix_four`) combines two history blends and two risk models.
+  One blend varies the weight on longer history with prior market risk.
+  The other fixes it at 25% where available. The risk models use calibration
+  half-lives of 252 and 63 sessions.
+- **T1 LOO and T2 LOO** (`hy_path252`) use the risk model with a 252-session
+  half-life and apply the full overnight adjustment. The risk components
+  of the ETF blends apply half of their estimated adjustments.
 
 ## Evaluation
 
-The experiments follow an expanding-window design rather than random row
-splits:
-
-1. **Train on history, validate on the next six months, test on the following six months.**
-   The quant ladder has 13 outer tests from 2020-H1 to 2026-H1; the long-Q
-   semantic correction has five from 2024-H1 to 2026-H1.
-2. **Keep each date together.** All stocks on a date stay in the same
-   partition. Five-session targets crossing a partition boundary are purged.
-3. **Fit preprocessing and tuning inside the fold.** Validation selects
-   model settings and correction strength before the final test fit.
-4. **Compare matched forecasts.** Semantic confidence intervals use 2,000
-   paired moving-block resamples of whole dates, with ten-session blocks
-   kept within each outer fold.
-
-Primary selection uses Fisher-z RMSE. Raw-correlation error is also reported.
-**Out-of-sample (OOS) R²** measures the reduction in Fisher-z mean squared
-error relative to *persistence*, which carries forward the last available same-horizon
-correlation state:
+**Out-of-sample R²** measures the reduction in Fisher-z MSE relative to
+[persistence](scripts/correlation_training/training_common.py). We use the
+same formula on raw correlations for the final column of the
+[results table](#results).
 
 ```math
 R^2_{\mathrm{OOS}}=1-
-\frac{\mathrm{MSE}_{\mathrm{model}}}{\mathrm{MSE}_{\mathrm{persistence}}}.
+\frac{\mathrm{MSE}_{z,\mathrm{v1}}}{\mathrm{MSE}_{z,\mathrm{persistence}}}.
 ```
 
-The test folds also inform the final ranking of model families, so the
-selected results are development estimates. Prospective confirmation is a
-[next improvement](#next-improvements).
+To reproduce the percentages, square the RMSEs reported for
+`persistence` in the [scorecard](experiments/forecast_transfer/scorecard/metrics.csv)
+and the selected v1 models in the [selection metrics](experiments/forecast_transfer/selection/metrics.csv).
+The samples labeled `main` and `all`, respectively, cover the same rows.
 
-## Results
+1. **Move forward by half-year.** Train on earlier history, tune on the
+   preceding six months and refit before forecasting the next six months.
+   The matched comparison covers four half-years.
+2. **Match the forecasts.** Keep all stocks on a date together and exclude
+   five-session outcomes crossing a half-year boundary. Match each v1
+   prediction to persistence by target, half-year, date, sector and stock.
+   Each row has equal weight.
+3. **Check stability.** The [selection rules](experiments/forecast_transfer/selection/PLAN.md)
+   required gains across sectors and half-years and guarded against worse
+   performance on jump dates. A jump means average correlation across all
+   435 stock pairs rose by at least 0.15 from the preceding five sessions.
+   We use realized jumps only for evaluation.
 
-### Selected quantitative models
+The selection and news studies estimate uncertainty by resampling whole dates
+in 2,000 paired draws of 10-session blocks within each half-year. They repeat
+the analysis with 20-session blocks to check sensitivity.
 
-| Target | Selected model | Test rows | Fisher-z RMSE ↓ | Correlation RMSE ↓ | OOS R² ↑ |
-|---|---|---:|---:|---:|---:|
-| **T1 ETF** | XGBoost | 44,058 | **0.3577** | 0.1894 | **0.3921** |
-| **T1 LOO** | XGBoost | 44,058 | **0.3657** | 0.2118 | **0.3891** |
-| **T2 ETF** | Elastic Net / XGBoost ensemble | 42,030 | **0.2330** | 0.1180 | **0.2200** |
-| **T2 LOO** | Core-22 LASSO | 42,030 | **0.2427** | 0.1382 | **0.2404** |
+## Experiments
 
-XGBoost leads both same-day tasks; the five-session tasks favor an ensemble
-for the ETF reference and a compact linear model for the peer basket. An
-OOS R² of 0.3921 means approximately **39.21% lower MSE than persistence**.
+### Ongoing news experiments
 
-Exact metrics and model routing are recorded in the
-[active model registry](models/active/registry.json), with the complete
-[quantitative ranking](experiments/quant_training/v2/comparisons/README.md)
-available separately.
+**Better event classification brought no reliable forecast gain.** On 77
+excerpts with [AI-generated labels](experiments/forecast_transfer/news/extractors/README.md),
+event macro-F1 rose from 0.468 with the original FLAN extractor to 0.839
+with a Qwen3 4B classifier. We tested
+[31 ways to use news](experiments/forecast_transfer/news/forecast/README.md)
+on all 59,160 forecast rows, including mornings without news.
 
-### Selected news correction: RRES-C6
+The main model uses Qwen3 4B for event type and combines it with
+Qwen3-Embedding-0.6B for scope, factual status and company relevance.
+A [monthly ridge regression](experiments/forecast_transfer/news/forecast/METHOD.md)
+learns from completed v1 errors. Applying half its predicted correction raised
+Fisher-z MSE by 0.041% to 0.170% versus v1. All four 95% intervals included
+zero. The classifiers use examples from 2026 to label the historical archive.
 
-| T2 ETF comparison | Result |
-|---|---:|
-| MSE reduction versus matched long-Q XGBoost | **1.3844%** |
-| Paired 95% interval for that reduction | **[0.3429%, 2.6228%]** |
-| Folds improved | **3 of 5** |
-| Evaluation sample | **18,150 rows · 605 dates** |
-| Fisher-z RMSE | **0.2278** |
+The [five-session news experiment](experiments/forecast_transfer/news/timing/README.md)
+measures unusual industry coverage relative to the prior 63 sessions and
+the other four sectors. It uses yesterday’s coverage every morning and adds
+today’s only when prior market conditions signal a possible jump. In a
+[July–December 2026 replay](docs/forecast_progress.md) across 124 starts,
+the adjustment slightly reduced Fisher-z MSE but increased raw correlation MSE
+at all four assumed delivery delays. **All four quantitative baselines remain
+unchanged.**
 
-RRES-C6 is selected for the **T2 ETF research route**. Its matched-base
-comparison is statistically significant under the stored bootstrap, with
-the gain concentrated in the later folds. Its anchor is XGBoost; the primary
-T2 ETF model above is an ensemble evaluated on a longer sample. Their pooled
-RMSE values therefore should not be compared directly. See the
-[RRES-C6 model card](experiments/quant_deterministic_news/v4/training/models/rres_coupling6_en/RESULTS.md).
+### Downstream trading experiments
 
-### Downstream economic experiments
+**Trading research is paused.** The [five-session strategy study](experiments/spread_return/v12/README.md)
+tested whether correlation forecasts improved sector selection and stock
+picking. Strategy A uses historical correlations. Strategy B adds the earlier
+five-session ETF forecast. The hybrid uses A’s sectors and B’s stocks.
 
-**Trading research is paused while we revise the correlation forecasts.**
-The [December 2026 checkpoint](docs/trading_checkpoint.md) preserves the
-fitted A/B models, hybrid rule, pending holdout and proposed tests of
-covariance forecasts for hedging, spread risk, selection and sizing.
+On 75 stocks over 103 previously studied sessions, the hybrid earned
+**+1.76% after costs**. No portfolio passed all seven benchmark comparisons.
+The separate [stock/ETF convergence study](experiments/stock_etf_spread/v2/README.md)
+returned −2.73% annualized before costs and −9.78% at two basis points per
+side.
 
-The [five-session strategy studies](experiments/README.md#direct-spread-return-forecasts)
-compare sector-hedged long/short portfolios with matched stock and sector
-benchmarks. In [Experiment 12](experiments/spread_return/v12/README.md),
-the hybrid using A's sectors and B's stocks earned +1.76% after costs on
-75 stocks over previously studied dates. None of the portfolios passed all
-seven benchmark comparisons. The separate 2027 forward test is pending.
+### Earlier benchmarks
 
-A separate [stock/ETF convergence study](experiments/stock_etf_spread/v2/README.md)
-tests the selected quant ensemble as a trading gate. The full-history
-strategy returned **−2.73% annualized before costs** and **−9.78% at 2 basis
-points per side**. This application remains a redesign task; the forecasting
-results measure correlation accuracy, not a demonstrated profitable strategy.
+The [active registry](models/active/registry.json) preserves the original
+Long-Q models from the [13-fold study](experiments/quant_training/v2/comparisons/README.md).
+XGBoost led both T1 tasks, an Elastic Net/XGBoost blend led T2 ETF, and
+Core-22 Lasso led T2 LOO. The [RRES-C6 news correction](experiments/quant_deterministic_news/v4/training/models/rres_coupling6_en/RESULTS.md)
+reduced T2 ETF MSE by 1.38% against XGBoost on a separate sample.
+
+The [selection study](experiments/forecast_transfer/selection/README.md)
+records the intermediate models and why we froze v1. The final differences
+among close contenders were small. All four simultaneous 95% intervals for
+the improvement over the [preceding research models](experiments/forecast_transfer/scorecard/through_2c.md)
+included zero.
+
+## Next improvements
+
+### Forecasting
+
+**Catch sharp increases in correlation earlier.** The market warning missed
+both jump episodes in the July–December replay. We plan to check how well its
+probabilities predict jumps across independent episodes and investigate why
+the news adjustment helps on one error scale while hurting on the other.
+
+**Test news as it arrives.** Prospective collection began January 2, 2027.
+We record the versions received before 09:00 ET and distinguish outages from
+quiet mornings. After 65 consecutive usable mornings, the
+[validation plan](docs/forecast_roadmap.md) calls for comparing the fixed
+five-session rule with v1, yesterday’s coverage alone and deliberately
+mismatched sectors. No prospective accuracy results are available yet.
+
+### Trading
+
+**Test whether better forecasts reduce hedging risk after costs.** First hold
+stock pairs and volatility estimates fixed and compare forecast-based hedges
+with historical hedges on residual variance, turnover and costs. T2 covers
+regular hours, while a five-session trade spans four nights. We’ll start with
+intraday risk or model overnight covariance separately before testing
+[spread risk, trade selection and position sizing](docs/trading_checkpoint.md#after-revising-the-correlation-forecasts).
+
+The [independent 2027 test](docs/trading_checkpoint.md#pending-independent-test)
+keeps the original strategies fixed through June 30, with no interim scoring.
+Revised strategies need a separate evaluation period.
 
 ## Get started
 
-The repository includes source code, protocols, tests, model cards, compact
-results and the [trading baseline in JSON](models/trading/v12/checkpoint.json).
-Downloaded market/news data, generated panels and predictions, binary model
-files and credentials stay outside Git.
-
-The original forecasting workflow uses Python 3.13. The
-[trading checkpoint](docs/reproducibility.md#trading-archive) was verified on
-Python 3.12.13. Both use the CPU-capable quantitative dependencies.
+You can run the baseline tests on a CPU with Python 3.12 and the
+[quantitative dependencies](requirements-quant.txt). They use synthetic
+examples to check model combinations, time ordering, earnings protection and
+forecast matching. No provider keys or downloaded data are required.
 
 ```shell
 git clone https://github.com/GavinHuang0/correlation-forecast.git
@@ -303,10 +305,10 @@ cd correlation-forecast
 <summary><strong>Windows · PowerShell</strong></summary>
 
 ```powershell
-py -3.13 -m venv .venv-training
+py -3.12 -m venv .venv-training
 .\.venv-training\Scripts\python.exe -m pip install --upgrade pip
 .\.venv-training\Scripts\python.exe -m pip install -r requirements-quant.txt
-.\.venv-training\Scripts\python.exe -m unittest tests.test_active_forecast_registry -v
+.\.venv-training\Scripts\python.exe -m unittest discover -s tests -p "test_selection*.py" -v
 ```
 
 </details>
@@ -315,55 +317,37 @@ py -3.13 -m venv .venv-training
 <summary><strong>macOS / Linux · shell</strong></summary>
 
 ```bash
-python3.13 -m venv .venv-training
+python3.12 -m venv .venv-training
 .venv-training/bin/python -m pip install --upgrade pip
 .venv-training/bin/python -m pip install -r requirements-quant.txt
-.venv-training/bin/python -m unittest tests.test_active_forecast_registry -v
+.venv-training/bin/python -m unittest discover -s tests -p "test_selection*.py" -v
 ```
 
 </details>
 
-The verification command checks that the selected models and metrics match
-the committed experiment summaries. In your editor, select the interpreter
-inside `.venv-training`.
+To reproduce the results, start with the [data and training guide](docs/reproducibility.md)
+and [benchmark instructions](experiments/forecast_transfer/selection/METHOD.md).
+The repository includes code, protocols, tests and summary results. Provider
+data, generated predictions, model weights and credentials stay outside Git.
+Copy [`.env.example`](.env.example) to `.env` for the providers you use.
 
-For full experiment reproduction, follow the
-[data and training workflow](docs/reproducibility.md). Data acquisition needs
-provider access; copy [`.env.example`](.env.example) to `.env` and fill in the
-keys for the sources you use. FLAN-T5-XL extraction additionally requires
-CUDA-enabled PyTorch, [`requirements-flan-t5-xl.txt`](requirements-flan-t5-xl.txt),
-and the pinned model snapshot plus its verified manifest. The
-[active extractor guide](experiments/flan_t5_xl/README.md) documents that
-separate path. The v4 forecast experiments reuse cached article scores when
-available.
+Once you have the four local forecast CSVs in
+`outputs/forecast_transfer/selection/frozen/v1/`, run
+`python -m scripts.selection_benchmark` in the training environment to
+verify their hashes and row counts against the
+[v1 manifest](experiments/forecast_transfer/selection/frozen/v1/manifest.json).
+The [news reproduction guide](experiments/forecast_transfer/news/forecast/METHOD.md)
+covers the separate model weights, GPU extraction and forecast comparisons.
 
 ## Explore the repository
 
 | Start here | What you will find |
 |---|---|
-| [Methodology](docs/methodology.md) | Target equations, features, folds, semantic aggregation, and statistical tests |
-| [Detailed results](docs/results.md) | Model comparisons, ablations, controls, and selection evidence |
-| [Reproducibility](docs/reproducibility.md) | Build/train commands, artifact dependencies, hashes, and verification |
-| [Active models](models/active/README.md) | Four quantitative routes and the selected semantic overlay |
-| [Experiments](experiments/README.md) | Versioned research records, extractor studies, and economic tests |
-| [`scripts/`](scripts/) · [`config/`](config/) | Data pipelines, model code, frozen protocols, and schemas |
-| [`tests/`](tests/) · [`annotations/`](annotations/README.md) | Contract/leakage tests and public semantic reference labels |
-
-The [documentation index](docs/README.md) provides the full reading map.
-Generated artifacts are bound to recorded manifests and hashes; earlier
-experiment paths remain stable so the evidence can be traced across versions.
-
-## Next improvements
-
-- Use the [research roadmap](docs/forecast_roadmap.md) to compare news
-  revisions against the four frozen v1 forecasts on matched dates.
-- **Prospective confirmation** needs fresh dates, versioned news,
-  effective-dated universe membership and balanced coverage.
-- **News features** need to preserve company involvement in shared events,
-  distinguish new reports from repeats and pass the
-  [C6 controls](experiments/forecast_review/c6/README.md).
-- **Reusable inference** for the other forecasting routes requires saving
-  their fitted preprocessing and model state alongside the existing manifests.
-- **Trading follow-up** stays on hold. Preserve the [independent test](docs/trading_checkpoint.md#pending-independent-test)
-  and evaluate [forecast-based risk and hedging](docs/trading_checkpoint.md#after-revising-the-correlation-forecasts)
-  in separate studies.
+| [Research progress](docs/forecast_progress.md) · [Roadmap](docs/forecast_roadmap.md) | Current findings, limitations and planned tests |
+| [Quantitative selection](experiments/forecast_transfer/selection/README.md) | Model recipes, matched comparisons and stress tests |
+| [News experiments](experiments/forecast_transfer/news/README.md) | Article coverage, classification and forecast evidence |
+| [Original methodology](docs/methodology.md) · [Detailed results](docs/results.md) | Target equations, Long-Q model comparisons and the earlier news correction |
+| [Registered models](models/active/README.md) · [Registry](models/active/registry.json) | Original quantitative forecasts and the optional RRES-C6 correction |
+| [Documentation](docs/README.md) · [Experiments](experiments/README.md) | Research records, reproducibility guides and economic tests |
+| [`scripts/`](scripts/) · [`config/`](config/) | Data pipelines, models, protocols and schemas |
+| [`tests/`](tests/) · [`annotations/`](annotations/README.md) | Timing and consistency checks, plus reference labels |
