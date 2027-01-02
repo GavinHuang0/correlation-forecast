@@ -1,0 +1,1231 @@
+forecast_date,sector,stock,legacy,cohort,massive,massive_raw,alpaca_raw,alpaca_tags,alpaca,alpaca_clean,issuer_screen,without_shared_domains,strict,headline_only,added,union
+2026-05-01,Energy,COP,True,others,True,True,True,True,True,False,False,False,False,False,False,True
+2026-05-01,Energy,CVX,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-01,Energy,EOG,False,thin,False,False,False,True,False,False,False,False,False,False,False,False
+2026-05-01,Energy,MPC,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-01,Energy,SLB,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-01,Energy,XOM,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-01,Financials,BAC,False,others,False,False,True,True,True,True,True,True,False,True,True,True
+2026-05-01,Financials,C,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-01,Financials,GS,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-01,Financials,JPM,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-01,Financials,MS,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-01,Financials,WFC,False,thin,False,False,True,True,True,True,True,True,False,True,True,True
+2026-05-01,Health Care,ABBV,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-01,Health Care,AMGN,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-01,Health Care,GILD,False,thin,False,False,True,True,True,True,True,True,False,True,True,True
+2026-05-01,Health Care,JNJ,False,others,False,False,True,True,True,True,True,True,False,True,True,True
+2026-05-01,Health Care,MRK,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-01,Health Care,PFE,False,others,False,False,True,True,True,False,False,False,False,False,False,False
+2026-05-01,Industrials,BA,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-01,Industrials,CAT,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-05-01,Industrials,DE,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-01,Industrials,LMT,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-01,Industrials,UNP,False,thin,False,False,True,True,True,False,False,False,False,False,False,False
+2026-05-01,Industrials,UPS,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-01,Semiconductors,AMD,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-01,Semiconductors,AVGO,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-01,Semiconductors,INTC,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-01,Semiconductors,MU,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-01,Semiconductors,NVDA,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-01,Semiconductors,QCOM,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-04,Energy,COP,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-04,Energy,CVX,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-04,Energy,EOG,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-04,Energy,MPC,False,others,False,False,True,True,True,False,True,False,False,False,False,False
+2026-05-04,Energy,SLB,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-04,Energy,XOM,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-04,Financials,BAC,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-04,Financials,C,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-04,Financials,GS,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-04,Financials,JPM,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-04,Financials,MS,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-04,Financials,WFC,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-04,Health Care,ABBV,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-04,Health Care,AMGN,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-04,Health Care,GILD,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-04,Health Care,JNJ,False,others,False,False,True,True,True,True,True,True,False,True,True,True
+2026-05-04,Health Care,MRK,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-04,Health Care,PFE,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-05-04,Industrials,BA,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-04,Industrials,CAT,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-04,Industrials,DE,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-04,Industrials,LMT,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-04,Industrials,UNP,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-04,Industrials,UPS,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-04,Semiconductors,AMD,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-04,Semiconductors,AVGO,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-05-04,Semiconductors,INTC,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-04,Semiconductors,MU,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-04,Semiconductors,NVDA,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-04,Semiconductors,QCOM,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-05,Energy,COP,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-05,Energy,CVX,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-05,Energy,EOG,False,thin,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-05,Energy,MPC,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-05,Energy,SLB,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-05,Energy,XOM,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-05,Financials,BAC,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-05,Financials,C,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-05,Financials,GS,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-05,Financials,JPM,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-05,Financials,MS,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-05,Financials,WFC,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-05,Health Care,ABBV,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-05,Health Care,AMGN,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-05,Health Care,GILD,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-05,Health Care,JNJ,False,others,False,False,True,True,True,True,True,True,False,True,True,True
+2026-05-05,Health Care,MRK,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-05,Health Care,PFE,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-05,Industrials,BA,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-05,Industrials,CAT,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-05,Industrials,DE,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-05,Industrials,LMT,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-05,Industrials,UNP,True,thin,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-05,Industrials,UPS,True,others,True,True,True,True,True,False,False,False,False,False,False,True
+2026-05-05,Semiconductors,AMD,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-05,Semiconductors,AVGO,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-05-05,Semiconductors,INTC,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-05,Semiconductors,MU,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-05,Semiconductors,NVDA,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-05,Semiconductors,QCOM,True,thin,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-06,Energy,COP,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-06,Energy,CVX,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-06,Energy,EOG,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-06,Energy,MPC,False,others,False,False,True,True,True,True,True,True,False,True,True,True
+2026-05-06,Energy,SLB,False,others,False,False,True,True,True,True,True,True,False,True,True,True
+2026-05-06,Energy,XOM,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-06,Financials,BAC,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-06,Financials,C,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-06,Financials,GS,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-06,Financials,JPM,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-06,Financials,MS,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-06,Financials,WFC,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-06,Health Care,ABBV,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-06,Health Care,AMGN,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-06,Health Care,GILD,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-06,Health Care,JNJ,False,others,False,False,True,True,True,True,True,True,False,True,True,True
+2026-05-06,Health Care,MRK,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-06,Health Care,PFE,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-05-06,Industrials,BA,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-06,Industrials,CAT,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-06,Industrials,DE,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-06,Industrials,LMT,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-06,Industrials,UNP,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-06,Industrials,UPS,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-06,Semiconductors,AMD,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-06,Semiconductors,AVGO,True,others,True,True,True,True,True,False,False,False,False,False,False,True
+2026-05-06,Semiconductors,INTC,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-06,Semiconductors,MU,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-05-06,Semiconductors,NVDA,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-06,Semiconductors,QCOM,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-07,Energy,COP,False,others,False,False,True,True,True,True,True,True,False,True,True,True
+2026-05-07,Energy,CVX,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-07,Energy,EOG,False,thin,False,False,True,True,True,True,True,True,False,True,True,True
+2026-05-07,Energy,MPC,False,others,False,False,True,True,True,False,True,False,False,False,False,False
+2026-05-07,Energy,SLB,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-07,Energy,XOM,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-07,Financials,BAC,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-07,Financials,C,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-07,Financials,GS,False,others,False,False,True,True,True,True,True,True,False,True,True,True
+2026-05-07,Financials,JPM,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-07,Financials,MS,False,others,False,False,True,True,True,True,True,True,False,True,True,True
+2026-05-07,Financials,WFC,False,thin,False,False,True,True,True,True,True,True,False,True,True,True
+2026-05-07,Health Care,ABBV,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-07,Health Care,AMGN,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-07,Health Care,GILD,False,thin,False,False,True,True,True,True,True,False,False,True,True,True
+2026-05-07,Health Care,JNJ,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-07,Health Care,MRK,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-07,Health Care,PFE,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-05-07,Industrials,BA,False,others,False,False,True,True,True,True,True,True,False,True,True,True
+2026-05-07,Industrials,CAT,False,others,False,False,True,True,True,False,True,False,False,False,False,False
+2026-05-07,Industrials,DE,False,others,False,False,True,True,True,False,True,False,False,False,False,False
+2026-05-07,Industrials,LMT,False,others,False,False,True,True,True,True,True,True,False,True,True,True
+2026-05-07,Industrials,UNP,False,thin,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-07,Industrials,UPS,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-05-07,Semiconductors,AMD,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-05-07,Semiconductors,AVGO,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-07,Semiconductors,INTC,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-07,Semiconductors,MU,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-07,Semiconductors,NVDA,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-07,Semiconductors,QCOM,True,thin,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-08,Energy,COP,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-08,Energy,CVX,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-08,Energy,EOG,False,thin,False,False,True,True,True,False,False,False,False,False,False,False
+2026-05-08,Energy,MPC,False,others,False,False,True,True,True,False,False,False,False,False,False,False
+2026-05-08,Energy,SLB,False,others,False,False,True,True,True,False,False,False,False,False,False,False
+2026-05-08,Energy,XOM,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-08,Financials,BAC,False,others,False,False,True,True,True,True,True,True,False,True,True,True
+2026-05-08,Financials,C,False,others,False,False,True,True,True,True,True,False,True,True,True,True
+2026-05-08,Financials,GS,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-05-08,Financials,JPM,True,others,True,True,True,True,True,False,False,False,False,False,False,True
+2026-05-08,Financials,MS,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-08,Financials,WFC,False,thin,False,False,True,True,True,True,True,True,False,True,True,True
+2026-05-08,Health Care,ABBV,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-08,Health Care,AMGN,True,others,True,True,True,True,True,True,True,False,False,True,False,True
+2026-05-08,Health Care,GILD,True,thin,True,True,True,True,True,True,True,True,False,True,False,True
+2026-05-08,Health Care,JNJ,False,others,False,False,True,True,True,True,True,True,False,True,True,True
+2026-05-08,Health Care,MRK,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-08,Health Care,PFE,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-08,Industrials,BA,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-08,Industrials,CAT,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-08,Industrials,DE,False,others,False,False,True,True,True,True,True,True,False,True,True,True
+2026-05-08,Industrials,LMT,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-05-08,Industrials,UNP,False,thin,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-08,Industrials,UPS,True,others,True,True,True,True,True,False,False,False,False,False,False,True
+2026-05-08,Semiconductors,AMD,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-08,Semiconductors,AVGO,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-08,Semiconductors,INTC,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-08,Semiconductors,MU,True,others,True,True,True,True,True,False,True,False,False,False,False,True
+2026-05-08,Semiconductors,NVDA,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-08,Semiconductors,QCOM,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-11,Energy,COP,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-11,Energy,CVX,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-05-11,Energy,EOG,False,thin,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-11,Energy,MPC,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-11,Energy,SLB,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-05-11,Energy,XOM,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-05-11,Financials,BAC,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-11,Financials,C,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-11,Financials,GS,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-11,Financials,JPM,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-11,Financials,MS,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-05-11,Financials,WFC,True,thin,True,True,True,True,True,False,False,False,False,False,False,True
+2026-05-11,Health Care,ABBV,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-11,Health Care,AMGN,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-05-11,Health Care,GILD,False,thin,False,False,True,True,True,True,True,True,False,True,True,True
+2026-05-11,Health Care,JNJ,False,others,False,False,True,True,True,False,False,False,False,False,False,False
+2026-05-11,Health Care,MRK,True,others,True,True,True,True,True,False,False,False,False,False,False,True
+2026-05-11,Health Care,PFE,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-05-11,Industrials,BA,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-11,Industrials,CAT,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-05-11,Industrials,DE,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-11,Industrials,LMT,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-11,Industrials,UNP,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-11,Industrials,UPS,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-05-11,Semiconductors,AMD,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-11,Semiconductors,AVGO,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-11,Semiconductors,INTC,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-05-11,Semiconductors,MU,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-11,Semiconductors,NVDA,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-11,Semiconductors,QCOM,False,thin,False,False,True,True,True,False,False,False,False,False,False,False
+2026-05-12,Energy,COP,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-12,Energy,CVX,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-05-12,Energy,EOG,False,thin,False,False,False,True,False,False,False,False,False,False,False,False
+2026-05-12,Energy,MPC,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-12,Energy,SLB,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-12,Energy,XOM,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-12,Financials,BAC,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-12,Financials,C,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-12,Financials,GS,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-12,Financials,JPM,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-05-12,Financials,MS,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-12,Financials,WFC,False,thin,False,False,True,True,True,True,True,False,False,True,True,True
+2026-05-12,Health Care,ABBV,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-05-12,Health Care,AMGN,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-12,Health Care,GILD,False,thin,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-12,Health Care,JNJ,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-05-12,Health Care,MRK,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-12,Health Care,PFE,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-12,Industrials,BA,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-12,Industrials,CAT,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-12,Industrials,DE,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-12,Industrials,LMT,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-05-12,Industrials,UNP,True,thin,True,True,True,True,True,False,False,False,False,False,False,True
+2026-05-12,Industrials,UPS,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-12,Semiconductors,AMD,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-12,Semiconductors,AVGO,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-05-12,Semiconductors,INTC,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-05-12,Semiconductors,MU,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-12,Semiconductors,NVDA,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-12,Semiconductors,QCOM,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-13,Energy,COP,False,others,False,False,True,True,True,False,False,False,False,False,False,False
+2026-05-13,Energy,CVX,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-13,Energy,EOG,False,thin,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-13,Energy,MPC,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-13,Energy,SLB,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-13,Energy,XOM,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-13,Financials,BAC,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-13,Financials,C,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-13,Financials,GS,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-13,Financials,JPM,True,others,True,True,True,True,True,False,False,False,False,False,False,True
+2026-05-13,Financials,MS,False,others,False,False,True,True,True,True,True,True,False,True,True,True
+2026-05-13,Financials,WFC,False,thin,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-13,Health Care,ABBV,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-13,Health Care,AMGN,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-13,Health Care,GILD,True,thin,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-13,Health Care,JNJ,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-13,Health Care,MRK,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-13,Health Care,PFE,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-05-13,Industrials,BA,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-13,Industrials,CAT,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-13,Industrials,DE,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-05-13,Industrials,LMT,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-05-13,Industrials,UNP,False,thin,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-13,Industrials,UPS,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-13,Semiconductors,AMD,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-05-13,Semiconductors,AVGO,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-05-13,Semiconductors,INTC,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-05-13,Semiconductors,MU,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-13,Semiconductors,NVDA,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-13,Semiconductors,QCOM,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-14,Energy,COP,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-14,Energy,CVX,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-14,Energy,EOG,False,thin,False,False,True,True,True,False,True,False,False,False,False,False
+2026-05-14,Energy,MPC,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-14,Energy,SLB,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-14,Energy,XOM,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-14,Financials,BAC,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-14,Financials,C,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-14,Financials,GS,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-05-14,Financials,JPM,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-14,Financials,MS,False,others,False,False,True,True,True,True,True,False,True,True,True,True
+2026-05-14,Financials,WFC,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-14,Health Care,ABBV,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-14,Health Care,AMGN,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-14,Health Care,GILD,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-14,Health Care,JNJ,False,others,False,False,True,True,True,True,True,True,False,True,True,True
+2026-05-14,Health Care,MRK,False,others,False,False,True,True,True,True,True,False,False,True,True,True
+2026-05-14,Health Care,PFE,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-14,Industrials,BA,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-14,Industrials,CAT,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-14,Industrials,DE,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-14,Industrials,LMT,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-14,Industrials,UNP,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-14,Industrials,UPS,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-14,Semiconductors,AMD,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-14,Semiconductors,AVGO,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-14,Semiconductors,INTC,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-14,Semiconductors,MU,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-14,Semiconductors,NVDA,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-14,Semiconductors,QCOM,False,thin,False,False,True,True,True,True,True,False,True,True,True,True
+2026-05-15,Energy,COP,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-15,Energy,CVX,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-15,Energy,EOG,False,thin,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-15,Energy,MPC,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-15,Energy,SLB,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-15,Energy,XOM,False,others,False,False,True,True,True,False,False,False,False,False,False,False
+2026-05-15,Financials,BAC,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-15,Financials,C,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-15,Financials,GS,False,others,False,False,True,True,True,True,True,False,True,True,True,True
+2026-05-15,Financials,JPM,False,others,False,False,True,True,True,True,True,True,False,True,True,True
+2026-05-15,Financials,MS,False,others,False,False,True,True,True,True,True,False,True,True,True,True
+2026-05-15,Financials,WFC,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-15,Health Care,ABBV,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-15,Health Care,AMGN,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-05-15,Health Care,GILD,False,thin,False,False,True,True,True,False,False,False,False,False,False,False
+2026-05-15,Health Care,JNJ,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-05-15,Health Care,MRK,False,others,False,False,True,True,True,True,True,False,True,True,True,True
+2026-05-15,Health Care,PFE,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-05-15,Industrials,BA,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-05-15,Industrials,CAT,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-15,Industrials,DE,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-15,Industrials,LMT,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-15,Industrials,UNP,False,thin,False,False,True,True,True,False,False,False,False,False,False,False
+2026-05-15,Industrials,UPS,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-15,Semiconductors,AMD,True,others,True,True,True,False,True,True,True,True,True,False,False,True
+2026-05-15,Semiconductors,AVGO,True,others,True,True,True,True,True,False,False,False,False,False,False,True
+2026-05-15,Semiconductors,INTC,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-15,Semiconductors,MU,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-15,Semiconductors,NVDA,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-15,Semiconductors,QCOM,True,thin,True,True,True,True,True,False,False,False,False,False,False,True
+2026-05-18,Energy,COP,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-18,Energy,CVX,True,others,True,True,True,True,True,False,True,False,False,False,False,True
+2026-05-18,Energy,EOG,False,thin,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-18,Energy,MPC,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-18,Energy,SLB,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-05-18,Energy,XOM,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-18,Financials,BAC,True,others,True,True,True,False,True,False,False,False,False,False,False,True
+2026-05-18,Financials,C,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-18,Financials,GS,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-18,Financials,JPM,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-18,Financials,MS,False,others,False,False,True,True,True,True,True,True,False,True,True,True
+2026-05-18,Financials,WFC,True,thin,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-18,Health Care,ABBV,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-18,Health Care,AMGN,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-18,Health Care,GILD,False,thin,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-18,Health Care,JNJ,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-05-18,Health Care,MRK,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-18,Health Care,PFE,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-18,Industrials,BA,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-18,Industrials,CAT,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-18,Industrials,DE,False,others,False,False,True,True,True,True,True,True,False,True,True,True
+2026-05-18,Industrials,LMT,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-18,Industrials,UNP,False,thin,False,False,True,True,True,False,False,False,False,False,False,False
+2026-05-18,Industrials,UPS,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-18,Semiconductors,AMD,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-18,Semiconductors,AVGO,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-18,Semiconductors,INTC,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-18,Semiconductors,MU,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-05-18,Semiconductors,NVDA,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-18,Semiconductors,QCOM,False,thin,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-19,Energy,COP,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-05-19,Energy,CVX,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-19,Energy,EOG,False,thin,False,False,False,True,False,False,False,False,False,False,False,False
+2026-05-19,Energy,MPC,True,others,True,True,True,True,True,False,False,False,False,False,False,True
+2026-05-19,Energy,SLB,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-19,Energy,XOM,True,others,True,True,True,True,True,False,False,False,False,False,False,True
+2026-05-19,Financials,BAC,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-19,Financials,C,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-19,Financials,GS,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-19,Financials,JPM,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-19,Financials,MS,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-19,Financials,WFC,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-19,Health Care,ABBV,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-05-19,Health Care,AMGN,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-05-19,Health Care,GILD,False,thin,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-19,Health Care,JNJ,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-05-19,Health Care,MRK,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-19,Health Care,PFE,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-19,Industrials,BA,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-19,Industrials,CAT,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-05-19,Industrials,DE,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-19,Industrials,LMT,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-19,Industrials,UNP,True,thin,True,True,False,False,False,False,False,False,False,False,False,True
+2026-05-19,Industrials,UPS,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-05-19,Semiconductors,AMD,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-05-19,Semiconductors,AVGO,True,others,True,True,True,True,True,True,True,False,True,True,False,True
+2026-05-19,Semiconductors,INTC,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-19,Semiconductors,MU,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-05-19,Semiconductors,NVDA,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-19,Semiconductors,QCOM,False,thin,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-20,Energy,COP,False,others,False,False,True,True,True,True,True,True,False,True,True,True
+2026-05-20,Energy,CVX,False,others,False,False,True,True,True,False,False,False,False,False,False,False
+2026-05-20,Energy,EOG,False,thin,False,False,True,True,True,True,True,True,False,True,True,True
+2026-05-20,Energy,MPC,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-20,Energy,SLB,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-05-20,Energy,XOM,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-20,Financials,BAC,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-20,Financials,C,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-20,Financials,GS,True,others,True,True,True,True,True,False,False,False,False,False,False,True
+2026-05-20,Financials,JPM,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-20,Financials,MS,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-20,Financials,WFC,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-20,Health Care,ABBV,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-05-20,Health Care,AMGN,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-20,Health Care,GILD,False,thin,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-20,Health Care,JNJ,True,others,True,True,True,True,True,False,False,False,False,False,False,True
+2026-05-20,Health Care,MRK,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-20,Health Care,PFE,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-20,Industrials,BA,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-20,Industrials,CAT,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-20,Industrials,DE,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-20,Industrials,LMT,False,others,False,False,True,True,True,False,False,False,False,False,False,False
+2026-05-20,Industrials,UNP,False,thin,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-20,Industrials,UPS,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-20,Semiconductors,AMD,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-05-20,Semiconductors,AVGO,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-05-20,Semiconductors,INTC,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-05-20,Semiconductors,MU,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-05-20,Semiconductors,NVDA,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-20,Semiconductors,QCOM,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-21,Energy,COP,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-21,Energy,CVX,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-05-21,Energy,EOG,False,thin,False,False,False,True,False,False,False,False,False,False,False,False
+2026-05-21,Energy,MPC,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-21,Energy,SLB,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-21,Energy,XOM,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-21,Financials,BAC,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-21,Financials,C,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-21,Financials,GS,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-21,Financials,JPM,True,others,True,True,True,True,True,True,True,True,False,False,False,True
+2026-05-21,Financials,MS,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-21,Financials,WFC,True,thin,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-21,Health Care,ABBV,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-21,Health Care,AMGN,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-21,Health Care,GILD,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-21,Health Care,JNJ,False,others,False,False,True,True,True,False,False,False,False,False,False,False
+2026-05-21,Health Care,MRK,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-21,Health Care,PFE,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-21,Industrials,BA,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-21,Industrials,CAT,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-21,Industrials,DE,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-21,Industrials,LMT,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-21,Industrials,UNP,False,thin,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-21,Industrials,UPS,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-21,Semiconductors,AMD,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-05-21,Semiconductors,AVGO,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-21,Semiconductors,INTC,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-21,Semiconductors,MU,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-21,Semiconductors,NVDA,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-21,Semiconductors,QCOM,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-22,Energy,COP,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-22,Energy,CVX,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-22,Energy,EOG,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-22,Energy,MPC,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-22,Energy,SLB,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-22,Energy,XOM,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-22,Financials,BAC,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-22,Financials,C,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-22,Financials,GS,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-05-22,Financials,JPM,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-22,Financials,MS,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-22,Financials,WFC,False,thin,False,False,True,True,True,True,True,True,False,True,True,True
+2026-05-22,Health Care,ABBV,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-22,Health Care,AMGN,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-22,Health Care,GILD,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-22,Health Care,JNJ,False,others,False,False,True,True,True,True,True,True,True,False,True,True
+2026-05-22,Health Care,MRK,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-22,Health Care,PFE,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-22,Industrials,BA,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-22,Industrials,CAT,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-22,Industrials,DE,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-05-22,Industrials,LMT,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-05-22,Industrials,UNP,False,thin,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-22,Industrials,UPS,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-22,Semiconductors,AMD,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-22,Semiconductors,AVGO,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-22,Semiconductors,INTC,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-05-22,Semiconductors,MU,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-05-22,Semiconductors,NVDA,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-22,Semiconductors,QCOM,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-26,Energy,COP,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-26,Energy,CVX,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-26,Energy,EOG,False,thin,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-26,Energy,MPC,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-26,Energy,SLB,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-05-26,Energy,XOM,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-26,Financials,BAC,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-26,Financials,C,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-26,Financials,GS,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-26,Financials,JPM,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-05-26,Financials,MS,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-26,Financials,WFC,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-26,Health Care,ABBV,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-26,Health Care,AMGN,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-26,Health Care,GILD,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-26,Health Care,JNJ,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-05-26,Health Care,MRK,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-05-26,Health Care,PFE,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-26,Industrials,BA,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-26,Industrials,CAT,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-26,Industrials,DE,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-05-26,Industrials,LMT,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-26,Industrials,UNP,False,thin,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-26,Industrials,UPS,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-26,Semiconductors,AMD,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-26,Semiconductors,AVGO,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-26,Semiconductors,INTC,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-26,Semiconductors,MU,True,others,True,True,True,True,True,True,True,False,False,True,False,True
+2026-05-26,Semiconductors,NVDA,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-26,Semiconductors,QCOM,True,thin,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-27,Energy,COP,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-27,Energy,CVX,False,others,False,False,True,True,True,True,True,True,False,True,True,True
+2026-05-27,Energy,EOG,False,thin,False,False,True,True,True,False,True,False,False,False,False,False
+2026-05-27,Energy,MPC,False,others,False,False,True,True,True,True,True,True,False,True,True,True
+2026-05-27,Energy,SLB,False,others,False,False,True,True,True,True,True,True,False,True,True,True
+2026-05-27,Energy,XOM,False,others,False,False,True,False,True,True,True,True,True,False,True,True
+2026-05-27,Financials,BAC,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-27,Financials,C,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-27,Financials,GS,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-27,Financials,JPM,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-27,Financials,MS,False,others,False,False,True,True,True,True,True,True,False,True,True,True
+2026-05-27,Financials,WFC,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-27,Health Care,ABBV,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-27,Health Care,AMGN,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-05-27,Health Care,GILD,False,thin,False,False,True,True,True,True,True,True,False,True,True,True
+2026-05-27,Health Care,JNJ,False,others,False,False,True,True,True,True,True,True,False,True,True,True
+2026-05-27,Health Care,MRK,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-27,Health Care,PFE,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-27,Industrials,BA,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-27,Industrials,CAT,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-27,Industrials,DE,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-05-27,Industrials,LMT,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-27,Industrials,UNP,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-27,Industrials,UPS,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-27,Semiconductors,AMD,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-27,Semiconductors,AVGO,True,others,True,True,True,True,True,True,True,False,True,True,False,True
+2026-05-27,Semiconductors,INTC,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-27,Semiconductors,MU,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-05-27,Semiconductors,NVDA,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-27,Semiconductors,QCOM,True,thin,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-28,Energy,COP,False,others,False,False,True,True,True,True,True,True,False,True,True,True
+2026-05-28,Energy,CVX,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-28,Energy,EOG,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-28,Energy,MPC,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-28,Energy,SLB,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-28,Energy,XOM,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-28,Financials,BAC,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-05-28,Financials,C,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-28,Financials,GS,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-05-28,Financials,JPM,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-28,Financials,MS,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-28,Financials,WFC,False,thin,False,False,True,True,True,True,True,True,False,True,True,True
+2026-05-28,Health Care,ABBV,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-28,Health Care,AMGN,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-28,Health Care,GILD,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-28,Health Care,JNJ,False,others,False,False,True,True,True,True,True,True,False,True,True,True
+2026-05-28,Health Care,MRK,False,others,False,False,True,True,False,False,False,False,False,False,False,False
+2026-05-28,Health Care,PFE,False,others,False,False,True,True,True,False,False,False,False,False,False,False
+2026-05-28,Industrials,BA,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-28,Industrials,CAT,False,others,False,False,True,True,True,False,False,False,False,False,False,False
+2026-05-28,Industrials,DE,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-28,Industrials,LMT,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-28,Industrials,UNP,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-28,Industrials,UPS,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-28,Semiconductors,AMD,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-05-28,Semiconductors,AVGO,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-28,Semiconductors,INTC,True,others,True,True,True,True,True,True,True,False,True,True,False,True
+2026-05-28,Semiconductors,MU,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-05-28,Semiconductors,NVDA,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-28,Semiconductors,QCOM,True,thin,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-29,Energy,COP,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-29,Energy,CVX,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-29,Energy,EOG,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-29,Energy,MPC,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-29,Energy,SLB,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-29,Energy,XOM,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-29,Financials,BAC,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-05-29,Financials,C,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-05-29,Financials,GS,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-29,Financials,JPM,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-29,Financials,MS,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-29,Financials,WFC,False,thin,False,False,True,True,True,True,True,True,False,True,True,True
+2026-05-29,Health Care,ABBV,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-29,Health Care,AMGN,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-29,Health Care,GILD,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-29,Health Care,JNJ,False,others,False,False,True,True,True,True,True,True,False,True,True,True
+2026-05-29,Health Care,MRK,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-29,Health Care,PFE,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-29,Industrials,BA,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-29,Industrials,CAT,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-29,Industrials,DE,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-05-29,Industrials,LMT,False,others,False,False,True,True,True,True,True,True,False,True,True,True
+2026-05-29,Industrials,UNP,True,thin,True,True,True,True,True,False,False,False,False,False,False,True
+2026-05-29,Industrials,UPS,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-05-29,Semiconductors,AMD,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-29,Semiconductors,AVGO,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-05-29,Semiconductors,INTC,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-29,Semiconductors,MU,True,others,True,True,True,True,True,False,False,False,False,False,False,True
+2026-05-29,Semiconductors,NVDA,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-05-29,Semiconductors,QCOM,True,thin,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-01,Energy,COP,False,others,False,False,True,True,True,False,True,False,False,False,False,False
+2026-06-01,Energy,CVX,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-01,Energy,EOG,False,thin,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-01,Energy,MPC,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-01,Energy,SLB,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-01,Energy,XOM,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-01,Financials,BAC,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-06-01,Financials,C,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-06-01,Financials,GS,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-01,Financials,JPM,True,others,True,True,True,True,True,False,False,False,False,False,False,True
+2026-06-01,Financials,MS,False,others,False,False,True,True,True,True,True,True,False,True,True,True
+2026-06-01,Financials,WFC,False,thin,False,False,True,True,True,True,True,True,False,True,True,True
+2026-06-01,Health Care,ABBV,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-01,Health Care,AMGN,False,others,False,False,True,True,True,False,True,False,False,False,False,False
+2026-06-01,Health Care,GILD,False,thin,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-01,Health Care,JNJ,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-06-01,Health Care,MRK,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-01,Health Care,PFE,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-01,Industrials,BA,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-01,Industrials,CAT,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-01,Industrials,DE,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-01,Industrials,LMT,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-06-01,Industrials,UNP,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-01,Industrials,UPS,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-06-01,Semiconductors,AMD,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-01,Semiconductors,AVGO,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-01,Semiconductors,INTC,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-01,Semiconductors,MU,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-01,Semiconductors,NVDA,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-01,Semiconductors,QCOM,True,thin,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-02,Energy,COP,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-02,Energy,CVX,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-02,Energy,EOG,False,thin,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-02,Energy,MPC,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-02,Energy,SLB,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-02,Energy,XOM,False,others,False,False,True,True,True,False,False,False,False,False,False,False
+2026-06-02,Financials,BAC,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-06-02,Financials,C,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-02,Financials,GS,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-06-02,Financials,JPM,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-02,Financials,MS,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-02,Financials,WFC,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-02,Health Care,ABBV,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-02,Health Care,AMGN,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-02,Health Care,GILD,False,thin,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-02,Health Care,JNJ,True,others,True,True,True,True,True,False,False,False,False,False,False,True
+2026-06-02,Health Care,MRK,False,others,False,False,True,True,True,True,True,True,False,True,True,True
+2026-06-02,Health Care,PFE,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-06-02,Industrials,BA,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-02,Industrials,CAT,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-02,Industrials,DE,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-02,Industrials,LMT,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-02,Industrials,UNP,False,thin,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-02,Industrials,UPS,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-02,Semiconductors,AMD,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-06-02,Semiconductors,AVGO,True,others,True,True,True,True,True,True,True,False,True,True,False,True
+2026-06-02,Semiconductors,INTC,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-02,Semiconductors,MU,True,others,True,True,True,True,True,False,False,False,False,False,False,True
+2026-06-02,Semiconductors,NVDA,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-02,Semiconductors,QCOM,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-03,Energy,COP,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-03,Energy,CVX,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-03,Energy,EOG,False,thin,False,False,True,True,True,True,True,True,False,True,True,True
+2026-06-03,Energy,MPC,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-03,Energy,SLB,False,others,False,False,True,False,True,False,False,False,False,False,False,False
+2026-06-03,Energy,XOM,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-03,Financials,BAC,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-03,Financials,C,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-03,Financials,GS,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-06-03,Financials,JPM,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-03,Financials,MS,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-03,Financials,WFC,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-03,Health Care,ABBV,False,others,False,False,True,True,True,False,False,False,False,False,False,False
+2026-06-03,Health Care,AMGN,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-03,Health Care,GILD,True,thin,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-03,Health Care,JNJ,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-06-03,Health Care,MRK,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-03,Health Care,PFE,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-03,Industrials,BA,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-03,Industrials,CAT,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-03,Industrials,DE,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-03,Industrials,LMT,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-03,Industrials,UNP,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-03,Industrials,UPS,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-03,Semiconductors,AMD,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-06-03,Semiconductors,AVGO,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-06-03,Semiconductors,INTC,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-03,Semiconductors,MU,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-03,Semiconductors,NVDA,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-06-03,Semiconductors,QCOM,True,thin,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-04,Energy,COP,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-04,Energy,CVX,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-04,Energy,EOG,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-04,Energy,MPC,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-04,Energy,SLB,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-06-04,Energy,XOM,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-04,Financials,BAC,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-04,Financials,C,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-04,Financials,GS,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-04,Financials,JPM,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-04,Financials,MS,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-04,Financials,WFC,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-04,Health Care,ABBV,False,others,False,False,True,True,True,True,True,True,False,True,True,True
+2026-06-04,Health Care,AMGN,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-04,Health Care,GILD,False,thin,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-04,Health Care,JNJ,True,others,True,True,True,True,True,False,False,False,False,False,False,True
+2026-06-04,Health Care,MRK,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-04,Health Care,PFE,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-04,Industrials,BA,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-04,Industrials,CAT,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-04,Industrials,DE,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-04,Industrials,LMT,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-04,Industrials,UNP,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-04,Industrials,UPS,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-04,Semiconductors,AMD,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-06-04,Semiconductors,AVGO,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-04,Semiconductors,INTC,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-06-04,Semiconductors,MU,True,others,True,True,True,True,True,False,False,False,False,False,False,True
+2026-06-04,Semiconductors,NVDA,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-04,Semiconductors,QCOM,True,thin,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-05,Energy,COP,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-05,Energy,CVX,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-05,Energy,EOG,False,thin,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-05,Energy,MPC,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-05,Energy,SLB,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-06-05,Energy,XOM,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-05,Financials,BAC,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-05,Financials,C,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-05,Financials,GS,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-05,Financials,JPM,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-06-05,Financials,MS,True,others,True,True,True,True,True,False,False,False,False,False,False,True
+2026-06-05,Financials,WFC,False,thin,False,False,True,True,True,True,True,True,False,True,True,True
+2026-06-05,Health Care,ABBV,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-05,Health Care,AMGN,False,others,False,False,True,True,True,False,False,False,False,False,False,False
+2026-06-05,Health Care,GILD,False,thin,False,False,True,True,True,False,False,False,False,False,False,False
+2026-06-05,Health Care,JNJ,False,others,False,False,True,True,True,True,True,True,False,True,True,True
+2026-06-05,Health Care,MRK,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-05,Health Care,PFE,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-05,Industrials,BA,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-05,Industrials,CAT,False,others,False,False,False,True,False,False,False,False,False,False,False,False
+2026-06-05,Industrials,DE,False,others,False,False,False,True,False,False,False,False,False,False,False,False
+2026-06-05,Industrials,LMT,False,others,False,False,True,True,True,False,False,False,False,False,False,False
+2026-06-05,Industrials,UNP,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-05,Industrials,UPS,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-05,Semiconductors,AMD,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-06-05,Semiconductors,AVGO,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-06-05,Semiconductors,INTC,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-05,Semiconductors,MU,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-05,Semiconductors,NVDA,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-05,Semiconductors,QCOM,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-08,Energy,COP,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-08,Energy,CVX,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-08,Energy,EOG,False,thin,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-08,Energy,MPC,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-08,Energy,SLB,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-08,Energy,XOM,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-08,Financials,BAC,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-08,Financials,C,False,others,False,False,True,True,True,True,True,True,False,True,True,True
+2026-06-08,Financials,GS,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-08,Financials,JPM,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-08,Financials,MS,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-06-08,Financials,WFC,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-08,Health Care,ABBV,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-08,Health Care,AMGN,False,others,False,False,True,True,True,True,True,True,False,True,True,True
+2026-06-08,Health Care,GILD,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-08,Health Care,JNJ,False,others,False,False,True,True,True,True,True,True,False,True,True,True
+2026-06-08,Health Care,MRK,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-08,Health Care,PFE,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-08,Industrials,BA,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-08,Industrials,CAT,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-08,Industrials,DE,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-08,Industrials,LMT,False,others,False,False,True,True,True,False,False,False,False,False,False,False
+2026-06-08,Industrials,UNP,False,thin,False,False,True,True,True,False,False,False,False,False,False,False
+2026-06-08,Industrials,UPS,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-06-08,Semiconductors,AMD,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-08,Semiconductors,AVGO,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-08,Semiconductors,INTC,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-08,Semiconductors,MU,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-08,Semiconductors,NVDA,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-08,Semiconductors,QCOM,True,thin,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-09,Energy,COP,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-09,Energy,CVX,False,others,False,False,True,True,True,False,False,False,False,False,False,False
+2026-06-09,Energy,EOG,False,thin,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-09,Energy,MPC,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-09,Energy,SLB,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-09,Energy,XOM,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-09,Financials,BAC,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-09,Financials,C,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-09,Financials,GS,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-09,Financials,JPM,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-09,Financials,MS,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-09,Financials,WFC,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-09,Health Care,ABBV,False,others,False,False,True,True,True,True,True,True,False,True,True,True
+2026-06-09,Health Care,AMGN,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-09,Health Care,GILD,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-09,Health Care,JNJ,False,others,False,False,True,True,True,True,True,True,False,True,True,True
+2026-06-09,Health Care,MRK,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-09,Health Care,PFE,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-09,Industrials,BA,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-09,Industrials,CAT,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-09,Industrials,DE,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-09,Industrials,LMT,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-09,Industrials,UNP,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-09,Industrials,UPS,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-09,Semiconductors,AMD,True,others,True,True,True,True,True,False,False,False,False,False,False,True
+2026-06-09,Semiconductors,AVGO,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-09,Semiconductors,INTC,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-09,Semiconductors,MU,True,others,True,True,True,True,True,False,False,False,False,False,False,True
+2026-06-09,Semiconductors,NVDA,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-09,Semiconductors,QCOM,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-10,Energy,COP,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-06-10,Energy,CVX,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-10,Energy,EOG,False,thin,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-10,Energy,MPC,False,others,False,False,True,True,True,True,True,True,False,True,True,True
+2026-06-10,Energy,SLB,False,others,False,False,True,True,True,True,True,True,False,True,True,True
+2026-06-10,Energy,XOM,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-06-10,Financials,BAC,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-10,Financials,C,False,others,False,False,True,True,True,True,True,True,False,True,True,True
+2026-06-10,Financials,GS,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-10,Financials,JPM,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-10,Financials,MS,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-10,Financials,WFC,False,thin,False,False,True,True,True,True,True,True,False,True,True,True
+2026-06-10,Health Care,ABBV,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-10,Health Care,AMGN,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-10,Health Care,GILD,True,thin,True,True,True,True,True,True,True,True,False,True,False,True
+2026-06-10,Health Care,JNJ,False,others,False,False,True,True,True,True,True,True,False,True,True,True
+2026-06-10,Health Care,MRK,True,others,True,True,True,True,True,False,False,False,False,False,False,True
+2026-06-10,Health Care,PFE,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-10,Industrials,BA,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-10,Industrials,CAT,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-10,Industrials,DE,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-10,Industrials,LMT,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-10,Industrials,UNP,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-10,Industrials,UPS,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-10,Semiconductors,AMD,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-10,Semiconductors,AVGO,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-10,Semiconductors,INTC,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-06-10,Semiconductors,MU,True,others,True,True,True,True,True,True,True,False,True,True,False,True
+2026-06-10,Semiconductors,NVDA,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-10,Semiconductors,QCOM,True,thin,True,True,True,True,True,True,True,True,False,True,False,True
+2026-06-11,Energy,COP,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-11,Energy,CVX,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-06-11,Energy,EOG,False,thin,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-11,Energy,MPC,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-11,Energy,SLB,False,others,False,False,True,True,True,True,True,True,False,True,True,True
+2026-06-11,Energy,XOM,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-06-11,Financials,BAC,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-11,Financials,C,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-11,Financials,GS,True,others,True,True,True,True,True,False,False,False,False,False,False,True
+2026-06-11,Financials,JPM,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-06-11,Financials,MS,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-11,Financials,WFC,True,thin,True,True,True,True,True,True,True,True,False,True,False,True
+2026-06-11,Health Care,ABBV,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-11,Health Care,AMGN,False,others,False,False,True,True,True,False,False,False,False,False,False,False
+2026-06-11,Health Care,GILD,False,thin,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-11,Health Care,JNJ,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-06-11,Health Care,MRK,False,others,False,False,True,True,True,False,False,False,False,False,False,False
+2026-06-11,Health Care,PFE,False,others,False,False,True,True,True,True,True,True,True,False,True,True
+2026-06-11,Industrials,BA,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-11,Industrials,CAT,True,others,True,True,True,True,True,False,False,False,False,False,False,True
+2026-06-11,Industrials,DE,False,others,False,False,False,True,False,False,False,False,False,False,False,False
+2026-06-11,Industrials,LMT,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-11,Industrials,UNP,False,thin,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-11,Industrials,UPS,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-11,Semiconductors,AMD,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-11,Semiconductors,AVGO,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-06-11,Semiconductors,INTC,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-06-11,Semiconductors,MU,True,others,True,True,True,True,True,True,True,False,True,True,False,True
+2026-06-11,Semiconductors,NVDA,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-11,Semiconductors,QCOM,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-12,Energy,COP,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-12,Energy,CVX,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-12,Energy,EOG,False,thin,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-12,Energy,MPC,False,others,False,False,True,True,True,False,False,False,False,False,False,False
+2026-06-12,Energy,SLB,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-06-12,Energy,XOM,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-12,Financials,BAC,True,others,True,True,True,True,True,False,True,False,False,False,False,True
+2026-06-12,Financials,C,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-12,Financials,GS,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-12,Financials,JPM,False,others,False,False,True,True,True,True,True,True,False,True,True,True
+2026-06-12,Financials,MS,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-12,Financials,WFC,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-12,Health Care,ABBV,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-12,Health Care,AMGN,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-12,Health Care,GILD,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-12,Health Care,JNJ,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-06-12,Health Care,MRK,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-12,Health Care,PFE,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-12,Industrials,BA,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-12,Industrials,CAT,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-06-12,Industrials,DE,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-12,Industrials,LMT,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-12,Industrials,UNP,False,thin,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-12,Industrials,UPS,False,others,False,False,True,True,True,True,True,True,True,False,True,True
+2026-06-12,Semiconductors,AMD,True,others,True,True,True,True,True,False,True,False,False,False,False,True
+2026-06-12,Semiconductors,AVGO,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-12,Semiconductors,INTC,True,others,True,True,True,True,True,False,True,False,False,False,False,True
+2026-06-12,Semiconductors,MU,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-06-12,Semiconductors,NVDA,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-12,Semiconductors,QCOM,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-15,Energy,COP,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-15,Energy,CVX,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-15,Energy,EOG,False,thin,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-15,Energy,MPC,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-15,Energy,SLB,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-15,Energy,XOM,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-15,Financials,BAC,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-15,Financials,C,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-15,Financials,GS,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-15,Financials,JPM,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-15,Financials,MS,False,others,False,False,True,True,True,True,True,True,False,True,True,True
+2026-06-15,Financials,WFC,True,thin,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-15,Health Care,ABBV,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-15,Health Care,AMGN,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-15,Health Care,GILD,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-15,Health Care,JNJ,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-06-15,Health Care,MRK,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-15,Health Care,PFE,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-06-15,Industrials,BA,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-15,Industrials,CAT,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-15,Industrials,DE,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-15,Industrials,LMT,False,others,False,False,True,True,True,True,True,True,False,True,True,True
+2026-06-15,Industrials,UNP,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-15,Industrials,UPS,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-15,Semiconductors,AMD,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-15,Semiconductors,AVGO,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-06-15,Semiconductors,INTC,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-15,Semiconductors,MU,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-06-15,Semiconductors,NVDA,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-15,Semiconductors,QCOM,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-16,Energy,COP,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-16,Energy,CVX,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-16,Energy,EOG,False,thin,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-16,Energy,MPC,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-16,Energy,SLB,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-06-16,Energy,XOM,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-16,Financials,BAC,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-16,Financials,C,True,others,True,True,True,True,True,False,False,False,False,False,False,True
+2026-06-16,Financials,GS,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-16,Financials,JPM,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-16,Financials,MS,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-16,Financials,WFC,True,thin,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-16,Health Care,ABBV,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-16,Health Care,AMGN,False,others,False,False,True,True,True,True,True,True,False,True,True,True
+2026-06-16,Health Care,GILD,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-16,Health Care,JNJ,False,others,False,False,True,True,True,False,False,False,False,False,False,False
+2026-06-16,Health Care,MRK,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-16,Health Care,PFE,False,others,False,False,True,True,True,False,False,False,False,False,False,False
+2026-06-16,Industrials,BA,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-16,Industrials,CAT,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-06-16,Industrials,DE,False,others,False,False,False,True,False,False,False,False,False,False,False,False
+2026-06-16,Industrials,LMT,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-16,Industrials,UNP,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-16,Industrials,UPS,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-16,Semiconductors,AMD,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-16,Semiconductors,AVGO,True,others,True,True,True,True,True,True,True,False,True,True,False,True
+2026-06-16,Semiconductors,INTC,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-16,Semiconductors,MU,True,others,True,True,True,True,True,False,False,False,False,False,False,True
+2026-06-16,Semiconductors,NVDA,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-16,Semiconductors,QCOM,True,thin,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-17,Energy,COP,False,others,False,False,True,True,True,True,True,True,True,False,True,True
+2026-06-17,Energy,CVX,False,others,False,False,True,True,True,True,True,True,True,False,True,True
+2026-06-17,Energy,EOG,False,thin,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-17,Energy,MPC,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-17,Energy,SLB,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-17,Energy,XOM,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-17,Financials,BAC,False,others,False,False,True,True,True,True,True,True,False,True,True,True
+2026-06-17,Financials,C,False,others,False,False,True,False,True,True,True,True,True,True,True,True
+2026-06-17,Financials,GS,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-17,Financials,JPM,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-17,Financials,MS,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-17,Financials,WFC,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-17,Health Care,ABBV,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-17,Health Care,AMGN,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-17,Health Care,GILD,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-17,Health Care,JNJ,False,others,False,False,True,True,True,False,False,False,False,False,False,False
+2026-06-17,Health Care,MRK,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-17,Health Care,PFE,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-17,Industrials,BA,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-17,Industrials,CAT,False,others,False,False,True,True,True,True,True,True,False,True,True,True
+2026-06-17,Industrials,DE,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-17,Industrials,LMT,False,others,False,False,True,True,True,True,True,True,False,True,True,True
+2026-06-17,Industrials,UNP,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-17,Industrials,UPS,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-17,Semiconductors,AMD,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-06-17,Semiconductors,AVGO,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-17,Semiconductors,INTC,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-17,Semiconductors,MU,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-17,Semiconductors,NVDA,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-17,Semiconductors,QCOM,True,thin,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-18,Energy,COP,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-18,Energy,CVX,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-18,Energy,EOG,False,thin,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-18,Energy,MPC,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-18,Energy,SLB,False,others,False,False,True,True,True,True,True,True,False,True,True,True
+2026-06-18,Energy,XOM,False,others,False,False,True,True,True,False,False,False,False,False,False,False
+2026-06-18,Financials,BAC,False,others,False,False,True,True,True,True,True,True,False,True,True,True
+2026-06-18,Financials,C,True,others,True,True,True,False,True,False,False,False,False,False,False,True
+2026-06-18,Financials,GS,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-18,Financials,JPM,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-18,Financials,MS,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-18,Financials,WFC,False,thin,False,False,True,True,True,True,True,False,False,True,True,True
+2026-06-18,Health Care,ABBV,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-18,Health Care,AMGN,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-18,Health Care,GILD,False,thin,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-18,Health Care,JNJ,False,others,False,False,True,True,True,True,True,True,False,True,True,True
+2026-06-18,Health Care,MRK,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-18,Health Care,PFE,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-18,Industrials,BA,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-18,Industrials,CAT,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-18,Industrials,DE,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-18,Industrials,LMT,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-18,Industrials,UNP,False,thin,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-18,Industrials,UPS,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-18,Semiconductors,AMD,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-06-18,Semiconductors,AVGO,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-06-18,Semiconductors,INTC,True,others,True,True,True,True,True,False,False,False,False,False,False,True
+2026-06-18,Semiconductors,MU,True,others,True,True,True,True,True,False,False,False,False,False,False,True
+2026-06-18,Semiconductors,NVDA,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-18,Semiconductors,QCOM,True,thin,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-22,Energy,COP,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-22,Energy,CVX,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-22,Energy,EOG,False,thin,False,False,True,True,True,True,True,True,False,True,True,True
+2026-06-22,Energy,MPC,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-22,Energy,SLB,False,others,False,False,True,True,True,False,False,False,False,False,False,False
+2026-06-22,Energy,XOM,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-22,Financials,BAC,True,others,True,True,True,True,True,False,False,False,False,False,False,True
+2026-06-22,Financials,C,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-22,Financials,GS,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-22,Financials,JPM,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-06-22,Financials,MS,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-22,Financials,WFC,False,thin,False,False,True,True,True,True,True,True,False,True,True,True
+2026-06-22,Health Care,ABBV,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-22,Health Care,AMGN,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-22,Health Care,GILD,False,thin,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-22,Health Care,JNJ,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-06-22,Health Care,MRK,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-06-22,Health Care,PFE,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-22,Industrials,BA,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-22,Industrials,CAT,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-06-22,Industrials,DE,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-22,Industrials,LMT,True,others,True,True,True,True,True,False,False,False,False,False,False,True
+2026-06-22,Industrials,UNP,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-22,Industrials,UPS,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-22,Semiconductors,AMD,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-22,Semiconductors,AVGO,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-22,Semiconductors,INTC,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-22,Semiconductors,MU,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-22,Semiconductors,NVDA,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-22,Semiconductors,QCOM,True,thin,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-23,Energy,COP,False,others,False,False,True,True,True,False,False,False,False,False,False,False
+2026-06-23,Energy,CVX,True,others,True,True,True,True,True,False,False,False,False,False,False,True
+2026-06-23,Energy,EOG,False,thin,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-23,Energy,MPC,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-23,Energy,SLB,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-06-23,Energy,XOM,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-23,Financials,BAC,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-23,Financials,C,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-23,Financials,GS,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-23,Financials,JPM,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-23,Financials,MS,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-23,Financials,WFC,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-23,Health Care,ABBV,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-23,Health Care,AMGN,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-23,Health Care,GILD,False,thin,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-23,Health Care,JNJ,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-23,Health Care,MRK,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-23,Health Care,PFE,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-23,Industrials,BA,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-23,Industrials,CAT,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-23,Industrials,DE,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-23,Industrials,LMT,False,others,False,False,True,True,True,True,True,True,False,True,True,True
+2026-06-23,Industrials,UNP,False,thin,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-23,Industrials,UPS,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-23,Semiconductors,AMD,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-06-23,Semiconductors,AVGO,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-06-23,Semiconductors,INTC,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-23,Semiconductors,MU,True,others,True,True,True,True,True,False,False,False,False,False,False,True
+2026-06-23,Semiconductors,NVDA,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-23,Semiconductors,QCOM,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-24,Energy,COP,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-24,Energy,CVX,True,others,True,True,True,True,True,False,False,False,False,False,False,True
+2026-06-24,Energy,EOG,False,thin,False,False,True,True,True,False,True,False,False,False,False,False
+2026-06-24,Energy,MPC,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-24,Energy,SLB,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-24,Energy,XOM,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-24,Financials,BAC,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-24,Financials,C,False,others,False,False,True,False,True,True,True,True,True,False,True,True
+2026-06-24,Financials,GS,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-24,Financials,JPM,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-24,Financials,MS,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-24,Financials,WFC,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-24,Health Care,ABBV,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-06-24,Health Care,AMGN,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-06-24,Health Care,GILD,False,thin,False,False,True,True,True,True,True,True,True,False,True,True
+2026-06-24,Health Care,JNJ,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-24,Health Care,MRK,False,others,False,False,True,True,True,True,True,True,False,True,True,True
+2026-06-24,Health Care,PFE,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-24,Industrials,BA,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-24,Industrials,CAT,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-24,Industrials,DE,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-24,Industrials,LMT,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-24,Industrials,UNP,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-24,Industrials,UPS,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-24,Semiconductors,AMD,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-24,Semiconductors,AVGO,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-06-24,Semiconductors,INTC,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-06-24,Semiconductors,MU,True,others,True,True,True,True,True,False,False,False,False,False,False,True
+2026-06-24,Semiconductors,NVDA,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-24,Semiconductors,QCOM,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-25,Energy,COP,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-25,Energy,CVX,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-25,Energy,EOG,False,thin,False,False,True,True,True,False,False,False,False,False,False,False
+2026-06-25,Energy,MPC,False,others,False,False,False,True,False,False,False,False,False,False,False,False
+2026-06-25,Energy,SLB,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-25,Energy,XOM,False,others,False,False,True,True,True,True,True,True,False,True,True,True
+2026-06-25,Financials,BAC,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-25,Financials,C,True,others,True,True,True,False,True,False,False,False,False,False,False,True
+2026-06-25,Financials,GS,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-25,Financials,JPM,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-25,Financials,MS,False,others,False,False,True,True,True,True,True,True,False,True,True,True
+2026-06-25,Financials,WFC,True,thin,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-25,Health Care,ABBV,False,others,False,False,True,True,True,True,True,True,True,False,True,True
+2026-06-25,Health Care,AMGN,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-25,Health Care,GILD,False,thin,False,False,True,True,True,True,True,False,True,True,True,True
+2026-06-25,Health Care,JNJ,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-25,Health Care,MRK,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-25,Health Care,PFE,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-25,Industrials,BA,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-25,Industrials,CAT,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-06-25,Industrials,DE,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-25,Industrials,LMT,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-25,Industrials,UNP,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-25,Industrials,UPS,False,others,False,False,True,True,True,False,False,False,False,False,False,False
+2026-06-25,Semiconductors,AMD,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-06-25,Semiconductors,AVGO,True,others,True,True,True,True,True,True,True,False,True,True,False,True
+2026-06-25,Semiconductors,INTC,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-25,Semiconductors,MU,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-25,Semiconductors,NVDA,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-25,Semiconductors,QCOM,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-26,Energy,COP,False,others,False,False,True,True,True,False,False,False,False,False,False,False
+2026-06-26,Energy,CVX,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-26,Energy,EOG,False,thin,False,False,False,True,False,False,False,False,False,False,False,False
+2026-06-26,Energy,MPC,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-26,Energy,SLB,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-26,Energy,XOM,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-26,Financials,BAC,False,others,False,False,True,True,True,True,True,True,False,True,True,True
+2026-06-26,Financials,C,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-26,Financials,GS,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-26,Financials,JPM,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-26,Financials,MS,False,others,False,False,True,True,True,True,True,True,False,True,True,True
+2026-06-26,Financials,WFC,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-26,Health Care,ABBV,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-26,Health Care,AMGN,False,others,False,False,True,True,True,True,True,True,True,False,True,True
+2026-06-26,Health Care,GILD,False,thin,False,False,True,True,True,True,True,True,True,False,True,True
+2026-06-26,Health Care,JNJ,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-06-26,Health Care,MRK,False,others,False,False,True,True,True,False,False,False,False,False,False,False
+2026-06-26,Health Care,PFE,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-26,Industrials,BA,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-26,Industrials,CAT,False,others,False,False,True,True,True,True,True,True,False,True,True,True
+2026-06-26,Industrials,DE,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-26,Industrials,LMT,False,others,False,False,True,True,True,True,True,True,False,True,True,True
+2026-06-26,Industrials,UNP,False,thin,False,False,True,True,True,False,True,False,False,False,False,False
+2026-06-26,Industrials,UPS,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-26,Semiconductors,AMD,False,others,False,False,True,True,True,True,True,False,True,True,True,True
+2026-06-26,Semiconductors,AVGO,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-06-26,Semiconductors,INTC,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-26,Semiconductors,MU,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-26,Semiconductors,NVDA,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-26,Semiconductors,QCOM,True,thin,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-29,Energy,COP,True,others,True,True,True,True,True,False,False,False,False,False,False,True
+2026-06-29,Energy,CVX,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-06-29,Energy,EOG,False,thin,False,False,True,True,True,False,False,False,False,False,False,False
+2026-06-29,Energy,MPC,False,others,False,False,True,True,True,True,True,True,False,True,True,True
+2026-06-29,Energy,SLB,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-06-29,Energy,XOM,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-29,Financials,BAC,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-29,Financials,C,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-29,Financials,GS,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-29,Financials,JPM,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-06-29,Financials,MS,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-29,Financials,WFC,False,thin,False,False,True,True,True,True,True,True,False,True,True,True
+2026-06-29,Health Care,ABBV,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-29,Health Care,AMGN,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-29,Health Care,GILD,False,thin,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-29,Health Care,JNJ,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-06-29,Health Care,MRK,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-29,Health Care,PFE,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-06-29,Industrials,BA,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-29,Industrials,CAT,False,others,False,False,True,True,True,False,False,False,False,False,False,False
+2026-06-29,Industrials,DE,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-29,Industrials,LMT,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-29,Industrials,UNP,False,thin,False,False,True,True,True,False,False,False,False,False,False,False
+2026-06-29,Industrials,UPS,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-29,Semiconductors,AMD,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-06-29,Semiconductors,AVGO,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-29,Semiconductors,INTC,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-29,Semiconductors,MU,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-06-29,Semiconductors,NVDA,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-29,Semiconductors,QCOM,True,thin,True,True,True,True,True,True,True,True,False,True,False,True
+2026-06-30,Energy,COP,False,others,False,False,True,True,True,False,False,False,False,False,False,False
+2026-06-30,Energy,CVX,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-30,Energy,EOG,False,thin,False,False,True,True,True,False,False,False,False,False,False,False
+2026-06-30,Energy,MPC,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-30,Energy,SLB,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-30,Energy,XOM,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-30,Financials,BAC,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-30,Financials,C,False,others,False,False,True,True,True,True,True,True,False,True,True,True
+2026-06-30,Financials,GS,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-06-30,Financials,JPM,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-30,Financials,MS,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-30,Financials,WFC,True,thin,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-30,Health Care,ABBV,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-30,Health Care,AMGN,True,others,True,True,True,True,True,False,True,False,False,False,False,True
+2026-06-30,Health Care,GILD,False,thin,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-30,Health Care,JNJ,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-30,Health Care,MRK,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-30,Health Care,PFE,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-30,Industrials,BA,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-30,Industrials,CAT,True,others,True,True,False,False,False,False,False,False,False,False,False,True
+2026-06-30,Industrials,DE,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-30,Industrials,LMT,False,others,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-30,Industrials,UNP,False,thin,False,False,True,True,True,True,True,True,True,True,True,True
+2026-06-30,Industrials,UPS,False,others,False,False,False,False,False,False,False,False,False,False,False,False
+2026-06-30,Semiconductors,AMD,True,others,True,True,True,False,True,False,False,False,False,False,False,True
+2026-06-30,Semiconductors,AVGO,True,others,True,True,True,True,True,True,True,False,True,True,False,True
+2026-06-30,Semiconductors,INTC,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-30,Semiconductors,MU,True,others,True,True,True,True,True,True,True,True,False,True,False,True
+2026-06-30,Semiconductors,NVDA,True,others,True,True,True,True,True,True,True,True,True,True,False,True
+2026-06-30,Semiconductors,QCOM,False,thin,False,False,True,True,True,True,True,True,True,True,True,True

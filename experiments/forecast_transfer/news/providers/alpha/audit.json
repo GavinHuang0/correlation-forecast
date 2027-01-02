@@ -1,0 +1,28 @@
+{
+  "files": {
+    "config/news_deterministic_v2_static_rules.json": "3f507da8ebbee8c2237962ea24c6bb62c66050b0e11d1f0c3cc6a988adcccd66",
+    "config/news_target_universe_30.json": "18075f33e372e47cd4cddfc33936435797bff682bc55ad5ee927f50704b286c8",
+    "data/features/news_deterministic/massive_v1/normalized_articles.csv.gz": "9d20803816f8cf63fe02b0b4d6e95ce3f3df735f3ef71a930904e80c6928d220",
+    "data/prices/alpaca/calendar/2016-01-01_2026-06-30.json": "941056352b9ef21db689ea91787e6903f2ebb65017301ddfa1f518c6887c42e0",
+    "data/raw/alpha_vantage_news/news_2024_ticker_AMD.json": "d40dd7ce85318c2f188f08997784423b247795fceb054c0ba456377f9340074f",
+    "data/raw/alpha_vantage_news/news_2024_ticker_AVGO.json": "ac9f01cb2edd844c413a76687898fea8552b38582078bc95af97a2d2db3bf427",
+    "data/raw/alpha_vantage_news/news_2024_ticker_INTC.json": "8f8e178bd0d46c2b28cc719786b01a16750d2502853437a51c434647bda94f38",
+    "data/raw/alpha_vantage_news/news_2024_ticker_MU.json": "7e521ed54ab3d2d4a40bbc56e3fa75121433096eed5015a147acb615711a0678",
+    "data/raw/alpha_vantage_news/news_2024_ticker_NVDA.json": "895bfe5d88e7abe9cf766273e653d218f7b06d3475616779ae0e8a047079f965",
+    "data/raw/alpha_vantage_news/postcutoff_overlap_v1/manifest.json": "838c0e92a7f727295e9c704b264bd82b6e34ed0ade374304df840d1275c20a6e",
+    "experiments/forecast_transfer/news/coverage/audit.json": "762878c85598f24ffbc4b92a3644c8a5d9ee5e7ceee8594b6944544c804342db",
+    "experiments/forecast_transfer/news/providers/alpha/access.json": "f072aba7f97ac2ff524d367cf482dbca0e904eb82785d09af3232f83ae2daf8a",
+    "experiments/forecast_transfer/news/providers/alpha/coverage.csv": "17672a2aa02a56eaa12ad470bf59fb3f11785e04ad3307f193b3cb5ca3c8b085",
+    "experiments/forecast_transfer/news/providers/alpha/decisions.csv": "e212bc97760402f2a9f1e017642db8827f17a089f511e8f444d56310122935be",
+    "experiments/forecast_transfer/news/providers/alpha/panel.csv": "8e7a9b2a86dc7b55a16219786e24ba15da1a09279088d4a1567ab434011c314c",
+    "experiments/forecast_transfer/news/providers/alpha/relevance.csv": "b36e3632e06178ef7e1d74dd6b76b1a8f08793d8b89862b4b0c175459dbd7c3b",
+    "experiments/forecast_transfer/news/providers/alpha/review.csv": "07771078fdae514eb87e69d7602ae5d5ec104eec2c548d6ad7d7f37d0eac1094",
+    "experiments/forecast_transfer/news/providers/alpha/sources.csv": "aa1e49129d4b4f697b354e837cdfcd3876d067b626b5cac722847339d95a06a4",
+    "experiments/forecast_transfer/news/routing/audit.json": "4cef536bf8b8a331be6730d198726e98b747ae01c1c8cf9c46bf7bce4e1ac287",
+    "outputs/forecast_transfer/news/providers/alpha/packet.txt": "07fd85e6881a3b667c0e11bf4f1513acab8198f71ee07554bc6b9d07448bd5da",
+    "outputs/forecast_transfer/news/routing/daily.parquet": "3621c46f2c78e04500118bcb57191587e1802b5bf39ea23355412fdbc79a8f67",
+    "scripts/news5_alpha.py": "a02e4135f7ad8e07a2561058e8ff262ecdcecbb753a8dab32a734e6968fe674f"
+  },
+  "historical_receipt_verified": false,
+  "versions_verified": false
+}

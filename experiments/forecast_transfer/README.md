@@ -31,6 +31,9 @@ and timing, then compares local models for event and company classification.
 The [5C router](news/routing/README.md) preserves company involvement in shared
 reports. The [5D reference](news/reference/README.md) checks incoming stories
 against earlier reports and tests whether the router retains central firms.
+The [5E comparison](news/extractors/README.md) measures event, scope and
+company classification on later stories. The [5F study](news/providers/README.md)
+checks additional news and issuer disclosures on the same forecast mornings.
 
 **Use regular-session history in the next direct forecasts. Keep the post-earnings terms. Test recency weighting on ETFs with a short list of fixed alternatives.** The component and broad market-condition models gave no consistent incremental benefit.
 

@@ -1,0 +1,14 @@
+{
+  "files": {
+    "experiments/forecast_transfer/news/providers/alpaca/daily.csv": "de6504326f4f46a48f423a4a9ced8e34ba3ddffdc4934d5c6da0ea6742635729",
+    "experiments/forecast_transfer/news/providers/joint.csv": "0e4f07da7ae653018b09ce69f74bb45c4d3fed43379d59bdcfb07398c16066ae",
+    "experiments/forecast_transfer/selection/frozen/v1/manifest.json": "9b1d6475e75b66e629bf0da9146b44af83db4e7bc5a00ed1c9a15ce3bf200a7c",
+    "outputs/forecast_transfer/news/providers/filings/flags.parquet": "8d75b0ae4b8864ad93fff9391f5b60b820cdd3494af47e934d4e61ace5ac7abf",
+    "outputs/forecast_transfer/news/routing/daily.parquet": "3621c46f2c78e04500118bcb57191587e1802b5bf39ea23355412fdbc79a8f67",
+    "outputs/forecast_transfer/selection/frozen/v1/t1_etf.csv": "ac5e5cc844909fcd30ba173d490e986ea29572d5f45c7583502ea11865c5471f",
+    "outputs/forecast_transfer/selection/frozen/v1/t1_loo.csv": "03c2c4d0b50234232c12752ea654e4616425e21a0a71f8bd5995e2b4e9e05fad",
+    "outputs/forecast_transfer/selection/frozen/v1/t2_etf.csv": "555fd502bf398a0752aa76a92bc2f2366b730aaee5f36a02974f27a23fde73ab",
+    "outputs/forecast_transfer/selection/frozen/v1/t2_loo.csv": "73e18d09b3d6593c8971f5cce0cc0181f5f90cfc8edec6d545185db6cde6be3f",
+    "scripts/news5f_joint.py": "d8773351eec5f2bfea5069e8617072d69a881e989384d7a10c32796642f02943"
+  }
+}

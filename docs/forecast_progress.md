@@ -1,4 +1,4 @@
-# Correlation forecast research through 5D
+# Correlation forecast research through 5F
 
 **The largest gains came at five sessions.** The frozen v1 forecasts cut mean squared error on Fisher-transformed correlations by 14–17% at five sessions and 4–5% at one session. They still underestimate sharp market-wide increases. The news experiments have identified better article classifiers. Their effect on forecast error remains untested.
 
@@ -30,5 +30,9 @@ The [matched comparisons](../experiments/forecast_transfer/selection/chosen.csv)
 **5C.** The [new router](../experiments/forecast_transfer/news/routing/README.md) preserves explicit company involvement within shared stories. It recovered 1,601 one-session and 1,549 five-session stock-days for the company stream. A separate queue recovered all 291 SPY-only omissions. The extra headlines covered two additional one-session jumps and no five-session jumps.
 
 **5D.** The [new reference](../experiments/forecast_transfer/news/reference/README.md) covers 320 excerpts from four publishers. On 241 exact input matches the revised route recovered 139 of 149 central company links, up from 76. Most of the market-wide candidates described market reactions. The labels are AI judgments, with 80 duplicate reviews. The primary 5E partition separates 160 development articles from 133 later examples after removing cross-period groups.
+
+**5E.** On the [133 later articles](../experiments/forecast_transfer/news/extractors/README.md), averaging Qwen3 4B and Qwen3-Embedding-0.6B probabilities yielded 0.680 mean macro-F1 across event, scope and factual status. The 4B model alone scored 0.649 overall and led on event type. On the 77 identical inputs with archived FLAN scores, event macro-F1 rose from 0.468 to 0.839 with a classifier trained on the earlier Qwen3 4B representations. The blend missed all four previews. Distinguishing repeats from updates remains unreliable.
+
+**5F.** [Additional sources](../experiments/forecast_transfer/news/providers/README.md) varied in depth and timeliness. With earnings excluded, 8-K filings added 300 one-session and 294 five-session stock-days to the two-year comparison. A narrower overnight screen added 104 at each horizon. In May–June 2026, Fiscal.ai via Alpaca increased one-session company-name coverage from 44.7% to 79.4%. Some reports recapped events weeks earlier. The account provided too little history for the full comparison. Alpha Vantage required paid access and a review of its limited cache did not warrant a purchase.
 
 The [frozen research benchmarks](../experiments/forecast_transfer/selection/frozen/v1/manifest.json) remain separate from the [active registry](../models/active/registry.json). [Trading](trading_checkpoint.md) remains paused and the independent 2027 holdout remains sealed. See the [research roadmap](forecast_roadmap.md) for the next tests.

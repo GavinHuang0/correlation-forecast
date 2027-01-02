@@ -1,0 +1,50 @@
+{
+  "files": {
+    "config/news_deterministic_v2_static_rules.json": "3f507da8ebbee8c2237962ea24c6bb62c66050b0e11d1f0c3cc6a988adcccd66",
+    "config/news_target_universe_30.json": "18075f33e372e47cd4cddfc33936435797bff682bc55ad5ee927f50704b286c8",
+    "data/external/earnings_calendar/events.csv": "2ca4ecd562b41e577041701103e877f083d32543d447d6f7d680eb950fc2fd81",
+    "data/features/news_deterministic/massive_v1/normalized_articles.csv.gz": "9d20803816f8cf63fe02b0b4d6e95ce3f3df735f3ef71a930904e80c6928d220",
+    "data/prices/alpaca/calendar/2016-01-01_2026-06-30.json": "941056352b9ef21db689ea91787e6903f2ebb65017301ddfa1f518c6887c42e0",
+    "data/raw/alpaca_news/news5_pilot/2024-10/complete.json": "9d9f2317c20c93d17816d298c4cc87eea7144eb62b26bcd3e0e1230c0793aff7",
+    "data/raw/alpaca_news/news5_pilot/2025-04/complete.json": "e0a82ef5cfc4fe3ed0656627696686bbf7c2fbd18e43c8c96d81803975633b3a",
+    "data/raw/alpaca_news/news5_pilot/2025-10/complete.json": "ffd0ce7d49a6032ed3bfa72d0c5cff815a3d1e5bc9b6a6ddf1a5748cd9822e83",
+    "data/raw/alpaca_news/news5_pilot/2026-03/complete.json": "cb95425c892e6e5ca6be77d24051638678bf8b9a10200e53a2d78ea582573167",
+    "data/raw/alpaca_news/news5_pilot/2026-04/complete.json": "6f1fc7841d9df30217d95357a46bb86021108ee3681e7872d308632c914a18a4",
+    "data/raw/alpaca_news/news5_pilot/2026-tail/complete.json": "a062b852516e3a4f0c6e32f265d6b4bd4cfad988b64fedec073f2fa86dbe3286",
+    "data/raw/alpaca_news/news5_pilot/probe.json": "d0a5b25f91015d9da1e54c94e08e3436d61825a585d9aa23b2a2d7af716d7e64",
+    "experiments/forecast_transfer/news/providers/alpaca/articles.csv": "245943e7cedf57b6988dd360c7a8761ba01f7a3f071229ca7e82663c2eb68af6",
+    "experiments/forecast_transfer/news/providers/alpaca/coverage.csv": "2eab3b61423025f8708bd5c07ccf5e1ce6da5f1f1784e7573c4735c6b9d95cc8",
+    "experiments/forecast_transfer/news/providers/alpaca/daily.csv": "de6504326f4f46a48f423a4a9ced8e34ba3ddffdc4934d5c6da0ea6742635729",
+    "experiments/forecast_transfer/news/providers/alpaca/days.csv": "45bb96bd208c82a10524d22b9897cd24bd6643855bc92647924de196698af8ae",
+    "experiments/forecast_transfer/news/providers/alpaca/domains.csv": "3f1b847db638c6ac25ce51574903c00ea971f028faef949b9db34d9a575f0558",
+    "experiments/forecast_transfer/news/providers/alpaca/earnings.csv": "788b974590862ec08ad6373a7e5a95a0b9241c3a6f6b692c3ba599ed7963279e",
+    "experiments/forecast_transfer/news/providers/alpaca/publishers.csv": "b637759b70b00ec92b4ddc6fb851e72c2c69ec3bb31c6173b0b98890fa0d3201",
+    "experiments/forecast_transfer/news/providers/alpaca/readings.psv": "d6f4b8a74d8b98050d84269682872656f9df72ac7a106c8e3a69405688807e78",
+    "experiments/forecast_transfer/news/providers/alpaca/review.csv": "55c82a65f57d1c1ecd2f67c36e80ad343cac8cbe249e3d1f70aa74122640579d",
+    "experiments/forecast_transfer/news/providers/alpaca/windows.csv": "93d9af2814c004b55edcbe848e6cee175f79bf5b466ad9bec3c5503b1220a766",
+    "outputs/forecast_transfer/news/providers/alpaca/matched.parquet": "3ede22324182a5c4414d66b0bd66d5244a1d52fd5d7874cf2a2ed54af69f48c9",
+    "outputs/forecast_transfer/news/providers/alpaca/review.txt": "0d1ed4456b796c5ee06bbb2c954f8f610aaed267c4215c6ff0c28309e509da75",
+    "outputs/forecast_transfer/news/routing/daily.parquet": "3621c46f2c78e04500118bcb57191587e1802b5bf39ea23355412fdbc79a8f67",
+    "scripts/news5_alpaca.py": "1e5d1f96b12b902e862394da96718d1730eed2713b18dfb6089d49d99b9da623",
+    "scripts/news5_alpaca_fetch.py": "c95223b768db49f5bcbabb6b9d1a2b687676b39fbefdf3360f44b287b8328f62"
+  },
+  "first_receipt_verified": false,
+  "human_review": false,
+  "probe": {
+    "count": 1,
+    "created": "2026-04-29T02:31:18Z",
+    "first": "2026-04-29T02:31:18Z",
+    "request": {
+      "end": "2026-06-30",
+      "limit": 1,
+      "sort": "asc",
+      "start": "2015-01-01"
+    },
+    "source": "fiscal.ai"
+  },
+  "review_rows": 63,
+  "sources": [
+    "fiscal.ai"
+  ],
+  "version_history_verified": false
+}

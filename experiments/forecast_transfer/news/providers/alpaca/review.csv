@@ -1,0 +1,64 @@
+label,stock,day,source,tag,headline,nearest_massive,nearest_fiscal,category,reason
+ABBV-122241782,ABBV,2026-05-14,globenewswire.com,True,True,0.1132015749,0.3929971758,issuer,Early clinical readout
+AMD-122299402,AMD,2026-06-26,globenewswire.com,True,True,0.2279168382,0.2268018280,routine,Product award
+AMGN-122218137,AMGN,2026-05-05,prnewswire.com,True,True,0.0885571835,0.2049656626,issuer,Manufacturing capacity investment
+AVGO-122253997,AVGO,2026-05-22,bitdigest.substack.com,True,True,0.0856596732,0.1177325892,issuer,Research partnership funding
+BA-122236439,BA,2026-05-11,intellectia.ai,True,True,0.0685148999,0.1493017805,routine,Local charitable contribution
+BAC-122222038,BAC,2026-05-05,timesofindia.indiatimes.com,True,True,0.1047514284,0.2290224776,intermediary,Bank research on labor outlook
+C-122226787,C,2026-05-06,tradingview.com,True,True,0.1073083729,0.1464270271,intermediary,Underwriter for another issuer
+CAT-122232802,CAT,2026-05-08,news.futunn.com,True,True,0.0303562142,0.1277246387,routine,Competition for workforce development
+COP-122239830,COP,2026-05-14,intellectia.ai,True,True,0.0417847156,0.0950745483,issuer,Field redevelopment approval
+CVX-122233301,CVX,2026-05-08,prnewswire.com,True,True,0.0812593468,0.1598680998,issuer,Refining margin disclosure
+DE-122211307,DE,2026-05-01,prnewswire.com,True,True,0.0904546198,0.2172894254,issuer,Chief financial officer appointment
+EOG-122226816,EOG,2026-05-06,petromindo.com,True,True,0.0625936702,0.2144546321,uncertain,Exploratory discussions without agreement
+EOG-122270604,EOG,2026-06-04,prnewswire.com,True,True,0.0588734606,0.2400156750,routine,Conference notice
+EOG-122292689,EOG,2026-06-22,marketscreener.com,True,True,0.0368988059,0.2563072973,analyst,Lower price objective
+EOG-122262104,EOG,2026-05-29,marketscreener.com,True,True,0.0869696750,0.2368512179,routine,Director sale
+EOG-122229208,EOG,2026-05-07,intellectia.ai,True,True,0.1231692739,0.3571242652,analyst,Higher price objective
+EOG-122249946,EOG,2026-05-20,moomoo.com,True,True,0.1219429365,0.3491532300,analyst,Revised price objective
+EOG-122253587,EOG,2026-05-22,moomoo.com,True,True,0.1574483211,0.2151070084,issuer,Larger repurchase authorization
+EOG-122215884,EOG,2026-05-04,mrt.com,True,True,0.0438838996,0.1926804310,issuer,Basin asset sale
+GILD-122253986,GILD,2026-05-22,quiverquant.com,True,True,0.1082759116,0.2263479547,issuer,Investment in another drug company
+GILD-122276891,GILD,2026-06-09,barchart.com,True,True,0.1207469458,0.2198434851,issuer,Late trial met endpoints
+GILD-122287517,GILD,2026-06-17,marketscreener.com,True,True,0.1069629254,0.2352452829,routine,Executive sale
+GILD-122225020,GILD,2026-05-06,340breport.com,True,True,0.0412629421,0.2109825756,issuer,Change in claims processing platform
+GILD-122235217,GILD,2026-05-11,dividendchannel.com,True,True,0.1421039928,0.3527859129,routine,Regular distribution
+GILD-122273798,GILD,2026-06-08,barchart.com,True,True,0.1151834482,0.2079940564,issuer,Preventive medicine deployment
+GILD-122294851,GILD,2026-06-24,fidelity.com,True,False,0.0320873967,0.1938293095,issuer,European approval for cancer medicine
+GILD-122257447,GILD,2026-05-27,moomoo.com,True,True,0.1120558087,0.3500175013,analyst,Rating reiterated
+GS-122282627,GS,2026-06-12,aimagazine.com,True,True,0.2145650496,0.2417801657,uncertain,Internal technology gains without measured scale
+INTC-122251016,INTC,2026-05-21,barchart.com,True,True,0.1928556054,0.1610955957,uncertain,Potential acquisition talks
+JNJ-122276031,JNJ,2026-06-09,businesswire.com,True,True,0.0881575423,0.3098588666,issuer,Signed biotech acquisition
+JPM-122247769,JPM,2026-05-19,globenewswire.com,True,True,0.0911321920,0.2323069968,issuer,Investment leadership appointment
+LMT-122266537,LMT,2026-06-02,prnewswire.com,True,True,0.1570837146,0.1739264637,issuer,New defense assembly facility
+MPC-122302042,MPC,2026-06-29,news.futunn.com,True,True,0.1032344007,0.3046624864,analyst,Lower price objective
+MRK-122289598,MRK,2026-06-18,marketscreener.com,True,True,0.0965248056,0.1240688241,issuer,Pediatric approval
+MS-122287214,MS,2026-06-17,morningstar.com,True,True,0.0888131176,0.2358128236,intermediary,Arranging client financing
+PFE-122280752,PFE,2026-06-11,news.moomoo.com,True,False,0.0299666806,0.0524329179,uncertain,Legal recommendation related to vaccine disclosure
+QCOM-122217690,QCOM,2026-05-04,aastocks.com,True,True,0.1400280084,0.3259001464,analyst,Higher price objective
+QCOM-122273445,QCOM,2026-06-05,prnewswire.co.uk,True,True,0.1447571915,0.2500067585,indirect,Third party uses chip
+QCOM-122238345,QCOM,2026-05-12,prnewswire.com,True,True,0.2083001685,0.2087222672,issuer,Joint development program
+QCOM-122251374,QCOM,2026-05-21,fidelity.com,True,True,0.1947776220,0.2029691552,indirect,Third party uses chip
+QCOM-122249621,QCOM,2026-05-20,natlawreview.com,True,True,0.0336529772,0.0315587379,indirect,Third party uses chip
+QCOM-122239129,QCOM,2026-05-13,intellectia.ai,True,True,0.0606848840,0.1297213982,analyst,Upgraded rating
+QCOM-122284000,QCOM,2026-06-15,outlookbusiness.com,True,True,0.0186392939,0.0812314152,routine,Education outreach
+QCOM-122297552,QCOM,2026-06-25,fidelity.com,True,True,0.1784251851,0.2833919430,issuer,Long term processor supply pact
+SLB-122260850,SLB,2026-05-28,moomoo.com,True,True,0.0341709808,0.0714488262,issuer,Expanded technical collaboration
+UNP-122287261,UNP,2026-06-17,trains.com,True,True,0.0675326346,0.1607399159,issuer,Merger review schedule
+UNP-122241786,UNP,2026-05-14,barchart.com,True,True,0.1438185834,0.2045513244,routine,Conference notice
+UNP-122278452,UNP,2026-06-10,trains.com,True,True,0.0378437816,0.2388190473,routine,Heritage train sighting
+UNP-122303233,UNP,2026-06-30,trains.com,True,True,0.0475962870,0.1861980407,issuer,Container traffic change
+UNP-122270429,UNP,2026-06-04,barchart.com,True,True,0.0329525515,0.1743242045,routine,Commemorative locomotive
+UNP-122295712,UNP,2026-06-24,fidelity.com,True,True,0.0432172876,0.0581857365,issuer,New freight partnership
+UNP-122226644,UNP,2026-05-06,marketscreener.com,True,True,0.0848188930,0.2000878493,routine,Safety award to customer
+UNP-122273352,UNP,2026-06-05,marketscreener.com,True,True,0.1011611660,0.3522851625,analyst,Higher price objective
+UPS-122281332,UPS,2026-06-12,markets.ft.com,True,False,0.1411284570,0.1074233432,indirect,Holiday delivery at subsidiary
+WFC-122253987,WFC,2026-05-22,biospace.com,True,True,0.0756875633,0.3619868544,intermediary,Client offering also seen with another bank
+WFC-122258379,WFC,2026-05-27,marketscreener.com,True,True,0.0579056592,0.3833466442,intermediary,Rating on another firm
+WFC-122234627,WFC,2026-05-08,prnewswire.com,True,True,0.0626522950,0.3831329249,intermediary,Advisory role for client
+WFC-122237239,WFC,2026-05-12,globenewswire.com,True,True,0.0451638752,0.3150244703,intermediary,Managing client debt
+WFC-122221901,WFC,2026-05-05,marketscreener.com,True,True,0.1519944414,0.3529581395,intermediary,Rating on another firm
+WFC-122229433,WFC,2026-05-07,newswire.com,True,True,0.0319862872,0.2673002098,routine,Customer promotion
+WFC-122217928,WFC,2026-05-04,bankingjournal.aba.com,True,True,0.0382522704,0.1934236188,issuer,Court brief on large adverse judgment
+WFC-122242114,WFC,2026-05-14,globenewswire.com,True,True,0.1430826564,0.3837837838,intermediary,Client underwriting
+XOM-122292708,XOM,2026-06-22,newswire.lk,True,False,0.0156965370,0.0300828419,indirect,Disruption at minority holding

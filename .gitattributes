@@ -20,6 +20,7 @@ experiments/earnings_calendar/**/*.csv text eol=lf
 experiments/forecast_review/**/*.csv text eol=lf
 experiments/forecast_transfer/**/*.csv text eol=lf
 experiments/forecast_transfer/news/reference/*.psv text eol=lf
+experiments/forecast_transfer/news/providers/**/*.psv text eol=lf
 experiments/forecast_review/sensitivity.csv text eol=crlf
 experiments/forecast_review/quant/*.csv text eol=crlf
 experiments/forecast_review/quant/inputs.json text eol=crlf

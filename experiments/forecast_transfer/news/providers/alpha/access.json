@@ -1,0 +1,16 @@
+{
+  "retrieval_date_utc": "2027-01-02",
+  "endpoint": "NEWS_SENTIMENT",
+  "provider": "Alpha Vantage",
+  "planned_symbols": ["EOG", "UNP", "GILD", "WFC", "QCOM"],
+  "planned_windows": ["2024-10-01/2024-10-14", "2025-04-01/2025-04-14", "2025-10-01/2025-10-14", "2026-04-01/2026-04-15"],
+  "planned_stock_days": 200,
+  "first_query": {"ticker": "EOG", "from": "20240927T0000", "to": "20241014T2359", "limit": 1000, "sort": "EARLIEST"},
+  "provider_responses": 1,
+  "response_class": "Information",
+  "result": "premium_required",
+  "cached_responses_added": 0,
+  "planned_days_retrieved": 0,
+  "purchase": false,
+  "credential_recorded": false
+}
